@@ -4,21 +4,21 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DeviceType** | Pointer to [**NullableDeviceTypeRequest**](DeviceTypeRequest.md) |  | [optional] 
-**ModuleType** | Pointer to [**NullableModuleTypeRequest**](ModuleTypeRequest.md) |  | [optional] 
+**DeviceType** | Pointer to [**NullableAssetRequestDeviceType**](AssetRequestDeviceType.md) |  | [optional] 
+**ModuleType** | Pointer to [**NullableAssetRequestModuleType**](AssetRequestModuleType.md) |  | [optional] 
 **Name** | **string** | {module} is accepted as a substitution for the module bay position when attached to a module type. | 
 **Label** | Pointer to **string** | Physical label | [optional] 
 **Type** | [**FrontPortTypeValue**](FrontPortTypeValue.md) |  | 
 **Color** | Pointer to **string** |  | [optional] 
-**RearPort** | [**RearPortTemplateRequest**](RearPortTemplateRequest.md) |  | 
-**RearPortPosition** | Pointer to **int32** |  | [optional] [default to 1]
+**RearPort** | [**FrontPortTemplateRequestRearPort**](FrontPortTemplateRequestRearPort.md) |  | 
+**RearPortPosition** | Pointer to **int32** |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 
 ## Methods
 
 ### NewWritableFrontPortTemplateRequest
 
-`func NewWritableFrontPortTemplateRequest(name string, type_ FrontPortTypeValue, rearPort RearPortTemplateRequest, ) *WritableFrontPortTemplateRequest`
+`func NewWritableFrontPortTemplateRequest(name string, type_ FrontPortTypeValue, rearPort FrontPortTemplateRequestRearPort, ) *WritableFrontPortTemplateRequest`
 
 NewWritableFrontPortTemplateRequest instantiates a new WritableFrontPortTemplateRequest object
 This constructor will assign default values to properties that have it defined,
@@ -35,20 +35,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetDeviceType
 
-`func (o *WritableFrontPortTemplateRequest) GetDeviceType() DeviceTypeRequest`
+`func (o *WritableFrontPortTemplateRequest) GetDeviceType() AssetRequestDeviceType`
 
 GetDeviceType returns the DeviceType field if non-nil, zero value otherwise.
 
 ### GetDeviceTypeOk
 
-`func (o *WritableFrontPortTemplateRequest) GetDeviceTypeOk() (*DeviceTypeRequest, bool)`
+`func (o *WritableFrontPortTemplateRequest) GetDeviceTypeOk() (*AssetRequestDeviceType, bool)`
 
 GetDeviceTypeOk returns a tuple with the DeviceType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDeviceType
 
-`func (o *WritableFrontPortTemplateRequest) SetDeviceType(v DeviceTypeRequest)`
+`func (o *WritableFrontPortTemplateRequest) SetDeviceType(v AssetRequestDeviceType)`
 
 SetDeviceType sets DeviceType field to given value.
 
@@ -70,20 +70,20 @@ HasDeviceType returns a boolean if a field has been set.
 UnsetDeviceType ensures that no value is present for DeviceType, not even an explicit nil
 ### GetModuleType
 
-`func (o *WritableFrontPortTemplateRequest) GetModuleType() ModuleTypeRequest`
+`func (o *WritableFrontPortTemplateRequest) GetModuleType() AssetRequestModuleType`
 
 GetModuleType returns the ModuleType field if non-nil, zero value otherwise.
 
 ### GetModuleTypeOk
 
-`func (o *WritableFrontPortTemplateRequest) GetModuleTypeOk() (*ModuleTypeRequest, bool)`
+`func (o *WritableFrontPortTemplateRequest) GetModuleTypeOk() (*AssetRequestModuleType, bool)`
 
 GetModuleTypeOk returns a tuple with the ModuleType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetModuleType
 
-`func (o *WritableFrontPortTemplateRequest) SetModuleType(v ModuleTypeRequest)`
+`func (o *WritableFrontPortTemplateRequest) SetModuleType(v AssetRequestModuleType)`
 
 SetModuleType sets ModuleType field to given value.
 
@@ -195,20 +195,20 @@ HasColor returns a boolean if a field has been set.
 
 ### GetRearPort
 
-`func (o *WritableFrontPortTemplateRequest) GetRearPort() RearPortTemplateRequest`
+`func (o *WritableFrontPortTemplateRequest) GetRearPort() FrontPortTemplateRequestRearPort`
 
 GetRearPort returns the RearPort field if non-nil, zero value otherwise.
 
 ### GetRearPortOk
 
-`func (o *WritableFrontPortTemplateRequest) GetRearPortOk() (*RearPortTemplateRequest, bool)`
+`func (o *WritableFrontPortTemplateRequest) GetRearPortOk() (*FrontPortTemplateRequestRearPort, bool)`
 
 GetRearPortOk returns a tuple with the RearPort field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetRearPort
 
-`func (o *WritableFrontPortTemplateRequest) SetRearPort(v RearPortTemplateRequest)`
+`func (o *WritableFrontPortTemplateRequest) SetRearPort(v FrontPortTemplateRequestRearPort)`
 
 SetRearPort sets RearPort field to given value.
 

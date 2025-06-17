@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Cable** | **int32** |  | 
-**CableEnd** | [**End1**](End1.md) |  | 
+**CableEnd** | Pointer to [**End1**](End1.md) |  | [optional] 
 **TerminationType** | **string** |  | 
 **TerminationId** | **int64** |  | 
 
@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 
 ### NewCableTerminationRequest
 
-`func NewCableTerminationRequest(cable int32, cableEnd End1, terminationType string, terminationId int64, ) *CableTerminationRequest`
+`func NewCableTerminationRequest(cable int32, terminationType string, terminationId int64, ) *CableTerminationRequest`
 
 NewCableTerminationRequest instantiates a new CableTerminationRequest object
 This constructor will assign default values to properties that have it defined,
@@ -67,6 +67,11 @@ and a boolean to check if the value has been set.
 
 SetCableEnd sets CableEnd field to given value.
 
+### HasCableEnd
+
+`func (o *CableTerminationRequest) HasCableEnd() bool`
+
+HasCableEnd returns a boolean if a field has been set.
 
 ### GetTerminationType
 

@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Device** | Pointer to [**NullableDeviceRequest**](DeviceRequest.md) |  | [optional] 
-**VirtualMachine** | Pointer to [**NullableVirtualMachineRequest**](VirtualMachineRequest.md) |  | [optional] 
+**Device** | Pointer to [**NullableAssetRequestDevice**](AssetRequestDevice.md) |  | [optional] 
+**VirtualMachine** | Pointer to [**NullablePatchedWritableServiceRequestVirtualMachine**](PatchedWritableServiceRequestVirtualMachine.md) |  | [optional] 
 **Name** | **string** |  | 
 **Protocol** | [**PatchedWritableServiceRequestProtocol**](PatchedWritableServiceRequestProtocol.md) |  | 
 **Ports** | **[]int32** |  | 
@@ -36,20 +36,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetDevice
 
-`func (o *WritableServiceRequest) GetDevice() DeviceRequest`
+`func (o *WritableServiceRequest) GetDevice() AssetRequestDevice`
 
 GetDevice returns the Device field if non-nil, zero value otherwise.
 
 ### GetDeviceOk
 
-`func (o *WritableServiceRequest) GetDeviceOk() (*DeviceRequest, bool)`
+`func (o *WritableServiceRequest) GetDeviceOk() (*AssetRequestDevice, bool)`
 
 GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDevice
 
-`func (o *WritableServiceRequest) SetDevice(v DeviceRequest)`
+`func (o *WritableServiceRequest) SetDevice(v AssetRequestDevice)`
 
 SetDevice sets Device field to given value.
 
@@ -71,20 +71,20 @@ HasDevice returns a boolean if a field has been set.
 UnsetDevice ensures that no value is present for Device, not even an explicit nil
 ### GetVirtualMachine
 
-`func (o *WritableServiceRequest) GetVirtualMachine() VirtualMachineRequest`
+`func (o *WritableServiceRequest) GetVirtualMachine() PatchedWritableServiceRequestVirtualMachine`
 
 GetVirtualMachine returns the VirtualMachine field if non-nil, zero value otherwise.
 
 ### GetVirtualMachineOk
 
-`func (o *WritableServiceRequest) GetVirtualMachineOk() (*VirtualMachineRequest, bool)`
+`func (o *WritableServiceRequest) GetVirtualMachineOk() (*PatchedWritableServiceRequestVirtualMachine, bool)`
 
 GetVirtualMachineOk returns a tuple with the VirtualMachine field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetVirtualMachine
 
-`func (o *WritableServiceRequest) SetVirtualMachine(v VirtualMachineRequest)`
+`func (o *WritableServiceRequest) SetVirtualMachine(v PatchedWritableServiceRequestVirtualMachine)`
 
 SetVirtualMachine sets VirtualMachine field to given value.
 
