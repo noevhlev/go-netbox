@@ -6,27 +6,28 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **int32** |  | [readonly] 
 **Url** | **string** |  | [readonly] 
+**DisplayUrl** | Pointer to **string** |  | [optional] [readonly] 
 **Display** | **string** |  | [readonly] 
 **Name** | **string** |  | 
 **Slug** | **string** |  | 
 **ScopeType** | Pointer to **NullableString** |  | [optional] 
 **ScopeId** | Pointer to **NullableInt32** |  | [optional] 
-**Scope** | **interface{}** |  | [readonly] 
-**MinVid** | Pointer to **int32** | Lowest permissible ID of a child VLAN | [optional] 
-**MaxVid** | Pointer to **int32** | Highest permissible ID of a child VLAN | [optional] 
+**Scope** | Pointer to **interface{}** |  | [optional] [readonly] 
+**VidRanges** | Pointer to [**[][][]int32**]([][]int32.md) |  | [optional] 
+**Tenant** | Pointer to [**NullableBriefTenant**](BriefTenant.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **Tags** | Pointer to [**[]NestedTag**](NestedTag.md) |  | [optional] 
 **CustomFields** | Pointer to **map[string]interface{}** |  | [optional] 
-**Created** | **NullableTime** |  | [readonly] 
-**LastUpdated** | **NullableTime** |  | [readonly] 
-**VlanCount** | **int64** |  | [readonly] 
+**Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
+**LastUpdated** | Pointer to **NullableTime** |  | [optional] [readonly] 
+**VlanCount** | Pointer to **int64** |  | [optional] [readonly] 
 **Utilization** | **string** |  | [readonly] 
 
 ## Methods
 
 ### NewVLANGroup
 
-`func NewVLANGroup(id int32, url string, display string, name string, slug string, scope interface{}, created NullableTime, lastUpdated NullableTime, vlanCount int64, utilization string, ) *VLANGroup`
+`func NewVLANGroup(id int32, url string, display string, name string, slug string, utilization string, ) *VLANGroup`
 
 NewVLANGroup instantiates a new VLANGroup object
 This constructor will assign default values to properties that have it defined,
@@ -80,6 +81,31 @@ and a boolean to check if the value has been set.
 
 SetUrl sets Url field to given value.
 
+
+### GetDisplayUrl
+
+`func (o *VLANGroup) GetDisplayUrl() string`
+
+GetDisplayUrl returns the DisplayUrl field if non-nil, zero value otherwise.
+
+### GetDisplayUrlOk
+
+`func (o *VLANGroup) GetDisplayUrlOk() (*string, bool)`
+
+GetDisplayUrlOk returns a tuple with the DisplayUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDisplayUrl
+
+`func (o *VLANGroup) SetDisplayUrl(v string)`
+
+SetDisplayUrl sets DisplayUrl field to given value.
+
+### HasDisplayUrl
+
+`func (o *VLANGroup) HasDisplayUrl() bool`
+
+HasDisplayUrl returns a boolean if a field has been set.
 
 ### GetDisplay
 
@@ -230,6 +256,11 @@ and a boolean to check if the value has been set.
 
 SetScope sets Scope field to given value.
 
+### HasScope
+
+`func (o *VLANGroup) HasScope() bool`
+
+HasScope returns a boolean if a field has been set.
 
 ### SetScopeNil
 
@@ -241,56 +272,66 @@ SetScope sets Scope field to given value.
 `func (o *VLANGroup) UnsetScope()`
 
 UnsetScope ensures that no value is present for Scope, not even an explicit nil
-### GetMinVid
+### GetVidRanges
 
-`func (o *VLANGroup) GetMinVid() int32`
+`func (o *VLANGroup) GetVidRanges() [][][]int32`
 
-GetMinVid returns the MinVid field if non-nil, zero value otherwise.
+GetVidRanges returns the VidRanges field if non-nil, zero value otherwise.
 
-### GetMinVidOk
+### GetVidRangesOk
 
-`func (o *VLANGroup) GetMinVidOk() (*int32, bool)`
+`func (o *VLANGroup) GetVidRangesOk() (*[][][]int32, bool)`
 
-GetMinVidOk returns a tuple with the MinVid field if it's non-nil, zero value otherwise
+GetVidRangesOk returns a tuple with the VidRanges field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMinVid
+### SetVidRanges
 
-`func (o *VLANGroup) SetMinVid(v int32)`
+`func (o *VLANGroup) SetVidRanges(v [][][]int32)`
 
-SetMinVid sets MinVid field to given value.
+SetVidRanges sets VidRanges field to given value.
 
-### HasMinVid
+### HasVidRanges
 
-`func (o *VLANGroup) HasMinVid() bool`
+`func (o *VLANGroup) HasVidRanges() bool`
 
-HasMinVid returns a boolean if a field has been set.
+HasVidRanges returns a boolean if a field has been set.
 
-### GetMaxVid
+### GetTenant
 
-`func (o *VLANGroup) GetMaxVid() int32`
+`func (o *VLANGroup) GetTenant() BriefTenant`
 
-GetMaxVid returns the MaxVid field if non-nil, zero value otherwise.
+GetTenant returns the Tenant field if non-nil, zero value otherwise.
 
-### GetMaxVidOk
+### GetTenantOk
 
-`func (o *VLANGroup) GetMaxVidOk() (*int32, bool)`
+`func (o *VLANGroup) GetTenantOk() (*BriefTenant, bool)`
 
-GetMaxVidOk returns a tuple with the MaxVid field if it's non-nil, zero value otherwise
+GetTenantOk returns a tuple with the Tenant field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMaxVid
+### SetTenant
 
-`func (o *VLANGroup) SetMaxVid(v int32)`
+`func (o *VLANGroup) SetTenant(v BriefTenant)`
 
-SetMaxVid sets MaxVid field to given value.
+SetTenant sets Tenant field to given value.
 
-### HasMaxVid
+### HasTenant
 
-`func (o *VLANGroup) HasMaxVid() bool`
+`func (o *VLANGroup) HasTenant() bool`
 
-HasMaxVid returns a boolean if a field has been set.
+HasTenant returns a boolean if a field has been set.
 
+### SetTenantNil
+
+`func (o *VLANGroup) SetTenantNil(b bool)`
+
+ SetTenantNil sets the value for Tenant to be an explicit nil
+
+### UnsetTenant
+`func (o *VLANGroup) UnsetTenant()`
+
+UnsetTenant ensures that no value is present for Tenant, not even an explicit nil
 ### GetDescription
 
 `func (o *VLANGroup) GetDescription() string`
@@ -385,6 +426,11 @@ and a boolean to check if the value has been set.
 
 SetCreated sets Created field to given value.
 
+### HasCreated
+
+`func (o *VLANGroup) HasCreated() bool`
+
+HasCreated returns a boolean if a field has been set.
 
 ### SetCreatedNil
 
@@ -415,6 +461,11 @@ and a boolean to check if the value has been set.
 
 SetLastUpdated sets LastUpdated field to given value.
 
+### HasLastUpdated
+
+`func (o *VLANGroup) HasLastUpdated() bool`
+
+HasLastUpdated returns a boolean if a field has been set.
 
 ### SetLastUpdatedNil
 
@@ -445,6 +496,11 @@ and a boolean to check if the value has been set.
 
 SetVlanCount sets VlanCount field to given value.
 
+### HasVlanCount
+
+`func (o *VLANGroup) HasVlanCount() bool`
+
+HasVlanCount returns a boolean if a field has been set.
 
 ### GetUtilization
 

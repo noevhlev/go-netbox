@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Group** | Pointer to [**NullableContactGroupRequest**](ContactGroupRequest.md) |  | [optional] 
+**Groups** | Pointer to **[]int32** |  | [optional] 
 **Name** | Pointer to **string** |  | [optional] 
 **Title** | Pointer to **string** |  | [optional] 
 **Phone** | Pointer to **string** |  | [optional] 
@@ -35,41 +35,31 @@ NewPatchedContactRequestWithDefaults instantiates a new PatchedContactRequest ob
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroup
+### GetGroups
 
-`func (o *PatchedContactRequest) GetGroup() ContactGroupRequest`
+`func (o *PatchedContactRequest) GetGroups() []int32`
 
-GetGroup returns the Group field if non-nil, zero value otherwise.
+GetGroups returns the Groups field if non-nil, zero value otherwise.
 
-### GetGroupOk
+### GetGroupsOk
 
-`func (o *PatchedContactRequest) GetGroupOk() (*ContactGroupRequest, bool)`
+`func (o *PatchedContactRequest) GetGroupsOk() (*[]int32, bool)`
 
-GetGroupOk returns a tuple with the Group field if it's non-nil, zero value otherwise
+GetGroupsOk returns a tuple with the Groups field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroup
+### SetGroups
 
-`func (o *PatchedContactRequest) SetGroup(v ContactGroupRequest)`
+`func (o *PatchedContactRequest) SetGroups(v []int32)`
 
-SetGroup sets Group field to given value.
+SetGroups sets Groups field to given value.
 
-### HasGroup
+### HasGroups
 
-`func (o *PatchedContactRequest) HasGroup() bool`
+`func (o *PatchedContactRequest) HasGroups() bool`
 
-HasGroup returns a boolean if a field has been set.
+HasGroups returns a boolean if a field has been set.
 
-### SetGroupNil
-
-`func (o *PatchedContactRequest) SetGroupNil(b bool)`
-
- SetGroupNil sets the value for Group to be an explicit nil
-
-### UnsetGroup
-`func (o *PatchedContactRequest) UnsetGroup()`
-
-UnsetGroup ensures that no value is present for Group, not even an explicit nil
 ### GetName
 
 `func (o *PatchedContactRequest) GetName() string`

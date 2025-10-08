@@ -6,25 +6,28 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | Pointer to **string** |  | [optional] 
 **FacilityId** | Pointer to **NullableString** |  | [optional] 
-**Site** | Pointer to [**SiteRequest**](SiteRequest.md) |  | [optional] 
-**Location** | Pointer to [**NullableLocationRequest**](LocationRequest.md) |  | [optional] 
-**Tenant** | Pointer to [**NullableTenantRequest**](TenantRequest.md) |  | [optional] 
+**Site** | Pointer to [**DeviceWithConfigContextRequestSite**](DeviceWithConfigContextRequestSite.md) |  | [optional] 
+**Location** | Pointer to [**NullableAssetRequestStorageLocation**](AssetRequestStorageLocation.md) |  | [optional] 
+**Tenant** | Pointer to [**NullableASNRangeRequestTenant**](ASNRangeRequestTenant.md) |  | [optional] 
 **Status** | Pointer to [**PatchedWritableRackRequestStatus**](PatchedWritableRackRequestStatus.md) |  | [optional] 
-**Role** | Pointer to [**NullableRackRoleRequest**](RackRoleRequest.md) |  | [optional] 
+**Role** | Pointer to [**NullablePatchedWritableRackRequestRole**](PatchedWritableRackRequestRole.md) |  | [optional] 
 **Serial** | Pointer to **string** |  | [optional] 
 **AssetTag** | Pointer to **NullableString** | A unique tag used to identify this rack | [optional] 
-**Type** | Pointer to [**PatchedWritableRackRequestType**](PatchedWritableRackRequestType.md) |  | [optional] 
+**RackType** | Pointer to [**NullableAssetRequestRackType**](AssetRequestRackType.md) |  | [optional] 
+**FormFactor** | Pointer to [**NullablePatchedWritableRackRequestFormFactor**](PatchedWritableRackRequestFormFactor.md) |  | [optional] 
 **Width** | Pointer to [**PatchedWritableRackRequestWidth**](PatchedWritableRackRequestWidth.md) |  | [optional] 
 **UHeight** | Pointer to **int32** | Height in rack units | [optional] 
 **StartingUnit** | Pointer to **int32** | Starting unit for rack | [optional] 
 **Weight** | Pointer to **NullableFloat64** |  | [optional] 
 **MaxWeight** | Pointer to **NullableInt32** | Maximum load capacity for the rack | [optional] 
-**WeightUnit** | Pointer to [**PatchedWritableDeviceTypeRequestWeightUnit**](PatchedWritableDeviceTypeRequestWeightUnit.md) |  | [optional] 
+**WeightUnit** | Pointer to [**NullableDeviceTypeRequestWeightUnit**](DeviceTypeRequestWeightUnit.md) |  | [optional] 
 **DescUnits** | Pointer to **bool** | Units are numbered top-to-bottom | [optional] 
 **OuterWidth** | Pointer to **NullableInt32** | Outer dimension of rack (width) | [optional] 
+**OuterHeight** | Pointer to **NullableInt32** | Outer dimension of rack (height) | [optional] 
 **OuterDepth** | Pointer to **NullableInt32** | Outer dimension of rack (depth) | [optional] 
-**OuterUnit** | Pointer to [**PatchedWritableRackRequestOuterUnit**](PatchedWritableRackRequestOuterUnit.md) |  | [optional] 
+**OuterUnit** | Pointer to [**NullablePatchedWritableRackRequestOuterUnit**](PatchedWritableRackRequestOuterUnit.md) |  | [optional] 
 **MountingDepth** | Pointer to **NullableInt32** | Maximum depth of a mounted device, in millimeters. For four-post racks, this is the distance between the front and rear rails. | [optional] 
+**Airflow** | Pointer to [**NullablePatchedWritableRackRequestAirflow**](PatchedWritableRackRequestAirflow.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **Comments** | Pointer to **string** |  | [optional] 
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
@@ -111,20 +114,20 @@ HasFacilityId returns a boolean if a field has been set.
 UnsetFacilityId ensures that no value is present for FacilityId, not even an explicit nil
 ### GetSite
 
-`func (o *PatchedWritableRackRequest) GetSite() SiteRequest`
+`func (o *PatchedWritableRackRequest) GetSite() DeviceWithConfigContextRequestSite`
 
 GetSite returns the Site field if non-nil, zero value otherwise.
 
 ### GetSiteOk
 
-`func (o *PatchedWritableRackRequest) GetSiteOk() (*SiteRequest, bool)`
+`func (o *PatchedWritableRackRequest) GetSiteOk() (*DeviceWithConfigContextRequestSite, bool)`
 
 GetSiteOk returns a tuple with the Site field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetSite
 
-`func (o *PatchedWritableRackRequest) SetSite(v SiteRequest)`
+`func (o *PatchedWritableRackRequest) SetSite(v DeviceWithConfigContextRequestSite)`
 
 SetSite sets Site field to given value.
 
@@ -136,20 +139,20 @@ HasSite returns a boolean if a field has been set.
 
 ### GetLocation
 
-`func (o *PatchedWritableRackRequest) GetLocation() LocationRequest`
+`func (o *PatchedWritableRackRequest) GetLocation() AssetRequestStorageLocation`
 
 GetLocation returns the Location field if non-nil, zero value otherwise.
 
 ### GetLocationOk
 
-`func (o *PatchedWritableRackRequest) GetLocationOk() (*LocationRequest, bool)`
+`func (o *PatchedWritableRackRequest) GetLocationOk() (*AssetRequestStorageLocation, bool)`
 
 GetLocationOk returns a tuple with the Location field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetLocation
 
-`func (o *PatchedWritableRackRequest) SetLocation(v LocationRequest)`
+`func (o *PatchedWritableRackRequest) SetLocation(v AssetRequestStorageLocation)`
 
 SetLocation sets Location field to given value.
 
@@ -171,20 +174,20 @@ HasLocation returns a boolean if a field has been set.
 UnsetLocation ensures that no value is present for Location, not even an explicit nil
 ### GetTenant
 
-`func (o *PatchedWritableRackRequest) GetTenant() TenantRequest`
+`func (o *PatchedWritableRackRequest) GetTenant() ASNRangeRequestTenant`
 
 GetTenant returns the Tenant field if non-nil, zero value otherwise.
 
 ### GetTenantOk
 
-`func (o *PatchedWritableRackRequest) GetTenantOk() (*TenantRequest, bool)`
+`func (o *PatchedWritableRackRequest) GetTenantOk() (*ASNRangeRequestTenant, bool)`
 
 GetTenantOk returns a tuple with the Tenant field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetTenant
 
-`func (o *PatchedWritableRackRequest) SetTenant(v TenantRequest)`
+`func (o *PatchedWritableRackRequest) SetTenant(v ASNRangeRequestTenant)`
 
 SetTenant sets Tenant field to given value.
 
@@ -231,20 +234,20 @@ HasStatus returns a boolean if a field has been set.
 
 ### GetRole
 
-`func (o *PatchedWritableRackRequest) GetRole() RackRoleRequest`
+`func (o *PatchedWritableRackRequest) GetRole() PatchedWritableRackRequestRole`
 
 GetRole returns the Role field if non-nil, zero value otherwise.
 
 ### GetRoleOk
 
-`func (o *PatchedWritableRackRequest) GetRoleOk() (*RackRoleRequest, bool)`
+`func (o *PatchedWritableRackRequest) GetRoleOk() (*PatchedWritableRackRequestRole, bool)`
 
 GetRoleOk returns a tuple with the Role field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetRole
 
-`func (o *PatchedWritableRackRequest) SetRole(v RackRoleRequest)`
+`func (o *PatchedWritableRackRequest) SetRole(v PatchedWritableRackRequestRole)`
 
 SetRole sets Role field to given value.
 
@@ -324,31 +327,76 @@ HasAssetTag returns a boolean if a field has been set.
 `func (o *PatchedWritableRackRequest) UnsetAssetTag()`
 
 UnsetAssetTag ensures that no value is present for AssetTag, not even an explicit nil
-### GetType
+### GetRackType
 
-`func (o *PatchedWritableRackRequest) GetType() PatchedWritableRackRequestType`
+`func (o *PatchedWritableRackRequest) GetRackType() AssetRequestRackType`
 
-GetType returns the Type field if non-nil, zero value otherwise.
+GetRackType returns the RackType field if non-nil, zero value otherwise.
 
-### GetTypeOk
+### GetRackTypeOk
 
-`func (o *PatchedWritableRackRequest) GetTypeOk() (*PatchedWritableRackRequestType, bool)`
+`func (o *PatchedWritableRackRequest) GetRackTypeOk() (*AssetRequestRackType, bool)`
 
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+GetRackTypeOk returns a tuple with the RackType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetRackType
 
-`func (o *PatchedWritableRackRequest) SetType(v PatchedWritableRackRequestType)`
+`func (o *PatchedWritableRackRequest) SetRackType(v AssetRequestRackType)`
 
-SetType sets Type field to given value.
+SetRackType sets RackType field to given value.
 
-### HasType
+### HasRackType
 
-`func (o *PatchedWritableRackRequest) HasType() bool`
+`func (o *PatchedWritableRackRequest) HasRackType() bool`
 
-HasType returns a boolean if a field has been set.
+HasRackType returns a boolean if a field has been set.
 
+### SetRackTypeNil
+
+`func (o *PatchedWritableRackRequest) SetRackTypeNil(b bool)`
+
+ SetRackTypeNil sets the value for RackType to be an explicit nil
+
+### UnsetRackType
+`func (o *PatchedWritableRackRequest) UnsetRackType()`
+
+UnsetRackType ensures that no value is present for RackType, not even an explicit nil
+### GetFormFactor
+
+`func (o *PatchedWritableRackRequest) GetFormFactor() PatchedWritableRackRequestFormFactor`
+
+GetFormFactor returns the FormFactor field if non-nil, zero value otherwise.
+
+### GetFormFactorOk
+
+`func (o *PatchedWritableRackRequest) GetFormFactorOk() (*PatchedWritableRackRequestFormFactor, bool)`
+
+GetFormFactorOk returns a tuple with the FormFactor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFormFactor
+
+`func (o *PatchedWritableRackRequest) SetFormFactor(v PatchedWritableRackRequestFormFactor)`
+
+SetFormFactor sets FormFactor field to given value.
+
+### HasFormFactor
+
+`func (o *PatchedWritableRackRequest) HasFormFactor() bool`
+
+HasFormFactor returns a boolean if a field has been set.
+
+### SetFormFactorNil
+
+`func (o *PatchedWritableRackRequest) SetFormFactorNil(b bool)`
+
+ SetFormFactorNil sets the value for FormFactor to be an explicit nil
+
+### UnsetFormFactor
+`func (o *PatchedWritableRackRequest) UnsetFormFactor()`
+
+UnsetFormFactor ensures that no value is present for FormFactor, not even an explicit nil
 ### GetWidth
 
 `func (o *PatchedWritableRackRequest) GetWidth() PatchedWritableRackRequestWidth`
@@ -496,20 +544,20 @@ HasMaxWeight returns a boolean if a field has been set.
 UnsetMaxWeight ensures that no value is present for MaxWeight, not even an explicit nil
 ### GetWeightUnit
 
-`func (o *PatchedWritableRackRequest) GetWeightUnit() PatchedWritableDeviceTypeRequestWeightUnit`
+`func (o *PatchedWritableRackRequest) GetWeightUnit() DeviceTypeRequestWeightUnit`
 
 GetWeightUnit returns the WeightUnit field if non-nil, zero value otherwise.
 
 ### GetWeightUnitOk
 
-`func (o *PatchedWritableRackRequest) GetWeightUnitOk() (*PatchedWritableDeviceTypeRequestWeightUnit, bool)`
+`func (o *PatchedWritableRackRequest) GetWeightUnitOk() (*DeviceTypeRequestWeightUnit, bool)`
 
 GetWeightUnitOk returns a tuple with the WeightUnit field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetWeightUnit
 
-`func (o *PatchedWritableRackRequest) SetWeightUnit(v PatchedWritableDeviceTypeRequestWeightUnit)`
+`func (o *PatchedWritableRackRequest) SetWeightUnit(v DeviceTypeRequestWeightUnit)`
 
 SetWeightUnit sets WeightUnit field to given value.
 
@@ -519,6 +567,16 @@ SetWeightUnit sets WeightUnit field to given value.
 
 HasWeightUnit returns a boolean if a field has been set.
 
+### SetWeightUnitNil
+
+`func (o *PatchedWritableRackRequest) SetWeightUnitNil(b bool)`
+
+ SetWeightUnitNil sets the value for WeightUnit to be an explicit nil
+
+### UnsetWeightUnit
+`func (o *PatchedWritableRackRequest) UnsetWeightUnit()`
+
+UnsetWeightUnit ensures that no value is present for WeightUnit, not even an explicit nil
 ### GetDescUnits
 
 `func (o *PatchedWritableRackRequest) GetDescUnits() bool`
@@ -579,6 +637,41 @@ HasOuterWidth returns a boolean if a field has been set.
 `func (o *PatchedWritableRackRequest) UnsetOuterWidth()`
 
 UnsetOuterWidth ensures that no value is present for OuterWidth, not even an explicit nil
+### GetOuterHeight
+
+`func (o *PatchedWritableRackRequest) GetOuterHeight() int32`
+
+GetOuterHeight returns the OuterHeight field if non-nil, zero value otherwise.
+
+### GetOuterHeightOk
+
+`func (o *PatchedWritableRackRequest) GetOuterHeightOk() (*int32, bool)`
+
+GetOuterHeightOk returns a tuple with the OuterHeight field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOuterHeight
+
+`func (o *PatchedWritableRackRequest) SetOuterHeight(v int32)`
+
+SetOuterHeight sets OuterHeight field to given value.
+
+### HasOuterHeight
+
+`func (o *PatchedWritableRackRequest) HasOuterHeight() bool`
+
+HasOuterHeight returns a boolean if a field has been set.
+
+### SetOuterHeightNil
+
+`func (o *PatchedWritableRackRequest) SetOuterHeightNil(b bool)`
+
+ SetOuterHeightNil sets the value for OuterHeight to be an explicit nil
+
+### UnsetOuterHeight
+`func (o *PatchedWritableRackRequest) UnsetOuterHeight()`
+
+UnsetOuterHeight ensures that no value is present for OuterHeight, not even an explicit nil
 ### GetOuterDepth
 
 `func (o *PatchedWritableRackRequest) GetOuterDepth() int32`
@@ -639,6 +732,16 @@ SetOuterUnit sets OuterUnit field to given value.
 
 HasOuterUnit returns a boolean if a field has been set.
 
+### SetOuterUnitNil
+
+`func (o *PatchedWritableRackRequest) SetOuterUnitNil(b bool)`
+
+ SetOuterUnitNil sets the value for OuterUnit to be an explicit nil
+
+### UnsetOuterUnit
+`func (o *PatchedWritableRackRequest) UnsetOuterUnit()`
+
+UnsetOuterUnit ensures that no value is present for OuterUnit, not even an explicit nil
 ### GetMountingDepth
 
 `func (o *PatchedWritableRackRequest) GetMountingDepth() int32`
@@ -674,6 +777,41 @@ HasMountingDepth returns a boolean if a field has been set.
 `func (o *PatchedWritableRackRequest) UnsetMountingDepth()`
 
 UnsetMountingDepth ensures that no value is present for MountingDepth, not even an explicit nil
+### GetAirflow
+
+`func (o *PatchedWritableRackRequest) GetAirflow() PatchedWritableRackRequestAirflow`
+
+GetAirflow returns the Airflow field if non-nil, zero value otherwise.
+
+### GetAirflowOk
+
+`func (o *PatchedWritableRackRequest) GetAirflowOk() (*PatchedWritableRackRequestAirflow, bool)`
+
+GetAirflowOk returns a tuple with the Airflow field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAirflow
+
+`func (o *PatchedWritableRackRequest) SetAirflow(v PatchedWritableRackRequestAirflow)`
+
+SetAirflow sets Airflow field to given value.
+
+### HasAirflow
+
+`func (o *PatchedWritableRackRequest) HasAirflow() bool`
+
+HasAirflow returns a boolean if a field has been set.
+
+### SetAirflowNil
+
+`func (o *PatchedWritableRackRequest) SetAirflowNil(b bool)`
+
+ SetAirflowNil sets the value for Airflow to be an explicit nil
+
+### UnsetAirflow
+`func (o *PatchedWritableRackRequest) UnsetAirflow()`
+
+UnsetAirflow ensures that no value is present for Airflow, not even an explicit nil
 ### GetDescription
 
 `func (o *PatchedWritableRackRequest) GetDescription() string`

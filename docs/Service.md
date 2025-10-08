@@ -6,9 +6,11 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **int32** |  | [readonly] 
 **Url** | **string** |  | [readonly] 
+**DisplayUrl** | Pointer to **string** |  | [optional] [readonly] 
 **Display** | **string** |  | [readonly] 
-**Device** | Pointer to [**NullableDevice**](Device.md) |  | [optional] 
-**VirtualMachine** | Pointer to [**NullableVirtualMachine**](VirtualMachine.md) |  | [optional] 
+**ParentObjectType** | **string** |  | 
+**ParentObjectId** | **int64** |  | 
+**Parent** | Pointer to **interface{}** |  | [optional] [readonly] 
 **Name** | **string** |  | 
 **Protocol** | Pointer to [**ServiceProtocol**](ServiceProtocol.md) |  | [optional] 
 **Ports** | **[]int32** |  | 
@@ -17,14 +19,14 @@ Name | Type | Description | Notes
 **Comments** | Pointer to **string** |  | [optional] 
 **Tags** | Pointer to [**[]NestedTag**](NestedTag.md) |  | [optional] 
 **CustomFields** | Pointer to **map[string]interface{}** |  | [optional] 
-**Created** | **NullableTime** |  | [readonly] 
-**LastUpdated** | **NullableTime** |  | [readonly] 
+**Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
+**LastUpdated** | Pointer to **NullableTime** |  | [optional] [readonly] 
 
 ## Methods
 
 ### NewService
 
-`func NewService(id int32, url string, display string, name string, ports []int32, created NullableTime, lastUpdated NullableTime, ) *Service`
+`func NewService(id int32, url string, display string, parentObjectType string, parentObjectId int64, name string, ports []int32, ) *Service`
 
 NewService instantiates a new Service object
 This constructor will assign default values to properties that have it defined,
@@ -79,6 +81,31 @@ and a boolean to check if the value has been set.
 SetUrl sets Url field to given value.
 
 
+### GetDisplayUrl
+
+`func (o *Service) GetDisplayUrl() string`
+
+GetDisplayUrl returns the DisplayUrl field if non-nil, zero value otherwise.
+
+### GetDisplayUrlOk
+
+`func (o *Service) GetDisplayUrlOk() (*string, bool)`
+
+GetDisplayUrlOk returns a tuple with the DisplayUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDisplayUrl
+
+`func (o *Service) SetDisplayUrl(v string)`
+
+SetDisplayUrl sets DisplayUrl field to given value.
+
+### HasDisplayUrl
+
+`func (o *Service) HasDisplayUrl() bool`
+
+HasDisplayUrl returns a boolean if a field has been set.
+
 ### GetDisplay
 
 `func (o *Service) GetDisplay() string`
@@ -99,76 +126,81 @@ and a boolean to check if the value has been set.
 SetDisplay sets Display field to given value.
 
 
-### GetDevice
+### GetParentObjectType
 
-`func (o *Service) GetDevice() Device`
+`func (o *Service) GetParentObjectType() string`
 
-GetDevice returns the Device field if non-nil, zero value otherwise.
+GetParentObjectType returns the ParentObjectType field if non-nil, zero value otherwise.
 
-### GetDeviceOk
+### GetParentObjectTypeOk
 
-`func (o *Service) GetDeviceOk() (*Device, bool)`
+`func (o *Service) GetParentObjectTypeOk() (*string, bool)`
 
-GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
+GetParentObjectTypeOk returns a tuple with the ParentObjectType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevice
+### SetParentObjectType
 
-`func (o *Service) SetDevice(v Device)`
+`func (o *Service) SetParentObjectType(v string)`
 
-SetDevice sets Device field to given value.
+SetParentObjectType sets ParentObjectType field to given value.
 
-### HasDevice
 
-`func (o *Service) HasDevice() bool`
+### GetParentObjectId
 
-HasDevice returns a boolean if a field has been set.
+`func (o *Service) GetParentObjectId() int64`
 
-### SetDeviceNil
+GetParentObjectId returns the ParentObjectId field if non-nil, zero value otherwise.
 
-`func (o *Service) SetDeviceNil(b bool)`
+### GetParentObjectIdOk
 
- SetDeviceNil sets the value for Device to be an explicit nil
+`func (o *Service) GetParentObjectIdOk() (*int64, bool)`
 
-### UnsetDevice
-`func (o *Service) UnsetDevice()`
-
-UnsetDevice ensures that no value is present for Device, not even an explicit nil
-### GetVirtualMachine
-
-`func (o *Service) GetVirtualMachine() VirtualMachine`
-
-GetVirtualMachine returns the VirtualMachine field if non-nil, zero value otherwise.
-
-### GetVirtualMachineOk
-
-`func (o *Service) GetVirtualMachineOk() (*VirtualMachine, bool)`
-
-GetVirtualMachineOk returns a tuple with the VirtualMachine field if it's non-nil, zero value otherwise
+GetParentObjectIdOk returns a tuple with the ParentObjectId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVirtualMachine
+### SetParentObjectId
 
-`func (o *Service) SetVirtualMachine(v VirtualMachine)`
+`func (o *Service) SetParentObjectId(v int64)`
 
-SetVirtualMachine sets VirtualMachine field to given value.
+SetParentObjectId sets ParentObjectId field to given value.
 
-### HasVirtualMachine
 
-`func (o *Service) HasVirtualMachine() bool`
+### GetParent
 
-HasVirtualMachine returns a boolean if a field has been set.
+`func (o *Service) GetParent() interface{}`
 
-### SetVirtualMachineNil
+GetParent returns the Parent field if non-nil, zero value otherwise.
 
-`func (o *Service) SetVirtualMachineNil(b bool)`
+### GetParentOk
 
- SetVirtualMachineNil sets the value for VirtualMachine to be an explicit nil
+`func (o *Service) GetParentOk() (*interface{}, bool)`
 
-### UnsetVirtualMachine
-`func (o *Service) UnsetVirtualMachine()`
+GetParentOk returns a tuple with the Parent field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
 
-UnsetVirtualMachine ensures that no value is present for VirtualMachine, not even an explicit nil
+### SetParent
+
+`func (o *Service) SetParent(v interface{})`
+
+SetParent sets Parent field to given value.
+
+### HasParent
+
+`func (o *Service) HasParent() bool`
+
+HasParent returns a boolean if a field has been set.
+
+### SetParentNil
+
+`func (o *Service) SetParentNil(b bool)`
+
+ SetParentNil sets the value for Parent to be an explicit nil
+
+### UnsetParent
+`func (o *Service) UnsetParent()`
+
+UnsetParent ensures that no value is present for Parent, not even an explicit nil
 ### GetName
 
 `func (o *Service) GetName() string`
@@ -378,6 +410,11 @@ and a boolean to check if the value has been set.
 
 SetCreated sets Created field to given value.
 
+### HasCreated
+
+`func (o *Service) HasCreated() bool`
+
+HasCreated returns a boolean if a field has been set.
 
 ### SetCreatedNil
 
@@ -408,6 +445,11 @@ and a boolean to check if the value has been set.
 
 SetLastUpdated sets LastUpdated field to given value.
 
+### HasLastUpdated
+
+`func (o *Service) HasLastUpdated() bool`
+
+HasLastUpdated returns a boolean if a field has been set.
 
 ### SetLastUpdatedNil
 

@@ -9,9 +9,10 @@ Name | Type | Description | Notes
 **SourceUrl** | Pointer to **string** |  | [optional] 
 **Enabled** | Pointer to **bool** |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
-**Comments** | Pointer to **string** |  | [optional] 
+**SyncInterval** | Pointer to [**NullableDataSourceSyncInterval**](DataSourceSyncInterval.md) |  | [optional] 
 **Parameters** | Pointer to **interface{}** |  | [optional] 
 **IgnoreRules** | Pointer to **string** | Patterns (one per line) matching files to ignore when syncing | [optional] 
+**Comments** | Pointer to **string** |  | [optional] 
 **CustomFields** | Pointer to **map[string]interface{}** |  | [optional] 
 
 ## Methods
@@ -158,31 +159,41 @@ SetDescription sets Description field to given value.
 
 HasDescription returns a boolean if a field has been set.
 
-### GetComments
+### GetSyncInterval
 
-`func (o *PatchedWritableDataSourceRequest) GetComments() string`
+`func (o *PatchedWritableDataSourceRequest) GetSyncInterval() DataSourceSyncInterval`
 
-GetComments returns the Comments field if non-nil, zero value otherwise.
+GetSyncInterval returns the SyncInterval field if non-nil, zero value otherwise.
 
-### GetCommentsOk
+### GetSyncIntervalOk
 
-`func (o *PatchedWritableDataSourceRequest) GetCommentsOk() (*string, bool)`
+`func (o *PatchedWritableDataSourceRequest) GetSyncIntervalOk() (*DataSourceSyncInterval, bool)`
 
-GetCommentsOk returns a tuple with the Comments field if it's non-nil, zero value otherwise
+GetSyncIntervalOk returns a tuple with the SyncInterval field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetComments
+### SetSyncInterval
 
-`func (o *PatchedWritableDataSourceRequest) SetComments(v string)`
+`func (o *PatchedWritableDataSourceRequest) SetSyncInterval(v DataSourceSyncInterval)`
 
-SetComments sets Comments field to given value.
+SetSyncInterval sets SyncInterval field to given value.
 
-### HasComments
+### HasSyncInterval
 
-`func (o *PatchedWritableDataSourceRequest) HasComments() bool`
+`func (o *PatchedWritableDataSourceRequest) HasSyncInterval() bool`
 
-HasComments returns a boolean if a field has been set.
+HasSyncInterval returns a boolean if a field has been set.
 
+### SetSyncIntervalNil
+
+`func (o *PatchedWritableDataSourceRequest) SetSyncIntervalNil(b bool)`
+
+ SetSyncIntervalNil sets the value for SyncInterval to be an explicit nil
+
+### UnsetSyncInterval
+`func (o *PatchedWritableDataSourceRequest) UnsetSyncInterval()`
+
+UnsetSyncInterval ensures that no value is present for SyncInterval, not even an explicit nil
 ### GetParameters
 
 `func (o *PatchedWritableDataSourceRequest) GetParameters() interface{}`
@@ -242,6 +253,31 @@ SetIgnoreRules sets IgnoreRules field to given value.
 `func (o *PatchedWritableDataSourceRequest) HasIgnoreRules() bool`
 
 HasIgnoreRules returns a boolean if a field has been set.
+
+### GetComments
+
+`func (o *PatchedWritableDataSourceRequest) GetComments() string`
+
+GetComments returns the Comments field if non-nil, zero value otherwise.
+
+### GetCommentsOk
+
+`func (o *PatchedWritableDataSourceRequest) GetCommentsOk() (*string, bool)`
+
+GetCommentsOk returns a tuple with the Comments field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetComments
+
+`func (o *PatchedWritableDataSourceRequest) SetComments(v string)`
+
+SetComments sets Comments field to given value.
+
+### HasComments
+
+`func (o *PatchedWritableDataSourceRequest) HasComments() bool`
+
+HasComments returns a boolean if a field has been set.
 
 ### GetCustomFields
 

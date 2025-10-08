@@ -11,6 +11,8 @@
 
 * `IEC_60320_C16` (value: `"iec-60320-c16"`)
 
+* `IEC_60320_C18` (value: `"iec-60320-c18"`)
+
 * `IEC_60320_C20` (value: `"iec-60320-c20"`)
 
 * `IEC_60320_C22` (value: `"iec-60320-c22"`)
@@ -124,6 +126,8 @@
 * `NEMA_L21_20P` (value: `"nema-l21-20p"`)
 
 * `NEMA_L21_30P` (value: `"nema-l21-30p"`)
+
+* `NEMA_L22_20P` (value: `"nema-l22-20p"`)
 
 * `NEMA_L22_30P` (value: `"nema-l22-30p"`)
 

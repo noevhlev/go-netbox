@@ -8,8 +8,8 @@ Name | Type | Description | Notes
 **Slug** | Pointer to **string** |  | [optional] 
 **ScopeType** | Pointer to **NullableString** |  | [optional] 
 **ScopeId** | Pointer to **NullableInt32** |  | [optional] 
-**MinVid** | Pointer to **int32** | Lowest permissible ID of a child VLAN | [optional] 
-**MaxVid** | Pointer to **int32** | Highest permissible ID of a child VLAN | [optional] 
+**VidRanges** | Pointer to [**[][][]int32**]([][]int32.md) |  | [optional] 
+**Tenant** | Pointer to [**NullableASNRangeRequestTenant**](ASNRangeRequestTenant.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
 **CustomFields** | Pointer to **map[string]interface{}** |  | [optional] 
@@ -153,56 +153,66 @@ HasScopeId returns a boolean if a field has been set.
 `func (o *PatchedVLANGroupRequest) UnsetScopeId()`
 
 UnsetScopeId ensures that no value is present for ScopeId, not even an explicit nil
-### GetMinVid
+### GetVidRanges
 
-`func (o *PatchedVLANGroupRequest) GetMinVid() int32`
+`func (o *PatchedVLANGroupRequest) GetVidRanges() [][][]int32`
 
-GetMinVid returns the MinVid field if non-nil, zero value otherwise.
+GetVidRanges returns the VidRanges field if non-nil, zero value otherwise.
 
-### GetMinVidOk
+### GetVidRangesOk
 
-`func (o *PatchedVLANGroupRequest) GetMinVidOk() (*int32, bool)`
+`func (o *PatchedVLANGroupRequest) GetVidRangesOk() (*[][][]int32, bool)`
 
-GetMinVidOk returns a tuple with the MinVid field if it's non-nil, zero value otherwise
+GetVidRangesOk returns a tuple with the VidRanges field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMinVid
+### SetVidRanges
 
-`func (o *PatchedVLANGroupRequest) SetMinVid(v int32)`
+`func (o *PatchedVLANGroupRequest) SetVidRanges(v [][][]int32)`
 
-SetMinVid sets MinVid field to given value.
+SetVidRanges sets VidRanges field to given value.
 
-### HasMinVid
+### HasVidRanges
 
-`func (o *PatchedVLANGroupRequest) HasMinVid() bool`
+`func (o *PatchedVLANGroupRequest) HasVidRanges() bool`
 
-HasMinVid returns a boolean if a field has been set.
+HasVidRanges returns a boolean if a field has been set.
 
-### GetMaxVid
+### GetTenant
 
-`func (o *PatchedVLANGroupRequest) GetMaxVid() int32`
+`func (o *PatchedVLANGroupRequest) GetTenant() ASNRangeRequestTenant`
 
-GetMaxVid returns the MaxVid field if non-nil, zero value otherwise.
+GetTenant returns the Tenant field if non-nil, zero value otherwise.
 
-### GetMaxVidOk
+### GetTenantOk
 
-`func (o *PatchedVLANGroupRequest) GetMaxVidOk() (*int32, bool)`
+`func (o *PatchedVLANGroupRequest) GetTenantOk() (*ASNRangeRequestTenant, bool)`
 
-GetMaxVidOk returns a tuple with the MaxVid field if it's non-nil, zero value otherwise
+GetTenantOk returns a tuple with the Tenant field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMaxVid
+### SetTenant
 
-`func (o *PatchedVLANGroupRequest) SetMaxVid(v int32)`
+`func (o *PatchedVLANGroupRequest) SetTenant(v ASNRangeRequestTenant)`
 
-SetMaxVid sets MaxVid field to given value.
+SetTenant sets Tenant field to given value.
 
-### HasMaxVid
+### HasTenant
 
-`func (o *PatchedVLANGroupRequest) HasMaxVid() bool`
+`func (o *PatchedVLANGroupRequest) HasTenant() bool`
 
-HasMaxVid returns a boolean if a field has been set.
+HasTenant returns a boolean if a field has been set.
 
+### SetTenantNil
+
+`func (o *PatchedVLANGroupRequest) SetTenantNil(b bool)`
+
+ SetTenantNil sets the value for Tenant to be an explicit nil
+
+### UnsetTenant
+`func (o *PatchedVLANGroupRequest) UnsetTenant()`
+
+UnsetTenant ensures that no value is present for Tenant, not even an explicit nil
 ### GetDescription
 
 `func (o *PatchedVLANGroupRequest) GetDescription() string`

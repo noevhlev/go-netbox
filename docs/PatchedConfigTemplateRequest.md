@@ -6,9 +6,13 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | Pointer to **string** |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
-**EnvironmentParams** | Pointer to **interface{}** | Any &lt;a href&#x3D;\&quot;https://jinja.palletsprojects.com/en/3.1.x/api/#jinja2.Environment\&quot;&gt;additional parameters&lt;/a&gt; to pass when constructing the Jinja2 environment. | [optional] 
-**TemplateCode** | Pointer to **string** | Jinja2 template code. | [optional] 
-**DataSource** | Pointer to [**DataSourceRequest**](DataSourceRequest.md) |  | [optional] 
+**EnvironmentParams** | Pointer to **interface{}** | Any &lt;a href&#x3D;\&quot;https://jinja.palletsprojects.com/en/stable/api/#jinja2.Environment\&quot;&gt;additional parameters&lt;/a&gt; to pass when constructing the Jinja environment | [optional] 
+**TemplateCode** | Pointer to **string** | Jinja template code. | [optional] 
+**MimeType** | Pointer to **string** | Defaults to &lt;code&gt;text/plain; charset&#x3D;utf-8&lt;/code&gt; | [optional] 
+**FileName** | Pointer to **string** | Filename to give to the rendered export file | [optional] 
+**FileExtension** | Pointer to **string** | Extension to append to the rendered filename | [optional] 
+**AsAttachment** | Pointer to **bool** | Download file as attachment | [optional] 
+**DataSource** | Pointer to [**ConfigContextRequestDataSource**](ConfigContextRequestDataSource.md) |  | [optional] 
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
 
 ## Methods
@@ -140,22 +144,122 @@ SetTemplateCode sets TemplateCode field to given value.
 
 HasTemplateCode returns a boolean if a field has been set.
 
+### GetMimeType
+
+`func (o *PatchedConfigTemplateRequest) GetMimeType() string`
+
+GetMimeType returns the MimeType field if non-nil, zero value otherwise.
+
+### GetMimeTypeOk
+
+`func (o *PatchedConfigTemplateRequest) GetMimeTypeOk() (*string, bool)`
+
+GetMimeTypeOk returns a tuple with the MimeType field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMimeType
+
+`func (o *PatchedConfigTemplateRequest) SetMimeType(v string)`
+
+SetMimeType sets MimeType field to given value.
+
+### HasMimeType
+
+`func (o *PatchedConfigTemplateRequest) HasMimeType() bool`
+
+HasMimeType returns a boolean if a field has been set.
+
+### GetFileName
+
+`func (o *PatchedConfigTemplateRequest) GetFileName() string`
+
+GetFileName returns the FileName field if non-nil, zero value otherwise.
+
+### GetFileNameOk
+
+`func (o *PatchedConfigTemplateRequest) GetFileNameOk() (*string, bool)`
+
+GetFileNameOk returns a tuple with the FileName field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFileName
+
+`func (o *PatchedConfigTemplateRequest) SetFileName(v string)`
+
+SetFileName sets FileName field to given value.
+
+### HasFileName
+
+`func (o *PatchedConfigTemplateRequest) HasFileName() bool`
+
+HasFileName returns a boolean if a field has been set.
+
+### GetFileExtension
+
+`func (o *PatchedConfigTemplateRequest) GetFileExtension() string`
+
+GetFileExtension returns the FileExtension field if non-nil, zero value otherwise.
+
+### GetFileExtensionOk
+
+`func (o *PatchedConfigTemplateRequest) GetFileExtensionOk() (*string, bool)`
+
+GetFileExtensionOk returns a tuple with the FileExtension field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFileExtension
+
+`func (o *PatchedConfigTemplateRequest) SetFileExtension(v string)`
+
+SetFileExtension sets FileExtension field to given value.
+
+### HasFileExtension
+
+`func (o *PatchedConfigTemplateRequest) HasFileExtension() bool`
+
+HasFileExtension returns a boolean if a field has been set.
+
+### GetAsAttachment
+
+`func (o *PatchedConfigTemplateRequest) GetAsAttachment() bool`
+
+GetAsAttachment returns the AsAttachment field if non-nil, zero value otherwise.
+
+### GetAsAttachmentOk
+
+`func (o *PatchedConfigTemplateRequest) GetAsAttachmentOk() (*bool, bool)`
+
+GetAsAttachmentOk returns a tuple with the AsAttachment field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAsAttachment
+
+`func (o *PatchedConfigTemplateRequest) SetAsAttachment(v bool)`
+
+SetAsAttachment sets AsAttachment field to given value.
+
+### HasAsAttachment
+
+`func (o *PatchedConfigTemplateRequest) HasAsAttachment() bool`
+
+HasAsAttachment returns a boolean if a field has been set.
+
 ### GetDataSource
 
-`func (o *PatchedConfigTemplateRequest) GetDataSource() DataSourceRequest`
+`func (o *PatchedConfigTemplateRequest) GetDataSource() ConfigContextRequestDataSource`
 
 GetDataSource returns the DataSource field if non-nil, zero value otherwise.
 
 ### GetDataSourceOk
 
-`func (o *PatchedConfigTemplateRequest) GetDataSourceOk() (*DataSourceRequest, bool)`
+`func (o *PatchedConfigTemplateRequest) GetDataSourceOk() (*ConfigContextRequestDataSource, bool)`
 
 GetDataSourceOk returns a tuple with the DataSource field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataSource
 
-`func (o *PatchedConfigTemplateRequest) SetDataSource(v DataSourceRequest)`
+`func (o *PatchedConfigTemplateRequest) SetDataSource(v ConfigContextRequestDataSource)`
 
 SetDataSource sets DataSource field to given value.
 

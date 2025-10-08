@@ -4,13 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Device** | Pointer to [**DeviceRequest**](DeviceRequest.md) |  | [optional] 
-**Module** | Pointer to [**NullableModuleRequest**](ModuleRequest.md) |  | [optional] 
+**Device** | Pointer to [**BriefInterfaceRequestDevice**](BriefInterfaceRequestDevice.md) |  | [optional] 
+**Module** | Pointer to [**NullableAssetRequestModule**](AssetRequestModule.md) |  | [optional] 
 **Name** | Pointer to **string** |  | [optional] 
 **Label** | Pointer to **string** | Physical label | [optional] 
-**Type** | Pointer to [**PatchedWritablePowerOutletRequestType**](PatchedWritablePowerOutletRequestType.md) |  | [optional] 
-**PowerPort** | Pointer to [**NullablePowerPortRequest**](PowerPortRequest.md) |  | [optional] 
-**FeedLeg** | Pointer to [**PatchedWritablePowerOutletRequestFeedLeg**](PatchedWritablePowerOutletRequestFeedLeg.md) |  | [optional] 
+**Type** | Pointer to [**NullablePatchedWritablePowerOutletRequestType**](PatchedWritablePowerOutletRequestType.md) |  | [optional] 
+**Status** | Pointer to [**PatchedWritablePowerOutletRequestStatus**](PatchedWritablePowerOutletRequestStatus.md) |  | [optional] 
+**Color** | Pointer to **string** |  | [optional] 
+**PowerPort** | Pointer to [**NullablePatchedWritablePowerOutletRequestPowerPort**](PatchedWritablePowerOutletRequestPowerPort.md) |  | [optional] 
+**FeedLeg** | Pointer to [**NullablePatchedWritablePowerOutletRequestFeedLeg**](PatchedWritablePowerOutletRequestFeedLeg.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **MarkConnected** | Pointer to **bool** | Treat as if a cable is connected | [optional] 
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
@@ -37,20 +39,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetDevice
 
-`func (o *PatchedWritablePowerOutletRequest) GetDevice() DeviceRequest`
+`func (o *PatchedWritablePowerOutletRequest) GetDevice() BriefInterfaceRequestDevice`
 
 GetDevice returns the Device field if non-nil, zero value otherwise.
 
 ### GetDeviceOk
 
-`func (o *PatchedWritablePowerOutletRequest) GetDeviceOk() (*DeviceRequest, bool)`
+`func (o *PatchedWritablePowerOutletRequest) GetDeviceOk() (*BriefInterfaceRequestDevice, bool)`
 
 GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDevice
 
-`func (o *PatchedWritablePowerOutletRequest) SetDevice(v DeviceRequest)`
+`func (o *PatchedWritablePowerOutletRequest) SetDevice(v BriefInterfaceRequestDevice)`
 
 SetDevice sets Device field to given value.
 
@@ -62,20 +64,20 @@ HasDevice returns a boolean if a field has been set.
 
 ### GetModule
 
-`func (o *PatchedWritablePowerOutletRequest) GetModule() ModuleRequest`
+`func (o *PatchedWritablePowerOutletRequest) GetModule() AssetRequestModule`
 
 GetModule returns the Module field if non-nil, zero value otherwise.
 
 ### GetModuleOk
 
-`func (o *PatchedWritablePowerOutletRequest) GetModuleOk() (*ModuleRequest, bool)`
+`func (o *PatchedWritablePowerOutletRequest) GetModuleOk() (*AssetRequestModule, bool)`
 
 GetModuleOk returns a tuple with the Module field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetModule
 
-`func (o *PatchedWritablePowerOutletRequest) SetModule(v ModuleRequest)`
+`func (o *PatchedWritablePowerOutletRequest) SetModule(v AssetRequestModule)`
 
 SetModule sets Module field to given value.
 
@@ -170,22 +172,82 @@ SetType sets Type field to given value.
 
 HasType returns a boolean if a field has been set.
 
+### SetTypeNil
+
+`func (o *PatchedWritablePowerOutletRequest) SetTypeNil(b bool)`
+
+ SetTypeNil sets the value for Type to be an explicit nil
+
+### UnsetType
+`func (o *PatchedWritablePowerOutletRequest) UnsetType()`
+
+UnsetType ensures that no value is present for Type, not even an explicit nil
+### GetStatus
+
+`func (o *PatchedWritablePowerOutletRequest) GetStatus() PatchedWritablePowerOutletRequestStatus`
+
+GetStatus returns the Status field if non-nil, zero value otherwise.
+
+### GetStatusOk
+
+`func (o *PatchedWritablePowerOutletRequest) GetStatusOk() (*PatchedWritablePowerOutletRequestStatus, bool)`
+
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStatus
+
+`func (o *PatchedWritablePowerOutletRequest) SetStatus(v PatchedWritablePowerOutletRequestStatus)`
+
+SetStatus sets Status field to given value.
+
+### HasStatus
+
+`func (o *PatchedWritablePowerOutletRequest) HasStatus() bool`
+
+HasStatus returns a boolean if a field has been set.
+
+### GetColor
+
+`func (o *PatchedWritablePowerOutletRequest) GetColor() string`
+
+GetColor returns the Color field if non-nil, zero value otherwise.
+
+### GetColorOk
+
+`func (o *PatchedWritablePowerOutletRequest) GetColorOk() (*string, bool)`
+
+GetColorOk returns a tuple with the Color field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetColor
+
+`func (o *PatchedWritablePowerOutletRequest) SetColor(v string)`
+
+SetColor sets Color field to given value.
+
+### HasColor
+
+`func (o *PatchedWritablePowerOutletRequest) HasColor() bool`
+
+HasColor returns a boolean if a field has been set.
+
 ### GetPowerPort
 
-`func (o *PatchedWritablePowerOutletRequest) GetPowerPort() PowerPortRequest`
+`func (o *PatchedWritablePowerOutletRequest) GetPowerPort() PatchedWritablePowerOutletRequestPowerPort`
 
 GetPowerPort returns the PowerPort field if non-nil, zero value otherwise.
 
 ### GetPowerPortOk
 
-`func (o *PatchedWritablePowerOutletRequest) GetPowerPortOk() (*PowerPortRequest, bool)`
+`func (o *PatchedWritablePowerOutletRequest) GetPowerPortOk() (*PatchedWritablePowerOutletRequestPowerPort, bool)`
 
 GetPowerPortOk returns a tuple with the PowerPort field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPowerPort
 
-`func (o *PatchedWritablePowerOutletRequest) SetPowerPort(v PowerPortRequest)`
+`func (o *PatchedWritablePowerOutletRequest) SetPowerPort(v PatchedWritablePowerOutletRequestPowerPort)`
 
 SetPowerPort sets PowerPort field to given value.
 
@@ -230,6 +292,16 @@ SetFeedLeg sets FeedLeg field to given value.
 
 HasFeedLeg returns a boolean if a field has been set.
 
+### SetFeedLegNil
+
+`func (o *PatchedWritablePowerOutletRequest) SetFeedLegNil(b bool)`
+
+ SetFeedLegNil sets the value for FeedLeg to be an explicit nil
+
+### UnsetFeedLeg
+`func (o *PatchedWritablePowerOutletRequest) UnsetFeedLeg()`
+
+UnsetFeedLeg ensures that no value is present for FeedLeg, not even an explicit nil
 ### GetDescription
 
 `func (o *PatchedWritablePowerOutletRequest) GetDescription() string`

@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Device** | Pointer to [**NullableDeviceRequest**](DeviceRequest.md) |  | [optional] 
-**VirtualMachine** | Pointer to [**NullableVirtualMachineRequest**](VirtualMachineRequest.md) |  | [optional] 
+**ParentObjectType** | Pointer to **string** |  | [optional] 
+**ParentObjectId** | Pointer to **int64** |  | [optional] 
 **Name** | Pointer to **string** |  | [optional] 
 **Protocol** | Pointer to [**PatchedWritableServiceRequestProtocol**](PatchedWritableServiceRequestProtocol.md) |  | [optional] 
 **Ports** | Pointer to **[]int32** |  | [optional] 
@@ -34,76 +34,56 @@ NewPatchedWritableServiceRequestWithDefaults instantiates a new PatchedWritableS
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDevice
+### GetParentObjectType
 
-`func (o *PatchedWritableServiceRequest) GetDevice() DeviceRequest`
+`func (o *PatchedWritableServiceRequest) GetParentObjectType() string`
 
-GetDevice returns the Device field if non-nil, zero value otherwise.
+GetParentObjectType returns the ParentObjectType field if non-nil, zero value otherwise.
 
-### GetDeviceOk
+### GetParentObjectTypeOk
 
-`func (o *PatchedWritableServiceRequest) GetDeviceOk() (*DeviceRequest, bool)`
+`func (o *PatchedWritableServiceRequest) GetParentObjectTypeOk() (*string, bool)`
 
-GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
+GetParentObjectTypeOk returns a tuple with the ParentObjectType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevice
+### SetParentObjectType
 
-`func (o *PatchedWritableServiceRequest) SetDevice(v DeviceRequest)`
+`func (o *PatchedWritableServiceRequest) SetParentObjectType(v string)`
 
-SetDevice sets Device field to given value.
+SetParentObjectType sets ParentObjectType field to given value.
 
-### HasDevice
+### HasParentObjectType
 
-`func (o *PatchedWritableServiceRequest) HasDevice() bool`
+`func (o *PatchedWritableServiceRequest) HasParentObjectType() bool`
 
-HasDevice returns a boolean if a field has been set.
+HasParentObjectType returns a boolean if a field has been set.
 
-### SetDeviceNil
+### GetParentObjectId
 
-`func (o *PatchedWritableServiceRequest) SetDeviceNil(b bool)`
+`func (o *PatchedWritableServiceRequest) GetParentObjectId() int64`
 
- SetDeviceNil sets the value for Device to be an explicit nil
+GetParentObjectId returns the ParentObjectId field if non-nil, zero value otherwise.
 
-### UnsetDevice
-`func (o *PatchedWritableServiceRequest) UnsetDevice()`
+### GetParentObjectIdOk
 
-UnsetDevice ensures that no value is present for Device, not even an explicit nil
-### GetVirtualMachine
+`func (o *PatchedWritableServiceRequest) GetParentObjectIdOk() (*int64, bool)`
 
-`func (o *PatchedWritableServiceRequest) GetVirtualMachine() VirtualMachineRequest`
-
-GetVirtualMachine returns the VirtualMachine field if non-nil, zero value otherwise.
-
-### GetVirtualMachineOk
-
-`func (o *PatchedWritableServiceRequest) GetVirtualMachineOk() (*VirtualMachineRequest, bool)`
-
-GetVirtualMachineOk returns a tuple with the VirtualMachine field if it's non-nil, zero value otherwise
+GetParentObjectIdOk returns a tuple with the ParentObjectId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVirtualMachine
+### SetParentObjectId
 
-`func (o *PatchedWritableServiceRequest) SetVirtualMachine(v VirtualMachineRequest)`
+`func (o *PatchedWritableServiceRequest) SetParentObjectId(v int64)`
 
-SetVirtualMachine sets VirtualMachine field to given value.
+SetParentObjectId sets ParentObjectId field to given value.
 
-### HasVirtualMachine
+### HasParentObjectId
 
-`func (o *PatchedWritableServiceRequest) HasVirtualMachine() bool`
+`func (o *PatchedWritableServiceRequest) HasParentObjectId() bool`
 
-HasVirtualMachine returns a boolean if a field has been set.
+HasParentObjectId returns a boolean if a field has been set.
 
-### SetVirtualMachineNil
-
-`func (o *PatchedWritableServiceRequest) SetVirtualMachineNil(b bool)`
-
- SetVirtualMachineNil sets the value for VirtualMachine to be an explicit nil
-
-### UnsetVirtualMachine
-`func (o *PatchedWritableServiceRequest) UnsetVirtualMachine()`
-
-UnsetVirtualMachine ensures that no value is present for VirtualMachine, not even an explicit nil
 ### GetName
 
 `func (o *PatchedWritableServiceRequest) GetName() string`

@@ -6,26 +6,29 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **int32** |  | [readonly] 
 **Url** | **string** |  | [readonly] 
+**DisplayUrl** | Pointer to **string** |  | [optional] [readonly] 
 **Display** | **string** |  | [readonly] 
 **ObjectTypes** | **[]string** |  | 
 **Name** | **string** |  | 
 **Description** | Pointer to **string** |  | [optional] 
-**TemplateCode** | **string** | Jinja2 template code. The list of objects being exported is passed as a context variable named &lt;code&gt;queryset&lt;/code&gt;. | 
+**EnvironmentParams** | Pointer to **interface{}** | Any &lt;a href&#x3D;\&quot;https://jinja.palletsprojects.com/en/stable/api/#jinja2.Environment\&quot;&gt;additional parameters&lt;/a&gt; to pass when constructing the Jinja environment | [optional] 
+**TemplateCode** | **string** | Jinja template code. | 
 **MimeType** | Pointer to **string** | Defaults to &lt;code&gt;text/plain; charset&#x3D;utf-8&lt;/code&gt; | [optional] 
+**FileName** | Pointer to **string** | Filename to give to the rendered export file | [optional] 
 **FileExtension** | Pointer to **string** | Extension to append to the rendered filename | [optional] 
 **AsAttachment** | Pointer to **bool** | Download file as attachment | [optional] 
-**DataSource** | Pointer to [**DataSource**](DataSource.md) |  | [optional] 
+**DataSource** | Pointer to [**BriefDataSource**](BriefDataSource.md) |  | [optional] 
 **DataPath** | **string** | Path to remote file (relative to data source root) | [readonly] 
-**DataFile** | [**DataFile**](DataFile.md) |  | [readonly] 
-**DataSynced** | **NullableTime** |  | [readonly] 
-**Created** | **NullableTime** |  | [readonly] 
-**LastUpdated** | **NullableTime** |  | [readonly] 
+**DataFile** | [**BriefDataFile**](BriefDataFile.md) |  | [readonly] 
+**DataSynced** | Pointer to **NullableTime** |  | [optional] [readonly] 
+**Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
+**LastUpdated** | Pointer to **NullableTime** |  | [optional] [readonly] 
 
 ## Methods
 
 ### NewExportTemplate
 
-`func NewExportTemplate(id int32, url string, display string, objectTypes []string, name string, templateCode string, dataPath string, dataFile DataFile, dataSynced NullableTime, created NullableTime, lastUpdated NullableTime, ) *ExportTemplate`
+`func NewExportTemplate(id int32, url string, display string, objectTypes []string, name string, templateCode string, dataPath string, dataFile BriefDataFile, ) *ExportTemplate`
 
 NewExportTemplate instantiates a new ExportTemplate object
 This constructor will assign default values to properties that have it defined,
@@ -79,6 +82,31 @@ and a boolean to check if the value has been set.
 
 SetUrl sets Url field to given value.
 
+
+### GetDisplayUrl
+
+`func (o *ExportTemplate) GetDisplayUrl() string`
+
+GetDisplayUrl returns the DisplayUrl field if non-nil, zero value otherwise.
+
+### GetDisplayUrlOk
+
+`func (o *ExportTemplate) GetDisplayUrlOk() (*string, bool)`
+
+GetDisplayUrlOk returns a tuple with the DisplayUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDisplayUrl
+
+`func (o *ExportTemplate) SetDisplayUrl(v string)`
+
+SetDisplayUrl sets DisplayUrl field to given value.
+
+### HasDisplayUrl
+
+`func (o *ExportTemplate) HasDisplayUrl() bool`
+
+HasDisplayUrl returns a boolean if a field has been set.
 
 ### GetDisplay
 
@@ -165,6 +193,41 @@ SetDescription sets Description field to given value.
 
 HasDescription returns a boolean if a field has been set.
 
+### GetEnvironmentParams
+
+`func (o *ExportTemplate) GetEnvironmentParams() interface{}`
+
+GetEnvironmentParams returns the EnvironmentParams field if non-nil, zero value otherwise.
+
+### GetEnvironmentParamsOk
+
+`func (o *ExportTemplate) GetEnvironmentParamsOk() (*interface{}, bool)`
+
+GetEnvironmentParamsOk returns a tuple with the EnvironmentParams field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEnvironmentParams
+
+`func (o *ExportTemplate) SetEnvironmentParams(v interface{})`
+
+SetEnvironmentParams sets EnvironmentParams field to given value.
+
+### HasEnvironmentParams
+
+`func (o *ExportTemplate) HasEnvironmentParams() bool`
+
+HasEnvironmentParams returns a boolean if a field has been set.
+
+### SetEnvironmentParamsNil
+
+`func (o *ExportTemplate) SetEnvironmentParamsNil(b bool)`
+
+ SetEnvironmentParamsNil sets the value for EnvironmentParams to be an explicit nil
+
+### UnsetEnvironmentParams
+`func (o *ExportTemplate) UnsetEnvironmentParams()`
+
+UnsetEnvironmentParams ensures that no value is present for EnvironmentParams, not even an explicit nil
 ### GetTemplateCode
 
 `func (o *ExportTemplate) GetTemplateCode() string`
@@ -209,6 +272,31 @@ SetMimeType sets MimeType field to given value.
 `func (o *ExportTemplate) HasMimeType() bool`
 
 HasMimeType returns a boolean if a field has been set.
+
+### GetFileName
+
+`func (o *ExportTemplate) GetFileName() string`
+
+GetFileName returns the FileName field if non-nil, zero value otherwise.
+
+### GetFileNameOk
+
+`func (o *ExportTemplate) GetFileNameOk() (*string, bool)`
+
+GetFileNameOk returns a tuple with the FileName field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFileName
+
+`func (o *ExportTemplate) SetFileName(v string)`
+
+SetFileName sets FileName field to given value.
+
+### HasFileName
+
+`func (o *ExportTemplate) HasFileName() bool`
+
+HasFileName returns a boolean if a field has been set.
 
 ### GetFileExtension
 
@@ -262,20 +350,20 @@ HasAsAttachment returns a boolean if a field has been set.
 
 ### GetDataSource
 
-`func (o *ExportTemplate) GetDataSource() DataSource`
+`func (o *ExportTemplate) GetDataSource() BriefDataSource`
 
 GetDataSource returns the DataSource field if non-nil, zero value otherwise.
 
 ### GetDataSourceOk
 
-`func (o *ExportTemplate) GetDataSourceOk() (*DataSource, bool)`
+`func (o *ExportTemplate) GetDataSourceOk() (*BriefDataSource, bool)`
 
 GetDataSourceOk returns a tuple with the DataSource field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataSource
 
-`func (o *ExportTemplate) SetDataSource(v DataSource)`
+`func (o *ExportTemplate) SetDataSource(v BriefDataSource)`
 
 SetDataSource sets DataSource field to given value.
 
@@ -307,20 +395,20 @@ SetDataPath sets DataPath field to given value.
 
 ### GetDataFile
 
-`func (o *ExportTemplate) GetDataFile() DataFile`
+`func (o *ExportTemplate) GetDataFile() BriefDataFile`
 
 GetDataFile returns the DataFile field if non-nil, zero value otherwise.
 
 ### GetDataFileOk
 
-`func (o *ExportTemplate) GetDataFileOk() (*DataFile, bool)`
+`func (o *ExportTemplate) GetDataFileOk() (*BriefDataFile, bool)`
 
 GetDataFileOk returns a tuple with the DataFile field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataFile
 
-`func (o *ExportTemplate) SetDataFile(v DataFile)`
+`func (o *ExportTemplate) SetDataFile(v BriefDataFile)`
 
 SetDataFile sets DataFile field to given value.
 
@@ -344,6 +432,11 @@ and a boolean to check if the value has been set.
 
 SetDataSynced sets DataSynced field to given value.
 
+### HasDataSynced
+
+`func (o *ExportTemplate) HasDataSynced() bool`
+
+HasDataSynced returns a boolean if a field has been set.
 
 ### SetDataSyncedNil
 
@@ -374,6 +467,11 @@ and a boolean to check if the value has been set.
 
 SetCreated sets Created field to given value.
 
+### HasCreated
+
+`func (o *ExportTemplate) HasCreated() bool`
+
+HasCreated returns a boolean if a field has been set.
 
 ### SetCreatedNil
 
@@ -404,6 +502,11 @@ and a boolean to check if the value has been set.
 
 SetLastUpdated sets LastUpdated field to given value.
 
+### HasLastUpdated
+
+`func (o *ExportTemplate) HasLastUpdated() bool`
+
+HasLastUpdated returns a boolean if a field has been set.
 
 ### SetLastUpdatedNil
 
