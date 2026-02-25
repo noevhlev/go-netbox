@@ -7,6 +7,8 @@
 
 * `DEPRECATED` (value: `"deprecated"`)
 
+* `NULL` (value: `"null"`)
+
 * `RESERVED` (value: `"reserved"`)
 
 

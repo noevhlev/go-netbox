@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
 **CustomFields** | Pointer to **map[string]interface{}** |  | [optional] 
 **MarkPopulated** | Pointer to **bool** | Prevent the creation of IP addresses within this range | [optional] 
-**MarkUtilized** | Pointer to **bool** | Report space as 100% utilized | [optional] 
+**MarkUtilized** | Pointer to **bool** | Report space as fully utilized | [optional] 
 
 ## Methods
 

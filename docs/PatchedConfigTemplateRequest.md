@@ -12,7 +12,8 @@ Name | Type | Description | Notes
 **FileName** | Pointer to **string** | Filename to give to the rendered export file | [optional] 
 **FileExtension** | Pointer to **string** | Extension to append to the rendered filename | [optional] 
 **AsAttachment** | Pointer to **bool** | Download file as attachment | [optional] 
-**DataSource** | Pointer to [**ConfigContextRequestDataSource**](ConfigContextRequestDataSource.md) |  | [optional] 
+**DataSource** | Pointer to [**ConfigContextProfileRequestDataSource**](ConfigContextProfileRequestDataSource.md) |  | [optional] 
+**AutoSyncEnabled** | Pointer to **bool** | Enable automatic synchronization of data when the data file is updated | [optional] 
 **Tags** | Pointer to [**[]NestedTagRequest**](NestedTagRequest.md) |  | [optional] 
 
 ## Methods
@@ -246,20 +247,20 @@ HasAsAttachment returns a boolean if a field has been set.
 
 ### GetDataSource
 
-`func (o *PatchedConfigTemplateRequest) GetDataSource() ConfigContextRequestDataSource`
+`func (o *PatchedConfigTemplateRequest) GetDataSource() ConfigContextProfileRequestDataSource`
 
 GetDataSource returns the DataSource field if non-nil, zero value otherwise.
 
 ### GetDataSourceOk
 
-`func (o *PatchedConfigTemplateRequest) GetDataSourceOk() (*ConfigContextRequestDataSource, bool)`
+`func (o *PatchedConfigTemplateRequest) GetDataSourceOk() (*ConfigContextProfileRequestDataSource, bool)`
 
 GetDataSourceOk returns a tuple with the DataSource field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataSource
 
-`func (o *PatchedConfigTemplateRequest) SetDataSource(v ConfigContextRequestDataSource)`
+`func (o *PatchedConfigTemplateRequest) SetDataSource(v ConfigContextProfileRequestDataSource)`
 
 SetDataSource sets DataSource field to given value.
 
@@ -268,6 +269,31 @@ SetDataSource sets DataSource field to given value.
 `func (o *PatchedConfigTemplateRequest) HasDataSource() bool`
 
 HasDataSource returns a boolean if a field has been set.
+
+### GetAutoSyncEnabled
+
+`func (o *PatchedConfigTemplateRequest) GetAutoSyncEnabled() bool`
+
+GetAutoSyncEnabled returns the AutoSyncEnabled field if non-nil, zero value otherwise.
+
+### GetAutoSyncEnabledOk
+
+`func (o *PatchedConfigTemplateRequest) GetAutoSyncEnabledOk() (*bool, bool)`
+
+GetAutoSyncEnabledOk returns a tuple with the AutoSyncEnabled field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAutoSyncEnabled
+
+`func (o *PatchedConfigTemplateRequest) SetAutoSyncEnabled(v bool)`
+
+SetAutoSyncEnabled sets AutoSyncEnabled field to given value.
+
+### HasAutoSyncEnabled
+
+`func (o *PatchedConfigTemplateRequest) HasAutoSyncEnabled() bool`
+
+HasAutoSyncEnabled returns a boolean if a field has been set.
 
 ### GetTags
 

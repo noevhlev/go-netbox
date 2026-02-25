@@ -377,7 +377,7 @@ Name | Type | Description  | Notes
 
 ## IpamAggregatesCreate
 
-> Aggregate IpamAggregatesCreate(ctx).WritableAggregateRequest(writableAggregateRequest).Execute()
+> Aggregate IpamAggregatesCreate(ctx).IpamAggregatesCreateRequest(ipamAggregatesCreateRequest).Execute()
 
 
 
@@ -396,11 +396,11 @@ import (
 )
 
 func main() {
-	writableAggregateRequest := *openapiclient.NewWritableAggregateRequest("Prefix_example", openapiclient.ASNRangeRequest_rir{BriefRIRRequest: openapiclient.NewBriefRIRRequest("Name_example", "Slug_example")}) // WritableAggregateRequest | 
+	ipamAggregatesCreateRequest := openapiclient.ipam_aggregates_create_request{WritableAggregateRequest: openapiclient.NewWritableAggregateRequest("Prefix_example", openapiclient.ASNRangeRequest_rir{BriefRIRRequest: openapiclient.NewBriefRIRRequest("Name_example", "Slug_example")})} // IpamAggregatesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamAggregatesCreate(context.Background()).WritableAggregateRequest(writableAggregateRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamAggregatesCreate(context.Background()).IpamAggregatesCreateRequest(ipamAggregatesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamAggregatesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -421,7 +421,7 @@ Other parameters are passed through a pointer to a apiIpamAggregatesCreateReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableAggregateRequest** | [**WritableAggregateRequest**](WritableAggregateRequest.md) |  | 
+ **ipamAggregatesCreateRequest** | [**IpamAggregatesCreateRequest**](IpamAggregatesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -592,8 +592,8 @@ func main() {
 	rirIdN := []int32{int32(123)} // []int32 | RIR (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -688,8 +688,8 @@ Name | Type | Description  | Notes
  **rirIdN** | **[]int32** | RIR (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -1272,7 +1272,7 @@ Name | Type | Description  | Notes
 
 ## IpamAsnRangesCreate
 
-> ASNRange IpamAsnRangesCreate(ctx).ASNRangeRequest(aSNRangeRequest).Execute()
+> ASNRange IpamAsnRangesCreate(ctx).IpamAsnRangesCreateRequest(ipamAsnRangesCreateRequest).Execute()
 
 
 
@@ -1291,11 +1291,11 @@ import (
 )
 
 func main() {
-	aSNRangeRequest := *openapiclient.NewASNRangeRequest("Name_example", "Slug_example", openapiclient.ASNRangeRequest_rir{BriefRIRRequest: openapiclient.NewBriefRIRRequest("Name_example", "Slug_example")}, int64(123), int64(123)) // ASNRangeRequest | 
+	ipamAsnRangesCreateRequest := openapiclient.ipam_asn_ranges_create_request{ASNRangeRequest: openapiclient.NewASNRangeRequest("Name_example", "Slug_example", openapiclient.ASNRangeRequest_rir{BriefRIRRequest: openapiclient.NewBriefRIRRequest("Name_example", "Slug_example")}, int64(123), int64(123))} // IpamAsnRangesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamAsnRangesCreate(context.Background()).ASNRangeRequest(aSNRangeRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamAsnRangesCreate(context.Background()).IpamAsnRangesCreateRequest(ipamAsnRangesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamAsnRangesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1316,7 +1316,7 @@ Other parameters are passed through a pointer to a apiIpamAsnRangesCreateRequest
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **aSNRangeRequest** | [**ASNRangeRequest**](ASNRangeRequest.md) |  | 
+ **ipamAsnRangesCreateRequest** | [**IpamAsnRangesCreateRequest**](IpamAsnRangesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1512,8 +1512,8 @@ func main() {
 	startN := []int32{int32(123)} // []int32 |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -1633,8 +1633,8 @@ Name | Type | Description  | Notes
  **startN** | **[]int32** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -2075,7 +2075,7 @@ Name | Type | Description  | Notes
 
 ## IpamAsnsCreate
 
-> ASN IpamAsnsCreate(ctx).ASNRequest(aSNRequest).Execute()
+> ASN IpamAsnsCreate(ctx).IpamAsnsCreateRequest(ipamAsnsCreateRequest).Execute()
 
 
 
@@ -2094,11 +2094,11 @@ import (
 )
 
 func main() {
-	aSNRequest := *openapiclient.NewASNRequest(int64(123)) // ASNRequest | 
+	ipamAsnsCreateRequest := openapiclient.ipam_asns_create_request{ASNRequest: openapiclient.NewASNRequest(int64(123))} // IpamAsnsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamAsnsCreate(context.Background()).ASNRequest(aSNRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamAsnsCreate(context.Background()).IpamAsnsCreateRequest(ipamAsnsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamAsnsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2119,7 +2119,7 @@ Other parameters are passed through a pointer to a apiIpamAsnsCreateRequest stru
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **aSNRequest** | [**ASNRequest**](ASNRequest.md) |  | 
+ **ipamAsnsCreateRequest** | [**IpamAsnsCreateRequest**](IpamAsnsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2294,8 +2294,8 @@ func main() {
 	siteIdN := []int32{int32(123)} // []int32 | Site (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -2394,8 +2394,8 @@ Name | Type | Description  | Notes
  **siteIdN** | **[]int32** | Site (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -2836,7 +2836,7 @@ Name | Type | Description  | Notes
 
 ## IpamFhrpGroupAssignmentsCreate
 
-> FHRPGroupAssignment IpamFhrpGroupAssignmentsCreate(ctx).FHRPGroupAssignmentRequest(fHRPGroupAssignmentRequest).Execute()
+> FHRPGroupAssignment IpamFhrpGroupAssignmentsCreate(ctx).IpamFhrpGroupAssignmentsCreateRequest(ipamFhrpGroupAssignmentsCreateRequest).Execute()
 
 
 
@@ -2855,11 +2855,11 @@ import (
 )
 
 func main() {
-	fHRPGroupAssignmentRequest := *openapiclient.NewFHRPGroupAssignmentRequest(openapiclient.FHRPGroupAssignmentRequest_group{BriefFHRPGroupRequest: openapiclient.NewBriefFHRPGroupRequest(openapiclient.BriefFHRPGroup_protocol("vrrp2"), int32(123))}, "InterfaceType_example", int64(123), int32(123)) // FHRPGroupAssignmentRequest | 
+	ipamFhrpGroupAssignmentsCreateRequest := openapiclient.ipam_fhrp_group_assignments_create_request{FHRPGroupAssignmentRequest: openapiclient.NewFHRPGroupAssignmentRequest(openapiclient.FHRPGroupAssignmentRequest_group{BriefFHRPGroupRequest: openapiclient.NewBriefFHRPGroupRequest(openapiclient.BriefFHRPGroup_protocol("vrrp2"), int32(123))}, "InterfaceType_example", int64(123), int32(123))} // IpamFhrpGroupAssignmentsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamFhrpGroupAssignmentsCreate(context.Background()).FHRPGroupAssignmentRequest(fHRPGroupAssignmentRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamFhrpGroupAssignmentsCreate(context.Background()).IpamFhrpGroupAssignmentsCreateRequest(ipamFhrpGroupAssignmentsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamFhrpGroupAssignmentsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2880,7 +2880,7 @@ Other parameters are passed through a pointer to a apiIpamFhrpGroupAssignmentsCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **fHRPGroupAssignmentRequest** | [**FHRPGroupAssignmentRequest**](FHRPGroupAssignmentRequest.md) |  | 
+ **ipamFhrpGroupAssignmentsCreateRequest** | [**IpamFhrpGroupAssignmentsCreateRequest**](IpamFhrpGroupAssignmentsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3543,7 +3543,7 @@ Name | Type | Description  | Notes
 
 ## IpamFhrpGroupsCreate
 
-> FHRPGroup IpamFhrpGroupsCreate(ctx).FHRPGroupRequest(fHRPGroupRequest).Execute()
+> FHRPGroup IpamFhrpGroupsCreate(ctx).IpamFhrpGroupsCreateRequest(ipamFhrpGroupsCreateRequest).Execute()
 
 
 
@@ -3562,11 +3562,11 @@ import (
 )
 
 func main() {
-	fHRPGroupRequest := *openapiclient.NewFHRPGroupRequest(openapiclient.BriefFHRPGroup_protocol("vrrp2"), int32(123)) // FHRPGroupRequest | 
+	ipamFhrpGroupsCreateRequest := openapiclient.ipam_fhrp_groups_create_request{FHRPGroupRequest: openapiclient.NewFHRPGroupRequest(openapiclient.BriefFHRPGroup_protocol("vrrp2"), int32(123))} // IpamFhrpGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamFhrpGroupsCreate(context.Background()).FHRPGroupRequest(fHRPGroupRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamFhrpGroupsCreate(context.Background()).IpamFhrpGroupsCreateRequest(ipamFhrpGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamFhrpGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3587,7 +3587,7 @@ Other parameters are passed through a pointer to a apiIpamFhrpGroupsCreateReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **fHRPGroupRequest** | [**FHRPGroupRequest**](FHRPGroupRequest.md) |  | 
+ **ipamFhrpGroupsCreateRequest** | [**IpamFhrpGroupsCreateRequest**](IpamFhrpGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3799,8 +3799,8 @@ func main() {
 	relatedIp := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -3928,8 +3928,8 @@ Name | Type | Description  | Notes
  **relatedIp** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -4362,7 +4362,7 @@ Name | Type | Description  | Notes
 
 ## IpamIpAddressesCreate
 
-> IPAddress IpamIpAddressesCreate(ctx).WritableIPAddressRequest(writableIPAddressRequest).Execute()
+> IPAddress IpamIpAddressesCreate(ctx).IpamIpAddressesCreateRequest(ipamIpAddressesCreateRequest).Execute()
 
 
 
@@ -4381,11 +4381,11 @@ import (
 )
 
 func main() {
-	writableIPAddressRequest := *openapiclient.NewWritableIPAddressRequest("Address_example") // WritableIPAddressRequest | 
+	ipamIpAddressesCreateRequest := openapiclient.ipam_ip_addresses_create_request{WritableIPAddressRequest: openapiclient.NewWritableIPAddressRequest("Address_example")} // IpamIpAddressesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamIpAddressesCreate(context.Background()).WritableIPAddressRequest(writableIPAddressRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamIpAddressesCreate(context.Background()).IpamIpAddressesCreateRequest(ipamIpAddressesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamIpAddressesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4406,7 +4406,7 @@ Other parameters are passed through a pointer to a apiIpamIpAddressesCreateReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableIPAddressRequest** | [**WritableIPAddressRequest**](WritableIPAddressRequest.md) |  | 
+ **ipamIpAddressesCreateRequest** | [**IpamIpAddressesCreateRequest**](IpamIpAddressesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4525,8 +4525,8 @@ func main() {
 	assignedObjectIdLt := []int32{int32(123)} // []int32 |  (optional)
 	assignedObjectIdLte := []int32{int32(123)} // []int32 |  (optional)
 	assignedObjectIdN := []int32{int32(123)} // []int32 |  (optional)
-	assignedObjectType := int32(56) // int32 |  (optional)
-	assignedObjectTypeN := int32(56) // int32 |  (optional)
+	assignedObjectType := "assignedObjectType_example" // string |  (optional)
+	assignedObjectTypeN := "assignedObjectTypeN_example" // string |  (optional)
 	assignedToInterface := true // bool | Is assigned to an interface (optional)
 	contact := []int32{int32(123)} // []int32 | Contact (optional)
 	contactN := []int32{int32(123)} // []int32 | Contact (optional)
@@ -4617,8 +4617,8 @@ func main() {
 	roleNiew := []*string{"Inner_example"} // []*string | The functional role of this IP (optional)
 	roleNisw := []*string{"Inner_example"} // []*string | The functional role of this IP (optional)
 	roleRegex := []*string{"Inner_example"} // []*string | The functional role of this IP (optional)
-	serviceId := []int32{int32(123)} // []int32 | Service (ID) (optional)
-	serviceIdN := []int32{int32(123)} // []int32 | Service (ID) (optional)
+	serviceId := []int32{int32(123)} // []int32 | Application Service (ID) (optional)
+	serviceIdN := []int32{int32(123)} // []int32 | Application Service (ID) (optional)
 	status := []string{"Inner_example"} // []string | The operational status of this IP (optional)
 	statusEmpty := true // bool |  (optional)
 	statusIc := []string{"Inner_example"} // []string | The operational status of this IP (optional)
@@ -4634,8 +4634,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string | The operational status of this IP (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -4651,8 +4651,8 @@ func main() {
 	vminterfaceN := []string{"Inner_example"} // []string | VM interface (name) (optional)
 	vminterfaceId := []int32{int32(123)} // []int32 | VM interface (ID) (optional)
 	vminterfaceIdN := []int32{int32(123)} // []int32 | VM interface (ID) (optional)
-	vrf := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
-	vrfN := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
+	vrf := []string{"Inner_example"} // []string | VRF (RD) (optional)
+	vrfN := []string{"Inner_example"} // []string | VRF (RD) (optional)
 	vrfId := []*int32{int32(123)} // []*int32 | VRF (optional)
 	vrfIdN := []*int32{int32(123)} // []*int32 | VRF (optional)
 
@@ -4688,8 +4688,8 @@ Name | Type | Description  | Notes
  **assignedObjectIdLt** | **[]int32** |  | 
  **assignedObjectIdLte** | **[]int32** |  | 
  **assignedObjectIdN** | **[]int32** |  | 
- **assignedObjectType** | **int32** |  | 
- **assignedObjectTypeN** | **int32** |  | 
+ **assignedObjectType** | **string** |  | 
+ **assignedObjectTypeN** | **string** |  | 
  **assignedToInterface** | **bool** | Is assigned to an interface | 
  **contact** | **[]int32** | Contact | 
  **contactN** | **[]int32** | Contact | 
@@ -4780,8 +4780,8 @@ Name | Type | Description  | Notes
  **roleNiew** | **[]string** | The functional role of this IP | 
  **roleNisw** | **[]string** | The functional role of this IP | 
  **roleRegex** | **[]string** | The functional role of this IP | 
- **serviceId** | **[]int32** | Service (ID) | 
- **serviceIdN** | **[]int32** | Service (ID) | 
+ **serviceId** | **[]int32** | Application Service (ID) | 
+ **serviceIdN** | **[]int32** | Application Service (ID) | 
  **status** | **[]string** | The operational status of this IP | 
  **statusEmpty** | **bool** |  | 
  **statusIc** | **[]string** | The operational status of this IP | 
@@ -4797,8 +4797,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** | The operational status of this IP | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -5391,7 +5391,7 @@ Name | Type | Description  | Notes
 
 ## IpamIpRangesCreate
 
-> IPRange IpamIpRangesCreate(ctx).WritableIPRangeRequest(writableIPRangeRequest).Execute()
+> IPRange IpamIpRangesCreate(ctx).IpamIpRangesCreateRequest(ipamIpRangesCreateRequest).Execute()
 
 
 
@@ -5410,11 +5410,11 @@ import (
 )
 
 func main() {
-	writableIPRangeRequest := *openapiclient.NewWritableIPRangeRequest("StartAddress_example", "EndAddress_example") // WritableIPRangeRequest | 
+	ipamIpRangesCreateRequest := openapiclient.ipam_ip_ranges_create_request{WritableIPRangeRequest: openapiclient.NewWritableIPRangeRequest("StartAddress_example", "EndAddress_example")} // IpamIpRangesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamIpRangesCreate(context.Background()).WritableIPRangeRequest(writableIPRangeRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamIpRangesCreate(context.Background()).IpamIpRangesCreateRequest(ipamIpRangesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamIpRangesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -5435,7 +5435,7 @@ Other parameters are passed through a pointer to a apiIpamIpRangesCreateRequest 
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableIPRangeRequest** | [**WritableIPRangeRequest**](WritableIPRangeRequest.md) |  | 
+ **ipamIpRangesCreateRequest** | [**IpamIpRangesCreateRequest**](IpamIpRangesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -5624,8 +5624,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string | Operational status of this range (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -5635,8 +5635,8 @@ func main() {
 	tenantId := []*int32{int32(123)} // []*int32 | Tenant (ID) (optional)
 	tenantIdN := []*int32{int32(123)} // []*int32 | Tenant (ID) (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
-	vrf := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
-	vrfN := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
+	vrf := []string{"Inner_example"} // []string | VRF (RD) (optional)
+	vrfN := []string{"Inner_example"} // []string | VRF (RD) (optional)
 	vrfId := []*int32{int32(123)} // []*int32 | VRF (optional)
 	vrfIdN := []*int32{int32(123)} // []*int32 | VRF (optional)
 
@@ -5742,8 +5742,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** | Operational status of this range | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -6472,7 +6472,7 @@ Name | Type | Description  | Notes
 
 ## IpamPrefixesCreate
 
-> Prefix IpamPrefixesCreate(ctx).WritablePrefixRequest(writablePrefixRequest).Execute()
+> Prefix IpamPrefixesCreate(ctx).IpamPrefixesCreateRequest(ipamPrefixesCreateRequest).Execute()
 
 
 
@@ -6491,11 +6491,11 @@ import (
 )
 
 func main() {
-	writablePrefixRequest := *openapiclient.NewWritablePrefixRequest("Prefix_example") // WritablePrefixRequest | 
+	ipamPrefixesCreateRequest := openapiclient.ipam_prefixes_create_request{WritablePrefixRequest: openapiclient.NewWritablePrefixRequest("Prefix_example")} // IpamPrefixesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamPrefixesCreate(context.Background()).WritablePrefixRequest(writablePrefixRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamPrefixesCreate(context.Background()).IpamPrefixesCreateRequest(ipamPrefixesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamPrefixesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -6516,7 +6516,7 @@ Other parameters are passed through a pointer to a apiIpamPrefixesCreateRequest 
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writablePrefixRequest** | [**WritablePrefixRequest**](WritablePrefixRequest.md) |  | 
+ **ipamPrefixesCreateRequest** | [**IpamPrefixesCreateRequest**](IpamPrefixesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -6740,8 +6740,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string | Operational status of this prefix (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -6764,8 +6764,8 @@ func main() {
 	vlanVidLt := int32(56) // int32 | VLAN number (1-4094) (optional)
 	vlanVidLte := int32(56) // int32 | VLAN number (1-4094) (optional)
 	vlanVidN := int32(56) // int32 | VLAN number (1-4094) (optional)
-	vrf := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
-	vrfN := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
+	vrf := []string{"Inner_example"} // []string | VRF (RD) (optional)
+	vrfN := []string{"Inner_example"} // []string | VRF (RD) (optional)
 	vrfId := []*int32{int32(123)} // []*int32 | VRF (optional)
 	vrfIdN := []*int32{int32(123)} // []*int32 | VRF (optional)
 	within := "within_example" // string | Within prefix (optional)
@@ -6908,8 +6908,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** | Operational status of this prefix | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -7369,7 +7369,7 @@ Name | Type | Description  | Notes
 
 ## IpamRirsCreate
 
-> RIR IpamRirsCreate(ctx).RIRRequest(rIRRequest).Execute()
+> RIR IpamRirsCreate(ctx).IpamRirsCreateRequest(ipamRirsCreateRequest).Execute()
 
 
 
@@ -7388,11 +7388,11 @@ import (
 )
 
 func main() {
-	rIRRequest := *openapiclient.NewRIRRequest("Name_example", "Slug_example") // RIRRequest | 
+	ipamRirsCreateRequest := openapiclient.ipam_rirs_create_request{RIRRequest: openapiclient.NewRIRRequest("Name_example", "Slug_example")} // IpamRirsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamRirsCreate(context.Background()).RIRRequest(rIRRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamRirsCreate(context.Background()).IpamRirsCreateRequest(ipamRirsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamRirsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7413,7 +7413,7 @@ Other parameters are passed through a pointer to a apiIpamRirsCreateRequest stru
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **rIRRequest** | [**RIRRequest**](RIRRequest.md) |  | 
+ **ipamRirsCreateRequest** | [**IpamRirsCreateRequest**](IpamRirsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7592,8 +7592,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -7688,8 +7688,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -8122,7 +8122,7 @@ Name | Type | Description  | Notes
 
 ## IpamRolesCreate
 
-> Role IpamRolesCreate(ctx).RoleRequest(roleRequest).Execute()
+> Role IpamRolesCreate(ctx).IpamRolesCreateRequest(ipamRolesCreateRequest).Execute()
 
 
 
@@ -8141,11 +8141,11 @@ import (
 )
 
 func main() {
-	roleRequest := *openapiclient.NewRoleRequest("Name_example", "Slug_example") // RoleRequest | 
+	ipamRolesCreateRequest := openapiclient.ipam_roles_create_request{RoleRequest: openapiclient.NewRoleRequest("Name_example", "Slug_example")} // IpamRolesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamRolesCreate(context.Background()).RoleRequest(roleRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamRolesCreate(context.Background()).IpamRolesCreateRequest(ipamRolesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamRolesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8166,7 +8166,7 @@ Other parameters are passed through a pointer to a apiIpamRolesCreateRequest str
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **roleRequest** | [**RoleRequest**](RoleRequest.md) |  | 
+ **ipamRolesCreateRequest** | [**IpamRolesCreateRequest**](IpamRolesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -8344,8 +8344,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	weight := []int32{int32(123)} // []int32 |  (optional)
 	weightEmpty := true // bool |  (optional)
@@ -8446,8 +8446,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **weight** | **[]int32** |  | 
  **weightEmpty** | **bool** |  | 
@@ -8887,7 +8887,7 @@ Name | Type | Description  | Notes
 
 ## IpamRouteTargetsCreate
 
-> RouteTarget IpamRouteTargetsCreate(ctx).RouteTargetRequest(routeTargetRequest).Execute()
+> RouteTarget IpamRouteTargetsCreate(ctx).IpamRouteTargetsCreateRequest(ipamRouteTargetsCreateRequest).Execute()
 
 
 
@@ -8906,11 +8906,11 @@ import (
 )
 
 func main() {
-	routeTargetRequest := *openapiclient.NewRouteTargetRequest("Name_example") // RouteTargetRequest | 
+	ipamRouteTargetsCreateRequest := openapiclient.ipam_route_targets_create_request{RouteTargetRequest: openapiclient.NewRouteTargetRequest("Name_example")} // IpamRouteTargetsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamRouteTargetsCreate(context.Background()).RouteTargetRequest(routeTargetRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamRouteTargetsCreate(context.Background()).IpamRouteTargetsCreateRequest(ipamRouteTargetsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamRouteTargetsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8931,7 +8931,7 @@ Other parameters are passed through a pointer to a apiIpamRouteTargetsCreateRequ
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **routeTargetRequest** | [**RouteTargetRequest**](RouteTargetRequest.md) |  | 
+ **ipamRouteTargetsCreateRequest** | [**IpamRouteTargetsCreateRequest**](IpamRouteTargetsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -9062,12 +9062,12 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	exportingL2vpn := []*int64{int64(123)} // []*int64 | Exporting L2VPN (identifier) (optional)
-	exportingL2vpnN := []*int64{int64(123)} // []*int64 | Exporting L2VPN (identifier) (optional)
+	exportingL2vpn := []string{"Inner_example"} // []string | Exporting L2VPN (identifier) (optional)
+	exportingL2vpnN := []string{"Inner_example"} // []string | Exporting L2VPN (identifier) (optional)
 	exportingL2vpnId := []int32{int32(123)} // []int32 | Exporting L2VPN (optional)
 	exportingL2vpnIdN := []int32{int32(123)} // []int32 | Exporting L2VPN (optional)
-	exportingVrf := []*string{"Inner_example"} // []*string | Export VRF (RD) (optional)
-	exportingVrfN := []*string{"Inner_example"} // []*string | Export VRF (RD) (optional)
+	exportingVrf := []string{"Inner_example"} // []string | Export VRF (RD) (optional)
+	exportingVrfN := []string{"Inner_example"} // []string | Export VRF (RD) (optional)
 	exportingVrfId := []int32{int32(123)} // []int32 | Exporting VRF (optional)
 	exportingVrfIdN := []int32{int32(123)} // []int32 | Exporting VRF (optional)
 	id := []int32{int32(123)} // []int32 |  (optional)
@@ -9077,12 +9077,12 @@ func main() {
 	idLt := []int32{int32(123)} // []int32 |  (optional)
 	idLte := []int32{int32(123)} // []int32 |  (optional)
 	idN := []int32{int32(123)} // []int32 |  (optional)
-	importingL2vpn := []*int64{int64(123)} // []*int64 | Importing L2VPN (identifier) (optional)
-	importingL2vpnN := []*int64{int64(123)} // []*int64 | Importing L2VPN (identifier) (optional)
+	importingL2vpn := []string{"Inner_example"} // []string | Importing L2VPN (identifier) (optional)
+	importingL2vpnN := []string{"Inner_example"} // []string | Importing L2VPN (identifier) (optional)
 	importingL2vpnId := []int32{int32(123)} // []int32 | Importing L2VPN (optional)
 	importingL2vpnIdN := []int32{int32(123)} // []int32 | Importing L2VPN (optional)
-	importingVrf := []*string{"Inner_example"} // []*string | Import VRF (RD) (optional)
-	importingVrfN := []*string{"Inner_example"} // []*string | Import VRF (RD) (optional)
+	importingVrf := []string{"Inner_example"} // []string | Import VRF (RD) (optional)
+	importingVrfN := []string{"Inner_example"} // []string | Import VRF (RD) (optional)
 	importingVrfId := []int32{int32(123)} // []int32 | Importing VRF (optional)
 	importingVrfIdN := []int32{int32(123)} // []int32 | Importing VRF (optional)
 	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
@@ -9112,8 +9112,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -9168,8 +9168,8 @@ Name | Type | Description  | Notes
  **descriptionNiew** | **[]string** |  | 
  **descriptionNisw** | **[]string** |  | 
  **descriptionRegex** | **[]string** |  | 
- **exportingL2vpn** | **[]int64** | Exporting L2VPN (identifier) | 
- **exportingL2vpnN** | **[]int64** | Exporting L2VPN (identifier) | 
+ **exportingL2vpn** | **[]string** | Exporting L2VPN (identifier) | 
+ **exportingL2vpnN** | **[]string** | Exporting L2VPN (identifier) | 
  **exportingL2vpnId** | **[]int32** | Exporting L2VPN | 
  **exportingL2vpnIdN** | **[]int32** | Exporting L2VPN | 
  **exportingVrf** | **[]string** | Export VRF (RD) | 
@@ -9183,8 +9183,8 @@ Name | Type | Description  | Notes
  **idLt** | **[]int32** |  | 
  **idLte** | **[]int32** |  | 
  **idN** | **[]int32** |  | 
- **importingL2vpn** | **[]int64** | Importing L2VPN (identifier) | 
- **importingL2vpnN** | **[]int64** | Importing L2VPN (identifier) | 
+ **importingL2vpn** | **[]string** | Importing L2VPN (identifier) | 
+ **importingL2vpnN** | **[]string** | Importing L2VPN (identifier) | 
  **importingL2vpnId** | **[]int32** | Importing L2VPN | 
  **importingL2vpnIdN** | **[]int32** | Importing L2VPN | 
  **importingVrf** | **[]string** | Import VRF (RD) | 
@@ -9218,8 +9218,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -9660,7 +9660,7 @@ Name | Type | Description  | Notes
 
 ## IpamServiceTemplatesCreate
 
-> ServiceTemplate IpamServiceTemplatesCreate(ctx).WritableServiceTemplateRequest(writableServiceTemplateRequest).Execute()
+> ServiceTemplate IpamServiceTemplatesCreate(ctx).IpamServiceTemplatesCreateRequest(ipamServiceTemplatesCreateRequest).Execute()
 
 
 
@@ -9679,11 +9679,11 @@ import (
 )
 
 func main() {
-	writableServiceTemplateRequest := *openapiclient.NewWritableServiceTemplateRequest("Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)}) // WritableServiceTemplateRequest | 
+	ipamServiceTemplatesCreateRequest := openapiclient.ipam_service_templates_create_request{WritableServiceTemplateRequest: openapiclient.NewWritableServiceTemplateRequest("Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)})} // IpamServiceTemplatesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamServiceTemplatesCreate(context.Background()).WritableServiceTemplateRequest(writableServiceTemplateRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamServiceTemplatesCreate(context.Background()).IpamServiceTemplatesCreateRequest(ipamServiceTemplatesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamServiceTemplatesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -9704,7 +9704,7 @@ Other parameters are passed through a pointer to a apiIpamServiceTemplatesCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableServiceTemplateRequest** | [**WritableServiceTemplateRequest**](WritableServiceTemplateRequest.md) |  | 
+ **ipamServiceTemplatesCreateRequest** | [**IpamServiceTemplatesCreateRequest**](IpamServiceTemplatesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -9745,7 +9745,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service template.
+	id := int32(56) // int32 | A unique integer value identifying this application service template.
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -9763,7 +9763,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service template. | 
+**id** | **int32** | A unique integer value identifying this application service template. | 
 
 ### Other Parameters
 
@@ -9873,12 +9873,12 @@ func main() {
 	portLt := float32(8.14) // float32 |  (optional)
 	portLte := float32(8.14) // float32 |  (optional)
 	portN := float32(8.14) // float32 |  (optional)
-	protocol := openapiclient.ipam_service_templates_list_protocol_parameter("sctp") // IpamServiceTemplatesListProtocolParameter | * `tcp` - TCP * `udp` - UDP * `sctp` - SCTP (optional)
+	protocol := openapiclient.ipam_service_templates_list_protocol_parameter("null") // IpamServiceTemplatesListProtocolParameter | * `tcp` - TCP * `udp` - UDP * `sctp` - SCTP (optional)
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -9967,8 +9967,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -10010,7 +10010,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service template.
+	id := int32(56) // int32 | A unique integer value identifying this application service template.
 	patchedWritableServiceTemplateRequest := *openapiclient.NewPatchedWritableServiceTemplateRequest() // PatchedWritableServiceTemplateRequest |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -10031,7 +10031,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service template. | 
+**id** | **int32** | A unique integer value identifying this application service template. | 
 
 ### Other Parameters
 
@@ -10082,7 +10082,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service template.
+	id := int32(56) // int32 | A unique integer value identifying this application service template.
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -10102,7 +10102,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service template. | 
+**id** | **int32** | A unique integer value identifying this application service template. | 
 
 ### Other Parameters
 
@@ -10152,7 +10152,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service template.
+	id := int32(56) // int32 | A unique integer value identifying this application service template.
 	writableServiceTemplateRequest := *openapiclient.NewWritableServiceTemplateRequest("Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)}) // WritableServiceTemplateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
@@ -10173,7 +10173,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service template. | 
+**id** | **int32** | A unique integer value identifying this application service template. | 
 
 ### Other Parameters
 
@@ -10401,7 +10401,7 @@ Name | Type | Description  | Notes
 
 ## IpamServicesCreate
 
-> Service IpamServicesCreate(ctx).WritableServiceRequest(writableServiceRequest).Execute()
+> Service IpamServicesCreate(ctx).IpamServicesCreateRequest(ipamServicesCreateRequest).Execute()
 
 
 
@@ -10420,11 +10420,11 @@ import (
 )
 
 func main() {
-	writableServiceRequest := *openapiclient.NewWritableServiceRequest("ParentObjectType_example", int64(123), "Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)}) // WritableServiceRequest | 
+	ipamServicesCreateRequest := openapiclient.ipam_services_create_request{WritableServiceRequest: openapiclient.NewWritableServiceRequest("ParentObjectType_example", int64(123), "Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)})} // IpamServicesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamServicesCreate(context.Background()).WritableServiceRequest(writableServiceRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamServicesCreate(context.Background()).IpamServicesCreateRequest(ipamServicesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamServicesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -10445,7 +10445,7 @@ Other parameters are passed through a pointer to a apiIpamServicesCreateRequest 
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableServiceRequest** | [**WritableServiceRequest**](WritableServiceRequest.md) |  | 
+ **ipamServicesCreateRequest** | [**IpamServicesCreateRequest**](IpamServicesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -10486,7 +10486,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service.
+	id := int32(56) // int32 | A unique integer value identifying this application service.
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -10504,7 +10504,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service. | 
+**id** | **int32** | A unique integer value identifying this application service. | 
 
 ### Other Parameters
 
@@ -10628,8 +10628,8 @@ func main() {
 	parentObjectIdLt := []int32{int32(123)} // []int32 |  (optional)
 	parentObjectIdLte := []int32{int32(123)} // []int32 |  (optional)
 	parentObjectIdN := []int32{int32(123)} // []int32 |  (optional)
-	parentObjectType := int32(56) // int32 |  (optional)
-	parentObjectTypeN := int32(56) // int32 |  (optional)
+	parentObjectType := "parentObjectType_example" // string |  (optional)
+	parentObjectTypeN := "parentObjectTypeN_example" // string |  (optional)
 	port := float32(8.14) // float32 |  (optional)
 	portEmpty := float32(8.14) // float32 |  (optional)
 	portGt := float32(8.14) // float32 |  (optional)
@@ -10637,12 +10637,12 @@ func main() {
 	portLt := float32(8.14) // float32 |  (optional)
 	portLte := float32(8.14) // float32 |  (optional)
 	portN := float32(8.14) // float32 |  (optional)
-	protocol := openapiclient.ipam_service_templates_list_protocol_parameter("sctp") // IpamServiceTemplatesListProtocolParameter | * `tcp` - TCP * `udp` - UDP * `sctp` - SCTP (optional)
+	protocol := openapiclient.ipam_service_templates_list_protocol_parameter("null") // IpamServiceTemplatesListProtocolParameter | * `tcp` - TCP * `udp` - UDP * `sctp` - SCTP (optional)
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualMachine := []string{"Inner_example"} // []string |  (optional)
 	virtualMachineId := []int32{int32(123)} // []int32 |  (optional)
@@ -10743,8 +10743,8 @@ Name | Type | Description  | Notes
  **parentObjectIdLt** | **[]int32** |  | 
  **parentObjectIdLte** | **[]int32** |  | 
  **parentObjectIdN** | **[]int32** |  | 
- **parentObjectType** | **int32** |  | 
- **parentObjectTypeN** | **int32** |  | 
+ **parentObjectType** | **string** |  | 
+ **parentObjectTypeN** | **string** |  | 
  **port** | **float32** |  | 
  **portEmpty** | **float32** |  | 
  **portGt** | **float32** |  | 
@@ -10756,8 +10756,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **virtualMachine** | **[]string** |  | 
  **virtualMachineId** | **[]int32** |  | 
@@ -10801,7 +10801,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service.
+	id := int32(56) // int32 | A unique integer value identifying this application service.
 	patchedWritableServiceRequest := *openapiclient.NewPatchedWritableServiceRequest() // PatchedWritableServiceRequest |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -10822,7 +10822,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service. | 
+**id** | **int32** | A unique integer value identifying this application service. | 
 
 ### Other Parameters
 
@@ -10873,7 +10873,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service.
+	id := int32(56) // int32 | A unique integer value identifying this application service.
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -10893,7 +10893,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service. | 
+**id** | **int32** | A unique integer value identifying this application service. | 
 
 ### Other Parameters
 
@@ -10943,7 +10943,7 @@ import (
 )
 
 func main() {
-	id := int32(56) // int32 | A unique integer value identifying this service.
+	id := int32(56) // int32 | A unique integer value identifying this application service.
 	writableServiceRequest := *openapiclient.NewWritableServiceRequest("ParentObjectType_example", int64(123), "Name_example", openapiclient.PatchedWritableServiceRequest_protocol("tcp"), []int32{int32(123)}) // WritableServiceRequest | 
 
 	configuration := openapiclient.NewConfiguration()
@@ -10964,7 +10964,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**id** | **int32** | A unique integer value identifying this service. | 
+**id** | **int32** | A unique integer value identifying this application service. | 
 
 ### Other Parameters
 
@@ -11334,7 +11334,7 @@ Name | Type | Description  | Notes
 
 ## IpamVlanGroupsCreate
 
-> VLANGroup IpamVlanGroupsCreate(ctx).VLANGroupRequest(vLANGroupRequest).Execute()
+> VLANGroup IpamVlanGroupsCreate(ctx).IpamVlanGroupsCreateRequest(ipamVlanGroupsCreateRequest).Execute()
 
 
 
@@ -11353,11 +11353,11 @@ import (
 )
 
 func main() {
-	vLANGroupRequest := *openapiclient.NewVLANGroupRequest("Name_example", "Slug_example") // VLANGroupRequest | 
+	ipamVlanGroupsCreateRequest := openapiclient.ipam_vlan_groups_create_request{VLANGroupRequest: openapiclient.NewVLANGroupRequest("Name_example", "Slug_example")} // IpamVlanGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamVlanGroupsCreate(context.Background()).VLANGroupRequest(vLANGroupRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamVlanGroupsCreate(context.Background()).IpamVlanGroupsCreateRequest(ipamVlanGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamVlanGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -11378,7 +11378,7 @@ Other parameters are passed through a pointer to a apiIpamVlanGroupsCreateReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **vLANGroupRequest** | [**VLANGroupRequest**](VLANGroupRequest.md) |  | 
+ **ipamVlanGroupsCreateRequest** | [**IpamVlanGroupsCreateRequest**](IpamVlanGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -11573,8 +11573,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -11693,8 +11693,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -12135,7 +12135,7 @@ Name | Type | Description  | Notes
 
 ## IpamVlanTranslationPoliciesCreate
 
-> VLANTranslationPolicy IpamVlanTranslationPoliciesCreate(ctx).VLANTranslationPolicyRequest(vLANTranslationPolicyRequest).Execute()
+> VLANTranslationPolicy IpamVlanTranslationPoliciesCreate(ctx).IpamVlanTranslationPoliciesCreateRequest(ipamVlanTranslationPoliciesCreateRequest).Execute()
 
 
 
@@ -12154,11 +12154,11 @@ import (
 )
 
 func main() {
-	vLANTranslationPolicyRequest := *openapiclient.NewVLANTranslationPolicyRequest("Name_example") // VLANTranslationPolicyRequest | 
+	ipamVlanTranslationPoliciesCreateRequest := openapiclient.ipam_vlan_translation_policies_create_request{VLANTranslationPolicyRequest: openapiclient.NewVLANTranslationPolicyRequest("Name_example")} // IpamVlanTranslationPoliciesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamVlanTranslationPoliciesCreate(context.Background()).VLANTranslationPolicyRequest(vLANTranslationPolicyRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamVlanTranslationPoliciesCreate(context.Background()).IpamVlanTranslationPoliciesCreateRequest(ipamVlanTranslationPoliciesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamVlanTranslationPoliciesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -12179,7 +12179,7 @@ Other parameters are passed through a pointer to a apiIpamVlanTranslationPolicie
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **vLANTranslationPolicyRequest** | [**VLANTranslationPolicyRequest**](VLANTranslationPolicyRequest.md) |  | 
+ **ipamVlanTranslationPoliciesCreateRequest** | [**IpamVlanTranslationPoliciesCreateRequest**](IpamVlanTranslationPoliciesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -12344,8 +12344,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -12426,8 +12426,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -12860,7 +12860,7 @@ Name | Type | Description  | Notes
 
 ## IpamVlanTranslationRulesCreate
 
-> VLANTranslationRule IpamVlanTranslationRulesCreate(ctx).VLANTranslationRuleRequest(vLANTranslationRuleRequest).Execute()
+> VLANTranslationRule IpamVlanTranslationRulesCreate(ctx).IpamVlanTranslationRulesCreateRequest(ipamVlanTranslationRulesCreateRequest).Execute()
 
 
 
@@ -12879,11 +12879,11 @@ import (
 )
 
 func main() {
-	vLANTranslationRuleRequest := *openapiclient.NewVLANTranslationRuleRequest(int32(123), int32(123), int32(123)) // VLANTranslationRuleRequest | 
+	ipamVlanTranslationRulesCreateRequest := openapiclient.ipam_vlan_translation_rules_create_request{VLANTranslationRuleRequest: openapiclient.NewVLANTranslationRuleRequest(int32(123), int32(123), int32(123))} // IpamVlanTranslationRulesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamVlanTranslationRulesCreate(context.Background()).VLANTranslationRuleRequest(vLANTranslationRuleRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamVlanTranslationRulesCreate(context.Background()).IpamVlanTranslationRulesCreateRequest(ipamVlanTranslationRulesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamVlanTranslationRulesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -12904,7 +12904,7 @@ Other parameters are passed through a pointer to a apiIpamVlanTranslationRulesCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **vLANTranslationRuleRequest** | [**VLANTranslationRuleRequest**](VLANTranslationRuleRequest.md) |  | 
+ **ipamVlanTranslationRulesCreateRequest** | [**IpamVlanTranslationRulesCreateRequest**](IpamVlanTranslationRulesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13074,8 +13074,8 @@ func main() {
 	remoteVidN := []int32{int32(123)} // []int32 |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -13161,8 +13161,8 @@ Name | Type | Description  | Notes
  **remoteVidN** | **[]int32** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -13595,7 +13595,7 @@ Name | Type | Description  | Notes
 
 ## IpamVlansCreate
 
-> VLAN IpamVlansCreate(ctx).WritableVLANRequest(writableVLANRequest).Execute()
+> VLAN IpamVlansCreate(ctx).IpamVlansCreateRequest(ipamVlansCreateRequest).Execute()
 
 
 
@@ -13614,11 +13614,11 @@ import (
 )
 
 func main() {
-	writableVLANRequest := *openapiclient.NewWritableVLANRequest(int32(123), "Name_example") // WritableVLANRequest | 
+	ipamVlansCreateRequest := openapiclient.ipam_vlans_create_request{WritableVLANRequest: openapiclient.NewWritableVLANRequest(int32(123), "Name_example")} // IpamVlansCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamVlansCreate(context.Background()).WritableVLANRequest(writableVLANRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamVlansCreate(context.Background()).IpamVlansCreateRequest(ipamVlansCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamVlansCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -13639,7 +13639,7 @@ Other parameters are passed through a pointer to a apiIpamVlansCreateRequest str
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableVLANRequest** | [**WritableVLANRequest**](WritableVLANRequest.md) |  | 
+ **ipamVlansCreateRequest** | [**IpamVlansCreateRequest**](IpamVlansCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13784,9 +13784,9 @@ func main() {
 	idLt := []int32{int32(123)} // []int32 |  (optional)
 	idLte := []int32{int32(123)} // []int32 |  (optional)
 	idN := []int32{int32(123)} // []int32 |  (optional)
-	interfaceId := "interfaceId_example" // string | Assigned interface (optional)
-	l2vpn := []*int64{int64(123)} // []*int64 | L2VPN (optional)
-	l2vpnN := []*int64{int64(123)} // []*int64 | L2VPN (optional)
+	interfaceId := int32(56) // int32 |  (optional)
+	l2vpn := []string{"Inner_example"} // []string | L2VPN (optional)
+	l2vpnN := []string{"Inner_example"} // []string | L2VPN (optional)
 	l2vpnId := []int32{int32(123)} // []int32 | L2VPN (ID) (optional)
 	l2vpnIdN := []int32{int32(123)} // []int32 | L2VPN (ID) (optional)
 	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
@@ -13867,8 +13867,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string | Operational status of this VLAN (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -13885,7 +13885,7 @@ func main() {
 	vidLt := []int32{int32(123)} // []int32 |  (optional)
 	vidLte := []int32{int32(123)} // []int32 |  (optional)
 	vidN := []int32{int32(123)} // []int32 |  (optional)
-	vminterfaceId := "vminterfaceId_example" // string | Assigned VM interface (optional)
+	vminterfaceId := int32(56) // int32 |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -13945,9 +13945,9 @@ Name | Type | Description  | Notes
  **idLt** | **[]int32** |  | 
  **idLte** | **[]int32** |  | 
  **idN** | **[]int32** |  | 
- **interfaceId** | **string** | Assigned interface | 
- **l2vpn** | **[]int64** | L2VPN | 
- **l2vpnN** | **[]int64** | L2VPN | 
+ **interfaceId** | **int32** |  | 
+ **l2vpn** | **[]string** | L2VPN | 
+ **l2vpnN** | **[]string** | L2VPN | 
  **l2vpnId** | **[]int32** | L2VPN (ID) | 
  **l2vpnIdN** | **[]int32** | L2VPN (ID) | 
  **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
@@ -14028,8 +14028,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** | Operational status of this VLAN | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -14046,7 +14046,7 @@ Name | Type | Description  | Notes
  **vidLt** | **[]int32** |  | 
  **vidLte** | **[]int32** |  | 
  **vidN** | **[]int32** |  | 
- **vminterfaceId** | **string** | Assigned VM interface | 
+ **vminterfaceId** | **int32** |  | 
 
 ### Return type
 
@@ -14478,7 +14478,7 @@ Name | Type | Description  | Notes
 
 ## IpamVrfsCreate
 
-> VRF IpamVrfsCreate(ctx).VRFRequest(vRFRequest).Execute()
+> VRF IpamVrfsCreate(ctx).IpamVrfsCreateRequest(ipamVrfsCreateRequest).Execute()
 
 
 
@@ -14497,11 +14497,11 @@ import (
 )
 
 func main() {
-	vRFRequest := *openapiclient.NewVRFRequest("Name_example") // VRFRequest | 
+	ipamVrfsCreateRequest := openapiclient.ipam_vrfs_create_request{VRFRequest: openapiclient.NewVRFRequest("Name_example")} // IpamVrfsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.IpamAPI.IpamVrfsCreate(context.Background()).VRFRequest(vRFRequest).Execute()
+	resp, r, err := apiClient.IpamAPI.IpamVrfsCreate(context.Background()).IpamVrfsCreateRequest(ipamVrfsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `IpamAPI.IpamVrfsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -14522,7 +14522,7 @@ Other parameters are passed through a pointer to a apiIpamVrfsCreateRequest stru
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **vRFRequest** | [**VRFRequest**](VRFRequest.md) |  | 
+ **ipamVrfsCreateRequest** | [**IpamVrfsCreateRequest**](IpamVrfsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -14709,8 +14709,8 @@ func main() {
 	rdRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -14821,8 +14821,8 @@ Name | Type | Description  | Notes
  **rdRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 

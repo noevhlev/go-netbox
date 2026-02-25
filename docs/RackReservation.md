@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **Display** | **string** |  | [readonly] 
 **Rack** | [**BriefRack**](BriefRack.md) |  | 
 **Units** | **[]int32** |  | 
+**Status** | Pointer to [**RackReservationStatus**](RackReservationStatus.md) |  | [optional] 
 **Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
 **LastUpdated** | Pointer to **NullableTime** |  | [optional] [readonly] 
 **User** | [**BriefUser**](BriefUser.md) |  | 
@@ -162,6 +163,31 @@ and a boolean to check if the value has been set.
 
 SetUnits sets Units field to given value.
 
+
+### GetStatus
+
+`func (o *RackReservation) GetStatus() RackReservationStatus`
+
+GetStatus returns the Status field if non-nil, zero value otherwise.
+
+### GetStatusOk
+
+`func (o *RackReservation) GetStatusOk() (*RackReservationStatus, bool)`
+
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStatus
+
+`func (o *RackReservation) SetStatus(v RackReservationStatus)`
+
+SetStatus sets Status field to given value.
+
+### HasStatus
+
+`func (o *RackReservation) HasStatus() bool`
+
+HasStatus returns a boolean if a field has been set.
 
 ### GetCreated
 

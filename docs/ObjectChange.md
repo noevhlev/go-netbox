@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **ChangedObjectType** | **string** |  | [readonly] 
 **ChangedObjectId** | **int64** |  | 
 **ChangedObject** | Pointer to **interface{}** |  | [optional] [readonly] 
+**Message** | **string** |  | [readonly] 
 **PrechangeData** | Pointer to **interface{}** |  | [optional] [readonly] 
 **PostchangeData** | Pointer to **interface{}** |  | [optional] [readonly] 
 
@@ -23,7 +24,7 @@ Name | Type | Description | Notes
 
 ### NewObjectChange
 
-`func NewObjectChange(id int32, url string, display string, time time.Time, user BriefUser, userName string, requestId string, action ObjectChangeAction, changedObjectType string, changedObjectId int64, ) *ObjectChange`
+`func NewObjectChange(id int32, url string, display string, time time.Time, user BriefUser, userName string, requestId string, action ObjectChangeAction, changedObjectType string, changedObjectId int64, message string, ) *ObjectChange`
 
 NewObjectChange instantiates a new ObjectChange object
 This constructor will assign default values to properties that have it defined,
@@ -298,6 +299,26 @@ HasChangedObject returns a boolean if a field has been set.
 `func (o *ObjectChange) UnsetChangedObject()`
 
 UnsetChangedObject ensures that no value is present for ChangedObject, not even an explicit nil
+### GetMessage
+
+`func (o *ObjectChange) GetMessage() string`
+
+GetMessage returns the Message field if non-nil, zero value otherwise.
+
+### GetMessageOk
+
+`func (o *ObjectChange) GetMessageOk() (*string, bool)`
+
+GetMessageOk returns a tuple with the Message field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMessage
+
+`func (o *ObjectChange) SetMessage(v string)`
+
+SetMessage sets Message field to given value.
+
+
 ### GetPrechangeData
 
 `func (o *ObjectChange) GetPrechangeData() interface{}`

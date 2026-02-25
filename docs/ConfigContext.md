@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **Display** | **string** |  | [readonly] 
 **Name** | **string** |  | 
 **Weight** | Pointer to **int32** |  | [optional] 
+**Profile** | Pointer to [**NullableBriefConfigContextProfile**](BriefConfigContextProfile.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **IsActive** | Pointer to **bool** |  | [optional] 
 **Regions** | Pointer to [**[]Region**](Region.md) |  | [optional] 
@@ -182,6 +183,41 @@ SetWeight sets Weight field to given value.
 
 HasWeight returns a boolean if a field has been set.
 
+### GetProfile
+
+`func (o *ConfigContext) GetProfile() BriefConfigContextProfile`
+
+GetProfile returns the Profile field if non-nil, zero value otherwise.
+
+### GetProfileOk
+
+`func (o *ConfigContext) GetProfileOk() (*BriefConfigContextProfile, bool)`
+
+GetProfileOk returns a tuple with the Profile field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetProfile
+
+`func (o *ConfigContext) SetProfile(v BriefConfigContextProfile)`
+
+SetProfile sets Profile field to given value.
+
+### HasProfile
+
+`func (o *ConfigContext) HasProfile() bool`
+
+HasProfile returns a boolean if a field has been set.
+
+### SetProfileNil
+
+`func (o *ConfigContext) SetProfileNil(b bool)`
+
+ SetProfileNil sets the value for Profile to be an explicit nil
+
+### UnsetProfile
+`func (o *ConfigContext) UnsetProfile()`
+
+UnsetProfile ensures that no value is present for Profile, not even an explicit nil
 ### GetDescription
 
 `func (o *ConfigContext) GetDescription() string`

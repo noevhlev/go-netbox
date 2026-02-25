@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Rack** | [**PatchedRackReservationRequestRack**](PatchedRackReservationRequestRack.md) |  | 
+**Rack** | [**PatchedWritableRackReservationRequestRack**](PatchedWritableRackReservationRequestRack.md) |  | 
 **Units** | **[]int32** |  | 
+**Status** | Pointer to [**PatchedWritableRackReservationRequestStatus**](PatchedWritableRackReservationRequestStatus.md) |  | [optional] 
 **User** | [**BookmarkRequestUser**](BookmarkRequestUser.md) |  | 
 **Tenant** | Pointer to [**NullableASNRangeRequestTenant**](ASNRangeRequestTenant.md) |  | [optional] 
 **Description** | **string** |  | 
@@ -17,7 +18,7 @@ Name | Type | Description | Notes
 
 ### NewRackReservationRequest
 
-`func NewRackReservationRequest(rack PatchedRackReservationRequestRack, units []int32, user BookmarkRequestUser, description string, ) *RackReservationRequest`
+`func NewRackReservationRequest(rack PatchedWritableRackReservationRequestRack, units []int32, user BookmarkRequestUser, description string, ) *RackReservationRequest`
 
 NewRackReservationRequest instantiates a new RackReservationRequest object
 This constructor will assign default values to properties that have it defined,
@@ -34,20 +35,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetRack
 
-`func (o *RackReservationRequest) GetRack() PatchedRackReservationRequestRack`
+`func (o *RackReservationRequest) GetRack() PatchedWritableRackReservationRequestRack`
 
 GetRack returns the Rack field if non-nil, zero value otherwise.
 
 ### GetRackOk
 
-`func (o *RackReservationRequest) GetRackOk() (*PatchedRackReservationRequestRack, bool)`
+`func (o *RackReservationRequest) GetRackOk() (*PatchedWritableRackReservationRequestRack, bool)`
 
 GetRackOk returns a tuple with the Rack field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetRack
 
-`func (o *RackReservationRequest) SetRack(v PatchedRackReservationRequestRack)`
+`func (o *RackReservationRequest) SetRack(v PatchedWritableRackReservationRequestRack)`
 
 SetRack sets Rack field to given value.
 
@@ -71,6 +72,31 @@ and a boolean to check if the value has been set.
 
 SetUnits sets Units field to given value.
 
+
+### GetStatus
+
+`func (o *RackReservationRequest) GetStatus() PatchedWritableRackReservationRequestStatus`
+
+GetStatus returns the Status field if non-nil, zero value otherwise.
+
+### GetStatusOk
+
+`func (o *RackReservationRequest) GetStatusOk() (*PatchedWritableRackReservationRequestStatus, bool)`
+
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStatus
+
+`func (o *RackReservationRequest) SetStatus(v PatchedWritableRackReservationRequestStatus)`
+
+SetStatus sets Status field to given value.
+
+### HasStatus
+
+`func (o *RackReservationRequest) HasStatus() bool`
+
+HasStatus returns a boolean if a field has been set.
 
 ### GetUser
 

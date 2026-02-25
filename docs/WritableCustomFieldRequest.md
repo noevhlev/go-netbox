@@ -21,8 +21,8 @@ Name | Type | Description | Notes
 **Default** | Pointer to **interface{}** | Default value for the field (must be a JSON value). Encapsulate strings with double quotes (e.g. \&quot;Foo\&quot;). | [optional] 
 **RelatedObjectFilter** | Pointer to **interface{}** | Filter the object selection choices using a query_params dict (must be a JSON value).Encapsulate strings with double quotes (e.g. \&quot;Foo\&quot;). | [optional] 
 **Weight** | Pointer to **int32** | Fields with higher weights appear lower in a form. | [optional] 
-**ValidationMinimum** | Pointer to **NullableInt64** | Minimum allowed value (for numeric fields) | [optional] 
-**ValidationMaximum** | Pointer to **NullableInt64** | Maximum allowed value (for numeric fields) | [optional] 
+**ValidationMinimum** | Pointer to **NullableFloat64** | Minimum allowed value (for numeric fields) | [optional] 
+**ValidationMaximum** | Pointer to **NullableFloat64** | Maximum allowed value (for numeric fields) | [optional] 
 **ValidationRegex** | Pointer to **string** | Regular expression to enforce on text field values. Use ^ and $ to force matching of entire string. For example, &lt;code&gt;^[A-Z]{3}$&lt;/code&gt; will limit values to exactly three uppercase letters. | [optional] 
 **ChoiceSet** | Pointer to [**NullableCustomFieldRequestChoiceSet**](CustomFieldRequestChoiceSet.md) |  | [optional] 
 **Comments** | Pointer to **string** |  | [optional] 
@@ -493,20 +493,20 @@ HasWeight returns a boolean if a field has been set.
 
 ### GetValidationMinimum
 
-`func (o *WritableCustomFieldRequest) GetValidationMinimum() int64`
+`func (o *WritableCustomFieldRequest) GetValidationMinimum() float64`
 
 GetValidationMinimum returns the ValidationMinimum field if non-nil, zero value otherwise.
 
 ### GetValidationMinimumOk
 
-`func (o *WritableCustomFieldRequest) GetValidationMinimumOk() (*int64, bool)`
+`func (o *WritableCustomFieldRequest) GetValidationMinimumOk() (*float64, bool)`
 
 GetValidationMinimumOk returns a tuple with the ValidationMinimum field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetValidationMinimum
 
-`func (o *WritableCustomFieldRequest) SetValidationMinimum(v int64)`
+`func (o *WritableCustomFieldRequest) SetValidationMinimum(v float64)`
 
 SetValidationMinimum sets ValidationMinimum field to given value.
 
@@ -528,20 +528,20 @@ HasValidationMinimum returns a boolean if a field has been set.
 UnsetValidationMinimum ensures that no value is present for ValidationMinimum, not even an explicit nil
 ### GetValidationMaximum
 
-`func (o *WritableCustomFieldRequest) GetValidationMaximum() int64`
+`func (o *WritableCustomFieldRequest) GetValidationMaximum() float64`
 
 GetValidationMaximum returns the ValidationMaximum field if non-nil, zero value otherwise.
 
 ### GetValidationMaximumOk
 
-`func (o *WritableCustomFieldRequest) GetValidationMaximumOk() (*int64, bool)`
+`func (o *WritableCustomFieldRequest) GetValidationMaximumOk() (*float64, bool)`
 
 GetValidationMaximumOk returns a tuple with the ValidationMaximum field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetValidationMaximum
 
-`func (o *WritableCustomFieldRequest) SetValidationMaximum(v int64)`
+`func (o *WritableCustomFieldRequest) SetValidationMaximum(v float64)`
 
 SetValidationMaximum sets ValidationMaximum field to given value.
 

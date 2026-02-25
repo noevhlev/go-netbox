@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **Display** | **string** |  | [readonly] 
 **ObjectType** | **string** |  | [readonly] 
 **ObjectId** | Pointer to **NullableInt64** |  | [optional] 
+**Object** | Pointer to **interface{}** |  | [optional] [readonly] 
 **Name** | **string** |  | 
 **Status** | [**BriefJobStatus**](BriefJobStatus.md) |  | 
 **Created** | Pointer to **time.Time** |  | [optional] [readonly] 
@@ -21,6 +22,7 @@ Name | Type | Description | Notes
 **Data** | Pointer to **interface{}** |  | [optional] 
 **Error** | **string** |  | [readonly] 
 **JobId** | **string** |  | 
+**LogEntries** | Pointer to **[]interface{}** |  | [optional] 
 
 ## Methods
 
@@ -181,6 +183,41 @@ HasObjectId returns a boolean if a field has been set.
 `func (o *Job) UnsetObjectId()`
 
 UnsetObjectId ensures that no value is present for ObjectId, not even an explicit nil
+### GetObject
+
+`func (o *Job) GetObject() interface{}`
+
+GetObject returns the Object field if non-nil, zero value otherwise.
+
+### GetObjectOk
+
+`func (o *Job) GetObjectOk() (*interface{}, bool)`
+
+GetObjectOk returns a tuple with the Object field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetObject
+
+`func (o *Job) SetObject(v interface{})`
+
+SetObject sets Object field to given value.
+
+### HasObject
+
+`func (o *Job) HasObject() bool`
+
+HasObject returns a boolean if a field has been set.
+
+### SetObjectNil
+
+`func (o *Job) SetObjectNil(b bool)`
+
+ SetObjectNil sets the value for Object to be an explicit nil
+
+### UnsetObject
+`func (o *Job) UnsetObject()`
+
+UnsetObject ensures that no value is present for Object, not even an explicit nil
 ### GetName
 
 `func (o *Job) GetName() string`
@@ -480,6 +517,31 @@ and a boolean to check if the value has been set.
 
 SetJobId sets JobId field to given value.
 
+
+### GetLogEntries
+
+`func (o *Job) GetLogEntries() []interface{}`
+
+GetLogEntries returns the LogEntries field if non-nil, zero value otherwise.
+
+### GetLogEntriesOk
+
+`func (o *Job) GetLogEntriesOk() (*[]interface{}, bool)`
+
+GetLogEntriesOk returns a tuple with the LogEntries field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLogEntries
+
+`func (o *Job) SetLogEntries(v []interface{})`
+
+SetLogEntries sets LogEntries field to given value.
+
+### HasLogEntries
+
+`func (o *Job) HasLogEntries() bool`
+
+HasLogEntries returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

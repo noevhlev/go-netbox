@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 **FileName** | Pointer to **string** | Filename to give to the rendered export file | [optional] 
 **FileExtension** | Pointer to **string** | Extension to append to the rendered filename | [optional] 
 **AsAttachment** | Pointer to **bool** | Download file as attachment | [optional] 
-**DataSource** | Pointer to [**ConfigContextRequestDataSource**](ConfigContextRequestDataSource.md) |  | [optional] 
+**DataSource** | Pointer to [**ConfigContextProfileRequestDataSource**](ConfigContextProfileRequestDataSource.md) |  | [optional] 
 
 ## Methods
 
@@ -271,20 +271,20 @@ HasAsAttachment returns a boolean if a field has been set.
 
 ### GetDataSource
 
-`func (o *PatchedExportTemplateRequest) GetDataSource() ConfigContextRequestDataSource`
+`func (o *PatchedExportTemplateRequest) GetDataSource() ConfigContextProfileRequestDataSource`
 
 GetDataSource returns the DataSource field if non-nil, zero value otherwise.
 
 ### GetDataSourceOk
 
-`func (o *PatchedExportTemplateRequest) GetDataSourceOk() (*ConfigContextRequestDataSource, bool)`
+`func (o *PatchedExportTemplateRequest) GetDataSourceOk() (*ConfigContextProfileRequestDataSource, bool)`
 
 GetDataSourceOk returns a tuple with the DataSource field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataSource
 
-`func (o *PatchedExportTemplateRequest) SetDataSource(v ConfigContextRequestDataSource)`
+`func (o *PatchedExportTemplateRequest) SetDataSource(v ConfigContextProfileRequestDataSource)`
 
 SetDataSource sets DataSource field to given value.
 

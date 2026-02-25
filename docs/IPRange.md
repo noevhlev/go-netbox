@@ -23,7 +23,7 @@ Name | Type | Description | Notes
 **Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
 **LastUpdated** | Pointer to **NullableTime** |  | [optional] [readonly] 
 **MarkPopulated** | Pointer to **bool** | Prevent the creation of IP addresses within this range | [optional] 
-**MarkUtilized** | Pointer to **bool** | Report space as 100% utilized | [optional] 
+**MarkUtilized** | Pointer to **bool** | Report space as fully utilized | [optional] 
 
 ## Methods
 

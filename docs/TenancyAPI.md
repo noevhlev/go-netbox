@@ -259,7 +259,7 @@ Name | Type | Description  | Notes
 
 ## TenancyContactAssignmentsCreate
 
-> ContactAssignment TenancyContactAssignmentsCreate(ctx).WritableContactAssignmentRequest(writableContactAssignmentRequest).Execute()
+> ContactAssignment TenancyContactAssignmentsCreate(ctx).TenancyContactAssignmentsCreateRequest(tenancyContactAssignmentsCreateRequest).Execute()
 
 
 
@@ -278,11 +278,11 @@ import (
 )
 
 func main() {
-	writableContactAssignmentRequest := *openapiclient.NewWritableContactAssignmentRequest("ObjectType_example", int64(123), openapiclient.ContactAssignmentRequest_contact{BriefContactRequest: openapiclient.NewBriefContactRequest("Name_example")}) // WritableContactAssignmentRequest | 
+	tenancyContactAssignmentsCreateRequest := openapiclient.tenancy_contact_assignments_create_request{WritableContactAssignmentRequest: openapiclient.NewWritableContactAssignmentRequest("ObjectType_example", int64(123), openapiclient.ContactAssignmentRequest_contact{BriefContactRequest: openapiclient.NewBriefContactRequest("Name_example")})} // TenancyContactAssignmentsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyContactAssignmentsCreate(context.Background()).WritableContactAssignmentRequest(writableContactAssignmentRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyContactAssignmentsCreate(context.Background()).TenancyContactAssignmentsCreateRequest(tenancyContactAssignmentsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyContactAssignmentsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -303,7 +303,7 @@ Other parameters are passed through a pointer to a apiTenancyContactAssignmentsC
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableContactAssignmentRequest** | [**WritableContactAssignmentRequest**](WritableContactAssignmentRequest.md) |  | 
+ **tenancyContactAssignmentsCreateRequest** | [**TenancyContactAssignmentsCreateRequest**](TenancyContactAssignmentsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -464,8 +464,8 @@ func main() {
 	roleIdN := []int32{int32(123)} // []int32 | Contact role (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -542,8 +542,8 @@ Name | Type | Description  | Notes
  **roleIdN** | **[]int32** | Contact role (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -976,7 +976,7 @@ Name | Type | Description  | Notes
 
 ## TenancyContactGroupsCreate
 
-> ContactGroup TenancyContactGroupsCreate(ctx).WritableContactGroupRequest(writableContactGroupRequest).Execute()
+> ContactGroup TenancyContactGroupsCreate(ctx).TenancyContactGroupsCreateRequest(tenancyContactGroupsCreateRequest).Execute()
 
 
 
@@ -995,11 +995,11 @@ import (
 )
 
 func main() {
-	writableContactGroupRequest := *openapiclient.NewWritableContactGroupRequest("Name_example", "Slug_example") // WritableContactGroupRequest | 
+	tenancyContactGroupsCreateRequest := openapiclient.tenancy_contact_groups_create_request{WritableContactGroupRequest: openapiclient.NewWritableContactGroupRequest("Name_example", "Slug_example")} // TenancyContactGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyContactGroupsCreate(context.Background()).WritableContactGroupRequest(writableContactGroupRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyContactGroupsCreate(context.Background()).TenancyContactGroupsCreateRequest(tenancyContactGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyContactGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1020,7 +1020,7 @@ Other parameters are passed through a pointer to a apiTenancyContactGroupsCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableContactGroupRequest** | [**WritableContactGroupRequest**](WritableContactGroupRequest.md) |  | 
+ **tenancyContactGroupsCreateRequest** | [**TenancyContactGroupsCreateRequest**](TenancyContactGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1208,8 +1208,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -1313,8 +1313,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -1747,7 +1747,7 @@ Name | Type | Description  | Notes
 
 ## TenancyContactRolesCreate
 
-> ContactRole TenancyContactRolesCreate(ctx).ContactRoleRequest(contactRoleRequest).Execute()
+> ContactRole TenancyContactRolesCreate(ctx).TenancyContactRolesCreateRequest(tenancyContactRolesCreateRequest).Execute()
 
 
 
@@ -1766,11 +1766,11 @@ import (
 )
 
 func main() {
-	contactRoleRequest := *openapiclient.NewContactRoleRequest("Name_example", "Slug_example") // ContactRoleRequest | 
+	tenancyContactRolesCreateRequest := openapiclient.tenancy_contact_roles_create_request{ContactRoleRequest: openapiclient.NewContactRoleRequest("Name_example", "Slug_example")} // TenancyContactRolesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyContactRolesCreate(context.Background()).ContactRoleRequest(contactRoleRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyContactRolesCreate(context.Background()).TenancyContactRolesCreateRequest(tenancyContactRolesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyContactRolesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1791,7 +1791,7 @@ Other parameters are passed through a pointer to a apiTenancyContactRolesCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **contactRoleRequest** | [**ContactRoleRequest**](ContactRoleRequest.md) |  | 
+ **tenancyContactRolesCreateRequest** | [**TenancyContactRolesCreateRequest**](TenancyContactRolesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1969,8 +1969,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -2064,8 +2064,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -2498,7 +2498,7 @@ Name | Type | Description  | Notes
 
 ## TenancyContactsCreate
 
-> Contact TenancyContactsCreate(ctx).ContactRequest(contactRequest).Execute()
+> Contact TenancyContactsCreate(ctx).TenancyContactsCreateRequest(tenancyContactsCreateRequest).Execute()
 
 
 
@@ -2517,11 +2517,11 @@ import (
 )
 
 func main() {
-	contactRequest := *openapiclient.NewContactRequest("Name_example") // ContactRequest | 
+	tenancyContactsCreateRequest := openapiclient.tenancy_contacts_create_request{ContactRequest: openapiclient.NewContactRequest("Name_example")} // TenancyContactsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyContactsCreate(context.Background()).ContactRequest(contactRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyContactsCreate(context.Background()).TenancyContactsCreateRequest(tenancyContactsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyContactsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2542,7 +2542,7 @@ Other parameters are passed through a pointer to a apiTenancyContactsCreateReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **contactRequest** | [**ContactRequest**](ContactRequest.md) |  | 
+ **tenancyContactsCreateRequest** | [**TenancyContactsCreateRequest**](TenancyContactsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2763,8 +2763,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	title := []string{"Inner_example"} // []string |  (optional)
 	titleEmpty := true // bool |  (optional)
 	titleIc := []string{"Inner_example"} // []string |  (optional)
@@ -2914,8 +2914,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **title** | **[]string** |  | 
  **titleEmpty** | **bool** |  | 
  **titleIc** | **[]string** |  | 
@@ -3361,7 +3361,7 @@ Name | Type | Description  | Notes
 
 ## TenancyTenantGroupsCreate
 
-> TenantGroup TenancyTenantGroupsCreate(ctx).WritableTenantGroupRequest(writableTenantGroupRequest).Execute()
+> TenantGroup TenancyTenantGroupsCreate(ctx).TenancyTenantGroupsCreateRequest(tenancyTenantGroupsCreateRequest).Execute()
 
 
 
@@ -3380,11 +3380,11 @@ import (
 )
 
 func main() {
-	writableTenantGroupRequest := *openapiclient.NewWritableTenantGroupRequest("Name_example", "Slug_example") // WritableTenantGroupRequest | 
+	tenancyTenantGroupsCreateRequest := openapiclient.tenancy_tenant_groups_create_request{WritableTenantGroupRequest: openapiclient.NewWritableTenantGroupRequest("Name_example", "Slug_example")} // TenancyTenantGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyTenantGroupsCreate(context.Background()).WritableTenantGroupRequest(writableTenantGroupRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyTenantGroupsCreate(context.Background()).TenancyTenantGroupsCreateRequest(tenancyTenantGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyTenantGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3405,7 +3405,7 @@ Other parameters are passed through a pointer to a apiTenancyTenantGroupsCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableTenantGroupRequest** | [**WritableTenantGroupRequest**](WritableTenantGroupRequest.md) |  | 
+ **tenancyTenantGroupsCreateRequest** | [**TenancyTenantGroupsCreateRequest**](TenancyTenantGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3591,8 +3591,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -3694,8 +3694,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -4128,7 +4128,7 @@ Name | Type | Description  | Notes
 
 ## TenancyTenantsCreate
 
-> Tenant TenancyTenantsCreate(ctx).TenantRequest(tenantRequest).Execute()
+> Tenant TenancyTenantsCreate(ctx).TenancyTenantsCreateRequest(tenancyTenantsCreateRequest).Execute()
 
 
 
@@ -4147,11 +4147,11 @@ import (
 )
 
 func main() {
-	tenantRequest := *openapiclient.NewTenantRequest("Name_example", "Slug_example") // TenantRequest | 
+	tenancyTenantsCreateRequest := openapiclient.tenancy_tenants_create_request{TenantRequest: openapiclient.NewTenantRequest("Name_example", "Slug_example")} // TenancyTenantsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.TenancyAPI.TenancyTenantsCreate(context.Background()).TenantRequest(tenantRequest).Execute()
+	resp, r, err := apiClient.TenancyAPI.TenancyTenantsCreate(context.Background()).TenancyTenantsCreateRequest(tenancyTenantsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `TenancyAPI.TenancyTenantsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4172,7 +4172,7 @@ Other parameters are passed through a pointer to a apiTenancyTenantsCreateReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenantRequest** | [**TenantRequest**](TenantRequest.md) |  | 
+ **tenancyTenantsCreateRequest** | [**TenancyTenantsCreateRequest**](TenancyTenantsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4360,8 +4360,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -4465,8 +4465,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type

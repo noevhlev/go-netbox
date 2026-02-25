@@ -13,6 +13,16 @@ Method | HTTP request | Description
 [**ExtrasBookmarksPartialUpdate**](ExtrasAPI.md#ExtrasBookmarksPartialUpdate) | **Patch** /api/extras/bookmarks/{id}/ | 
 [**ExtrasBookmarksRetrieve**](ExtrasAPI.md#ExtrasBookmarksRetrieve) | **Get** /api/extras/bookmarks/{id}/ | 
 [**ExtrasBookmarksUpdate**](ExtrasAPI.md#ExtrasBookmarksUpdate) | **Put** /api/extras/bookmarks/{id}/ | 
+[**ExtrasConfigContextProfilesBulkDestroy**](ExtrasAPI.md#ExtrasConfigContextProfilesBulkDestroy) | **Delete** /api/extras/config-context-profiles/ | 
+[**ExtrasConfigContextProfilesBulkPartialUpdate**](ExtrasAPI.md#ExtrasConfigContextProfilesBulkPartialUpdate) | **Patch** /api/extras/config-context-profiles/ | 
+[**ExtrasConfigContextProfilesBulkUpdate**](ExtrasAPI.md#ExtrasConfigContextProfilesBulkUpdate) | **Put** /api/extras/config-context-profiles/ | 
+[**ExtrasConfigContextProfilesCreate**](ExtrasAPI.md#ExtrasConfigContextProfilesCreate) | **Post** /api/extras/config-context-profiles/ | 
+[**ExtrasConfigContextProfilesDestroy**](ExtrasAPI.md#ExtrasConfigContextProfilesDestroy) | **Delete** /api/extras/config-context-profiles/{id}/ | 
+[**ExtrasConfigContextProfilesList**](ExtrasAPI.md#ExtrasConfigContextProfilesList) | **Get** /api/extras/config-context-profiles/ | 
+[**ExtrasConfigContextProfilesPartialUpdate**](ExtrasAPI.md#ExtrasConfigContextProfilesPartialUpdate) | **Patch** /api/extras/config-context-profiles/{id}/ | 
+[**ExtrasConfigContextProfilesRetrieve**](ExtrasAPI.md#ExtrasConfigContextProfilesRetrieve) | **Get** /api/extras/config-context-profiles/{id}/ | 
+[**ExtrasConfigContextProfilesSyncCreate**](ExtrasAPI.md#ExtrasConfigContextProfilesSyncCreate) | **Post** /api/extras/config-context-profiles/{id}/sync/ | 
+[**ExtrasConfigContextProfilesUpdate**](ExtrasAPI.md#ExtrasConfigContextProfilesUpdate) | **Put** /api/extras/config-context-profiles/{id}/ | 
 [**ExtrasConfigContextsBulkDestroy**](ExtrasAPI.md#ExtrasConfigContextsBulkDestroy) | **Delete** /api/extras/config-contexts/ | 
 [**ExtrasConfigContextsBulkPartialUpdate**](ExtrasAPI.md#ExtrasConfigContextsBulkPartialUpdate) | **Patch** /api/extras/config-contexts/ | 
 [**ExtrasConfigContextsBulkUpdate**](ExtrasAPI.md#ExtrasConfigContextsBulkUpdate) | **Put** /api/extras/config-contexts/ | 
@@ -377,7 +387,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasBookmarksCreate
 
-> Bookmark ExtrasBookmarksCreate(ctx).BookmarkRequest(bookmarkRequest).Execute()
+> Bookmark ExtrasBookmarksCreate(ctx).ExtrasBookmarksCreateRequest(extrasBookmarksCreateRequest).Execute()
 
 
 
@@ -396,11 +406,11 @@ import (
 )
 
 func main() {
-	bookmarkRequest := *openapiclient.NewBookmarkRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")}) // BookmarkRequest | 
+	extrasBookmarksCreateRequest := openapiclient.extras_bookmarks_create_request{BookmarkRequest: openapiclient.NewBookmarkRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")})} // ExtrasBookmarksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasBookmarksCreate(context.Background()).BookmarkRequest(bookmarkRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasBookmarksCreate(context.Background()).ExtrasBookmarksCreateRequest(extrasBookmarksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasBookmarksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -421,7 +431,7 @@ Other parameters are passed through a pointer to a apiExtrasBookmarksCreateReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **bookmarkRequest** | [**BookmarkRequest**](BookmarkRequest.md) |  | 
+ **extrasBookmarksCreateRequest** | [**ExtrasBookmarksCreateRequest**](ExtrasBookmarksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -850,6 +860,827 @@ Name | Type | Description  | Notes
 [[Back to README]](../README.md)
 
 
+## ExtrasConfigContextProfilesBulkDestroy
+
+> ExtrasConfigContextProfilesBulkDestroy(ctx).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	configContextProfileRequest := []openapiclient.ConfigContextProfileRequest{*openapiclient.NewConfigContextProfileRequest("Name_example")} // []ConfigContextProfileRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesBulkDestroy(context.Background()).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **configContextProfileRequest** | [**[]ConfigContextProfileRequest**](ConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesBulkPartialUpdate
+
+> []ConfigContextProfile ExtrasConfigContextProfilesBulkPartialUpdate(ctx).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	configContextProfileRequest := []openapiclient.ConfigContextProfileRequest{*openapiclient.NewConfigContextProfileRequest("Name_example")} // []ConfigContextProfileRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesBulkPartialUpdate(context.Background()).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesBulkPartialUpdate`: []ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **configContextProfileRequest** | [**[]ConfigContextProfileRequest**](ConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+[**[]ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesBulkUpdate
+
+> []ConfigContextProfile ExtrasConfigContextProfilesBulkUpdate(ctx).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	configContextProfileRequest := []openapiclient.ConfigContextProfileRequest{*openapiclient.NewConfigContextProfileRequest("Name_example")} // []ConfigContextProfileRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesBulkUpdate(context.Background()).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesBulkUpdate`: []ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **configContextProfileRequest** | [**[]ConfigContextProfileRequest**](ConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+[**[]ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesCreate
+
+> ConfigContextProfile ExtrasConfigContextProfilesCreate(ctx).ExtrasConfigContextProfilesCreateRequest(extrasConfigContextProfilesCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	extrasConfigContextProfilesCreateRequest := openapiclient.extras_config_context_profiles_create_request{ConfigContextProfileRequest: openapiclient.NewConfigContextProfileRequest("Name_example")} // ExtrasConfigContextProfilesCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesCreate(context.Background()).ExtrasConfigContextProfilesCreateRequest(extrasConfigContextProfilesCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesCreate`: ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **extrasConfigContextProfilesCreateRequest** | [**ExtrasConfigContextProfilesCreateRequest**](ExtrasConfigContextProfilesCreateRequest.md) |  | 
+
+### Return type
+
+[**ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesDestroy
+
+> ExtrasConfigContextProfilesDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this config context profile.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this config context profile. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesList
+
+> PaginatedConfigContextProfileList ExtrasConfigContextProfilesList(ctx).AutoSyncEnabled(autoSyncEnabled).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	autoSyncEnabled := true // bool |  (optional)
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	dataFileId := []*int32{int32(123)} // []*int32 | Data file (ID) (optional)
+	dataFileIdN := []*int32{int32(123)} // []*int32 | Data file (ID) (optional)
+	dataSourceId := []*int32{int32(123)} // []*int32 | Data source (ID) (optional)
+	dataSourceIdN := []*int32{int32(123)} // []*int32 | Data source (ID) (optional)
+	dataSynced := []time.Time{time.Now()} // []time.Time |  (optional)
+	dataSyncedEmpty := true // bool |  (optional)
+	dataSyncedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	dataSyncedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	dataSyncedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	dataSyncedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	dataSyncedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	description := []string{"Inner_example"} // []string |  (optional)
+	descriptionEmpty := true // bool |  (optional)
+	descriptionIc := []string{"Inner_example"} // []string |  (optional)
+	descriptionIe := []string{"Inner_example"} // []string |  (optional)
+	descriptionIew := []string{"Inner_example"} // []string |  (optional)
+	descriptionIregex := []string{"Inner_example"} // []string |  (optional)
+	descriptionIsw := []string{"Inner_example"} // []string |  (optional)
+	descriptionN := []string{"Inner_example"} // []string |  (optional)
+	descriptionNic := []string{"Inner_example"} // []string |  (optional)
+	descriptionNie := []string{"Inner_example"} // []string |  (optional)
+	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
+	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
+	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	name := []string{"Inner_example"} // []string |  (optional)
+	nameEmpty := true // bool |  (optional)
+	nameIc := []string{"Inner_example"} // []string |  (optional)
+	nameIe := []string{"Inner_example"} // []string |  (optional)
+	nameIew := []string{"Inner_example"} // []string |  (optional)
+	nameIregex := []string{"Inner_example"} // []string |  (optional)
+	nameIsw := []string{"Inner_example"} // []string |  (optional)
+	nameN := []string{"Inner_example"} // []string |  (optional)
+	nameNic := []string{"Inner_example"} // []string |  (optional)
+	nameNie := []string{"Inner_example"} // []string |  (optional)
+	nameNiew := []string{"Inner_example"} // []string |  (optional)
+	nameNisw := []string{"Inner_example"} // []string |  (optional)
+	nameRegex := []string{"Inner_example"} // []string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesList(context.Background()).AutoSyncEnabled(autoSyncEnabled).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesList`: PaginatedConfigContextProfileList
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **autoSyncEnabled** | **bool** |  | 
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **dataFileId** | **[]int32** | Data file (ID) | 
+ **dataFileIdN** | **[]int32** | Data file (ID) | 
+ **dataSourceId** | **[]int32** | Data source (ID) | 
+ **dataSourceIdN** | **[]int32** | Data source (ID) | 
+ **dataSynced** | [**[]time.Time**](time.Time.md) |  | 
+ **dataSyncedEmpty** | **bool** |  | 
+ **dataSyncedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **dataSyncedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **dataSyncedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **dataSyncedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **dataSyncedN** | [**[]time.Time**](time.Time.md) |  | 
+ **description** | **[]string** |  | 
+ **descriptionEmpty** | **bool** |  | 
+ **descriptionIc** | **[]string** |  | 
+ **descriptionIe** | **[]string** |  | 
+ **descriptionIew** | **[]string** |  | 
+ **descriptionIregex** | **[]string** |  | 
+ **descriptionIsw** | **[]string** |  | 
+ **descriptionN** | **[]string** |  | 
+ **descriptionNic** | **[]string** |  | 
+ **descriptionNie** | **[]string** |  | 
+ **descriptionNiew** | **[]string** |  | 
+ **descriptionNisw** | **[]string** |  | 
+ **descriptionRegex** | **[]string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **name** | **[]string** |  | 
+ **nameEmpty** | **bool** |  | 
+ **nameIc** | **[]string** |  | 
+ **nameIe** | **[]string** |  | 
+ **nameIew** | **[]string** |  | 
+ **nameIregex** | **[]string** |  | 
+ **nameIsw** | **[]string** |  | 
+ **nameN** | **[]string** |  | 
+ **nameNic** | **[]string** |  | 
+ **nameNie** | **[]string** |  | 
+ **nameNiew** | **[]string** |  | 
+ **nameNisw** | **[]string** |  | 
+ **nameRegex** | **[]string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedConfigContextProfileList**](PaginatedConfigContextProfileList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesPartialUpdate
+
+> ConfigContextProfile ExtrasConfigContextProfilesPartialUpdate(ctx, id).PatchedConfigContextProfileRequest(patchedConfigContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this config context profile.
+	patchedConfigContextProfileRequest := *openapiclient.NewPatchedConfigContextProfileRequest() // PatchedConfigContextProfileRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesPartialUpdate(context.Background(), id).PatchedConfigContextProfileRequest(patchedConfigContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesPartialUpdate`: ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this config context profile. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedConfigContextProfileRequest** | [**PatchedConfigContextProfileRequest**](PatchedConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+[**ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesRetrieve
+
+> ConfigContextProfile ExtrasConfigContextProfilesRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this config context profile.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesRetrieve`: ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this config context profile. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesSyncCreate
+
+> ConfigContextProfile ExtrasConfigContextProfilesSyncCreate(ctx, id).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this config context profile.
+	configContextProfileRequest := *openapiclient.NewConfigContextProfileRequest("Name_example") // ConfigContextProfileRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesSyncCreate(context.Background(), id).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesSyncCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesSyncCreate`: ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesSyncCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this config context profile. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesSyncCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **configContextProfileRequest** | [**ConfigContextProfileRequest**](ConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+[**ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## ExtrasConfigContextProfilesUpdate
+
+> ConfigContextProfile ExtrasConfigContextProfilesUpdate(ctx, id).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this config context profile.
+	configContextProfileRequest := *openapiclient.NewConfigContextProfileRequest("Name_example") // ConfigContextProfileRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextProfilesUpdate(context.Background(), id).ConfigContextProfileRequest(configContextProfileRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextProfilesUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `ExtrasConfigContextProfilesUpdate`: ConfigContextProfile
+	fmt.Fprintf(os.Stdout, "Response from `ExtrasAPI.ExtrasConfigContextProfilesUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this config context profile. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiExtrasConfigContextProfilesUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **configContextProfileRequest** | [**ConfigContextProfileRequest**](ConfigContextProfileRequest.md) |  | 
+
+### Return type
+
+[**ConfigContextProfile**](ConfigContextProfile.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
 ## ExtrasConfigContextsBulkDestroy
 
 > ExtrasConfigContextsBulkDestroy(ctx).ConfigContextRequest(configContextRequest).Execute()
@@ -1048,7 +1879,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasConfigContextsCreate
 
-> ConfigContext ExtrasConfigContextsCreate(ctx).ConfigContextRequest(configContextRequest).Execute()
+> ConfigContext ExtrasConfigContextsCreate(ctx).ExtrasConfigContextsCreateRequest(extrasConfigContextsCreateRequest).Execute()
 
 
 
@@ -1067,11 +1898,11 @@ import (
 )
 
 func main() {
-	configContextRequest := *openapiclient.NewConfigContextRequest("Name_example", interface{}(123)) // ConfigContextRequest | 
+	extrasConfigContextsCreateRequest := openapiclient.extras_config_contexts_create_request{ConfigContextRequest: openapiclient.NewConfigContextRequest("Name_example", interface{}(123))} // ExtrasConfigContextsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextsCreate(context.Background()).ConfigContextRequest(configContextRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextsCreate(context.Background()).ExtrasConfigContextsCreateRequest(extrasConfigContextsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1092,7 +1923,7 @@ Other parameters are passed through a pointer to a apiExtrasConfigContextsCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **configContextRequest** | [**ConfigContextRequest**](ConfigContextRequest.md) |  | 
+ **extrasConfigContextsCreateRequest** | [**ExtrasConfigContextsCreateRequest**](ExtrasConfigContextsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1182,7 +2013,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasConfigContextsList
 
-> PaginatedConfigContextList ExtrasConfigContextsList(ctx).AutoSyncEnabled(autoSyncEnabled).ClusterGroup(clusterGroup).ClusterGroupN(clusterGroupN).ClusterGroupId(clusterGroupId).ClusterGroupIdN(clusterGroupIdN).ClusterId(clusterId).ClusterIdN(clusterIdN).ClusterType(clusterType).ClusterTypeN(clusterTypeN).ClusterTypeId(clusterTypeId).ClusterTypeIdN(clusterTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).IsActive(isActive).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Platform(platform).PlatformN(platformN).PlatformId(platformId).PlatformIdN(platformIdN).Q(q).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantGroup(tenantGroup).TenantGroupN(tenantGroupN).TenantGroupId(tenantGroupId).TenantGroupIdN(tenantGroupIdN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).Weight(weight).WeightEmpty(weightEmpty).WeightGt(weightGt).WeightGte(weightGte).WeightLt(weightLt).WeightLte(weightLte).WeightN(weightN).Execute()
+> PaginatedConfigContextList ExtrasConfigContextsList(ctx).AutoSyncEnabled(autoSyncEnabled).ClusterGroup(clusterGroup).ClusterGroupN(clusterGroupN).ClusterGroupId(clusterGroupId).ClusterGroupIdN(clusterGroupIdN).ClusterId(clusterId).ClusterIdN(clusterIdN).ClusterType(clusterType).ClusterTypeN(clusterTypeN).ClusterTypeId(clusterTypeId).ClusterTypeIdN(clusterTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).IsActive(isActive).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Platform(platform).PlatformN(platformN).PlatformId(platformId).PlatformIdN(platformIdN).Profile(profile).ProfileN(profileN).ProfileId(profileId).ProfileIdN(profileIdN).Q(q).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantGroup(tenantGroup).TenantGroupN(tenantGroupN).TenantGroupId(tenantGroupId).TenantGroupIdN(tenantGroupIdN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).Weight(weight).WeightEmpty(weightEmpty).WeightGt(weightGt).WeightGte(weightGte).WeightLt(weightLt).WeightLte(weightLte).WeightN(weightN).Execute()
 
 
 
@@ -1291,6 +2122,10 @@ func main() {
 	platformN := []string{"Inner_example"} // []string | Platform (slug) (optional)
 	platformId := []int32{int32(123)} // []int32 | Platform (optional)
 	platformIdN := []int32{int32(123)} // []int32 | Platform (optional)
+	profile := []string{"Inner_example"} // []string | Profile (name) (optional)
+	profileN := []string{"Inner_example"} // []string | Profile (name) (optional)
+	profileId := []*int32{int32(123)} // []*int32 | Profile (ID) (optional)
+	profileIdN := []*int32{int32(123)} // []*int32 | Profile (ID) (optional)
 	q := "q_example" // string | Search (optional)
 	region := []string{"Inner_example"} // []string | Region (slug) (optional)
 	regionN := []string{"Inner_example"} // []string | Region (slug) (optional)
@@ -1327,7 +2162,7 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextsList(context.Background()).AutoSyncEnabled(autoSyncEnabled).ClusterGroup(clusterGroup).ClusterGroupN(clusterGroupN).ClusterGroupId(clusterGroupId).ClusterGroupIdN(clusterGroupIdN).ClusterId(clusterId).ClusterIdN(clusterIdN).ClusterType(clusterType).ClusterTypeN(clusterTypeN).ClusterTypeId(clusterTypeId).ClusterTypeIdN(clusterTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).IsActive(isActive).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Platform(platform).PlatformN(platformN).PlatformId(platformId).PlatformIdN(platformIdN).Q(q).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantGroup(tenantGroup).TenantGroupN(tenantGroupN).TenantGroupId(tenantGroupId).TenantGroupIdN(tenantGroupIdN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).Weight(weight).WeightEmpty(weightEmpty).WeightGt(weightGt).WeightGte(weightGte).WeightLt(weightLt).WeightLte(weightLte).WeightN(weightN).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigContextsList(context.Background()).AutoSyncEnabled(autoSyncEnabled).ClusterGroup(clusterGroup).ClusterGroupN(clusterGroupN).ClusterGroupId(clusterGroupId).ClusterGroupIdN(clusterGroupIdN).ClusterId(clusterId).ClusterIdN(clusterIdN).ClusterType(clusterType).ClusterTypeN(clusterTypeN).ClusterTypeId(clusterTypeId).ClusterTypeIdN(clusterTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DataFileId(dataFileId).DataFileIdN(dataFileIdN).DataSourceId(dataSourceId).DataSourceIdN(dataSourceIdN).DataSynced(dataSynced).DataSyncedEmpty(dataSyncedEmpty).DataSyncedGt(dataSyncedGt).DataSyncedGte(dataSyncedGte).DataSyncedLt(dataSyncedLt).DataSyncedLte(dataSyncedLte).DataSyncedN(dataSyncedN).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).IsActive(isActive).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Platform(platform).PlatformN(platformN).PlatformId(platformId).PlatformIdN(platformIdN).Profile(profile).ProfileN(profileN).ProfileId(profileId).ProfileIdN(profileIdN).Q(q).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantGroup(tenantGroup).TenantGroupN(tenantGroupN).TenantGroupId(tenantGroupId).TenantGroupIdN(tenantGroupIdN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).Weight(weight).WeightEmpty(weightEmpty).WeightGt(weightGt).WeightGte(weightGte).WeightLt(weightLt).WeightLte(weightLte).WeightN(weightN).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigContextsList``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1437,6 +2272,10 @@ Name | Type | Description  | Notes
  **platformN** | **[]string** | Platform (slug) | 
  **platformId** | **[]int32** | Platform | 
  **platformIdN** | **[]int32** | Platform | 
+ **profile** | **[]string** | Profile (name) | 
+ **profileN** | **[]string** | Profile (name) | 
+ **profileId** | **[]int32** | Profile (ID) | 
+ **profileIdN** | **[]int32** | Profile (ID) | 
  **q** | **string** | Search | 
  **region** | **[]string** | Region (slug) | 
  **regionN** | **[]string** | Region (slug) | 
@@ -1973,7 +2812,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasConfigTemplatesCreate
 
-> ConfigTemplate ExtrasConfigTemplatesCreate(ctx).ConfigTemplateRequest(configTemplateRequest).Execute()
+> ConfigTemplate ExtrasConfigTemplatesCreate(ctx).ExtrasConfigTemplatesCreateRequest(extrasConfigTemplatesCreateRequest).Execute()
 
 
 
@@ -1992,11 +2831,11 @@ import (
 )
 
 func main() {
-	configTemplateRequest := *openapiclient.NewConfigTemplateRequest("Name_example", "TemplateCode_example") // ConfigTemplateRequest | 
+	extrasConfigTemplatesCreateRequest := openapiclient.extras_config_templates_create_request{ConfigTemplateRequest: openapiclient.NewConfigTemplateRequest("Name_example", "TemplateCode_example")} // ExtrasConfigTemplatesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigTemplatesCreate(context.Background()).ConfigTemplateRequest(configTemplateRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasConfigTemplatesCreate(context.Background()).ExtrasConfigTemplatesCreateRequest(extrasConfigTemplatesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasConfigTemplatesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2017,7 +2856,7 @@ Other parameters are passed through a pointer to a apiExtrasConfigTemplatesCreat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **configTemplateRequest** | [**ConfigTemplateRequest**](ConfigTemplateRequest.md) |  | 
+ **extrasConfigTemplatesCreateRequest** | [**ExtrasConfigTemplatesCreateRequest**](ExtrasConfigTemplatesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2234,8 +3073,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -2368,8 +3207,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -3018,7 +3857,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasCustomFieldChoiceSetsCreate
 
-> CustomFieldChoiceSet ExtrasCustomFieldChoiceSetsCreate(ctx).WritableCustomFieldChoiceSetRequest(writableCustomFieldChoiceSetRequest).Execute()
+> CustomFieldChoiceSet ExtrasCustomFieldChoiceSetsCreate(ctx).ExtrasCustomFieldChoiceSetsCreateRequest(extrasCustomFieldChoiceSetsCreateRequest).Execute()
 
 
 
@@ -3037,11 +3876,11 @@ import (
 )
 
 func main() {
-	writableCustomFieldChoiceSetRequest := *openapiclient.NewWritableCustomFieldChoiceSetRequest("Name_example", [][]interface{}{[]interface{}{nil}}) // WritableCustomFieldChoiceSetRequest | 
+	extrasCustomFieldChoiceSetsCreateRequest := openapiclient.extras_custom_field_choice_sets_create_request{WritableCustomFieldChoiceSetRequest: openapiclient.NewWritableCustomFieldChoiceSetRequest("Name_example", [][]interface{}{[]interface{}{nil}})} // ExtrasCustomFieldChoiceSetsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomFieldChoiceSetsCreate(context.Background()).WritableCustomFieldChoiceSetRequest(writableCustomFieldChoiceSetRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomFieldChoiceSetsCreate(context.Background()).ExtrasCustomFieldChoiceSetsCreateRequest(extrasCustomFieldChoiceSetsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasCustomFieldChoiceSetsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3062,7 +3901,7 @@ Other parameters are passed through a pointer to a apiExtrasCustomFieldChoiceSet
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableCustomFieldChoiceSetRequest** | [**WritableCustomFieldChoiceSetRequest**](WritableCustomFieldChoiceSetRequest.md) |  | 
+ **extrasCustomFieldChoiceSetsCreateRequest** | [**ExtrasCustomFieldChoiceSetsCreateRequest**](ExtrasCustomFieldChoiceSetsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3741,7 +4580,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasCustomFieldsCreate
 
-> CustomField ExtrasCustomFieldsCreate(ctx).WritableCustomFieldRequest(writableCustomFieldRequest).Execute()
+> CustomField ExtrasCustomFieldsCreate(ctx).ExtrasCustomFieldsCreateRequest(extrasCustomFieldsCreateRequest).Execute()
 
 
 
@@ -3760,11 +4599,11 @@ import (
 )
 
 func main() {
-	writableCustomFieldRequest := *openapiclient.NewWritableCustomFieldRequest([]string{"ObjectTypes_example"}, "Name_example") // WritableCustomFieldRequest | 
+	extrasCustomFieldsCreateRequest := openapiclient.extras_custom_fields_create_request{WritableCustomFieldRequest: openapiclient.NewWritableCustomFieldRequest([]string{"ObjectTypes_example"}, "Name_example")} // ExtrasCustomFieldsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomFieldsCreate(context.Background()).WritableCustomFieldRequest(writableCustomFieldRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomFieldsCreate(context.Background()).ExtrasCustomFieldsCreateRequest(extrasCustomFieldsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasCustomFieldsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3785,7 +4624,7 @@ Other parameters are passed through a pointer to a apiExtrasCustomFieldsCreateRe
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableCustomFieldRequest** | [**WritableCustomFieldRequest**](WritableCustomFieldRequest.md) |  | 
+ **extrasCustomFieldsCreateRequest** | [**ExtrasCustomFieldsCreateRequest**](ExtrasCustomFieldsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4023,20 +4862,20 @@ func main() {
 	uiVisible := openapiclient.extras_custom_fields_list_ui_visible_parameter("always") // ExtrasCustomFieldsListUiVisibleParameter | Specifies whether the custom field is displayed in the UI  * `always` - Always * `if-set` - If set * `hidden` - Hidden (optional)
 	unique := true // bool |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
-	validationMaximum := []int32{int32(123)} // []int32 |  (optional)
+	validationMaximum := []float64{float64(123)} // []float64 |  (optional)
 	validationMaximumEmpty := true // bool |  (optional)
-	validationMaximumGt := []int32{int32(123)} // []int32 |  (optional)
-	validationMaximumGte := []int32{int32(123)} // []int32 |  (optional)
-	validationMaximumLt := []int32{int32(123)} // []int32 |  (optional)
-	validationMaximumLte := []int32{int32(123)} // []int32 |  (optional)
-	validationMaximumN := []int32{int32(123)} // []int32 |  (optional)
-	validationMinimum := []int32{int32(123)} // []int32 |  (optional)
+	validationMaximumGt := []float64{float64(123)} // []float64 |  (optional)
+	validationMaximumGte := []float64{float64(123)} // []float64 |  (optional)
+	validationMaximumLt := []float64{float64(123)} // []float64 |  (optional)
+	validationMaximumLte := []float64{float64(123)} // []float64 |  (optional)
+	validationMaximumN := []float64{float64(123)} // []float64 |  (optional)
+	validationMinimum := []float64{float64(123)} // []float64 |  (optional)
 	validationMinimumEmpty := true // bool |  (optional)
-	validationMinimumGt := []int32{int32(123)} // []int32 |  (optional)
-	validationMinimumGte := []int32{int32(123)} // []int32 |  (optional)
-	validationMinimumLt := []int32{int32(123)} // []int32 |  (optional)
-	validationMinimumLte := []int32{int32(123)} // []int32 |  (optional)
-	validationMinimumN := []int32{int32(123)} // []int32 |  (optional)
+	validationMinimumGt := []float64{float64(123)} // []float64 |  (optional)
+	validationMinimumGte := []float64{float64(123)} // []float64 |  (optional)
+	validationMinimumLt := []float64{float64(123)} // []float64 |  (optional)
+	validationMinimumLte := []float64{float64(123)} // []float64 |  (optional)
+	validationMinimumN := []float64{float64(123)} // []float64 |  (optional)
 	validationRegex := []string{"Inner_example"} // []string |  (optional)
 	validationRegexEmpty := true // bool |  (optional)
 	validationRegexIc := []string{"Inner_example"} // []string |  (optional)
@@ -4209,20 +5048,20 @@ Name | Type | Description  | Notes
  **uiVisible** | [**ExtrasCustomFieldsListUiVisibleParameter**](ExtrasCustomFieldsListUiVisibleParameter.md) | Specifies whether the custom field is displayed in the UI  * &#x60;always&#x60; - Always * &#x60;if-set&#x60; - If set * &#x60;hidden&#x60; - Hidden | 
  **unique** | **bool** |  | 
  **updatedByRequest** | **string** |  | 
- **validationMaximum** | **[]int32** |  | 
+ **validationMaximum** | **[]float64** |  | 
  **validationMaximumEmpty** | **bool** |  | 
- **validationMaximumGt** | **[]int32** |  | 
- **validationMaximumGte** | **[]int32** |  | 
- **validationMaximumLt** | **[]int32** |  | 
- **validationMaximumLte** | **[]int32** |  | 
- **validationMaximumN** | **[]int32** |  | 
- **validationMinimum** | **[]int32** |  | 
+ **validationMaximumGt** | **[]float64** |  | 
+ **validationMaximumGte** | **[]float64** |  | 
+ **validationMaximumLt** | **[]float64** |  | 
+ **validationMaximumLte** | **[]float64** |  | 
+ **validationMaximumN** | **[]float64** |  | 
+ **validationMinimum** | **[]float64** |  | 
  **validationMinimumEmpty** | **bool** |  | 
- **validationMinimumGt** | **[]int32** |  | 
- **validationMinimumGte** | **[]int32** |  | 
- **validationMinimumLt** | **[]int32** |  | 
- **validationMinimumLte** | **[]int32** |  | 
- **validationMinimumN** | **[]int32** |  | 
+ **validationMinimumGt** | **[]float64** |  | 
+ **validationMinimumGte** | **[]float64** |  | 
+ **validationMinimumLt** | **[]float64** |  | 
+ **validationMinimumLte** | **[]float64** |  | 
+ **validationMinimumN** | **[]float64** |  | 
  **validationRegex** | **[]string** |  | 
  **validationRegexEmpty** | **bool** |  | 
  **validationRegexIc** | **[]string** |  | 
@@ -4674,7 +5513,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasCustomLinksCreate
 
-> CustomLink ExtrasCustomLinksCreate(ctx).CustomLinkRequest(customLinkRequest).Execute()
+> CustomLink ExtrasCustomLinksCreate(ctx).ExtrasCustomLinksCreateRequest(extrasCustomLinksCreateRequest).Execute()
 
 
 
@@ -4693,11 +5532,11 @@ import (
 )
 
 func main() {
-	customLinkRequest := *openapiclient.NewCustomLinkRequest([]string{"ObjectTypes_example"}, "Name_example", "LinkText_example", "LinkUrl_example") // CustomLinkRequest | 
+	extrasCustomLinksCreateRequest := openapiclient.extras_custom_links_create_request{CustomLinkRequest: openapiclient.NewCustomLinkRequest([]string{"ObjectTypes_example"}, "Name_example", "LinkText_example", "LinkUrl_example")} // ExtrasCustomLinksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomLinksCreate(context.Background()).CustomLinkRequest(customLinkRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasCustomLinksCreate(context.Background()).ExtrasCustomLinksCreateRequest(extrasCustomLinksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasCustomLinksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4718,7 +5557,7 @@ Other parameters are passed through a pointer to a apiExtrasCustomLinksCreateReq
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **customLinkRequest** | [**CustomLinkRequest**](CustomLinkRequest.md) |  | 
+ **extrasCustomLinksCreateRequest** | [**ExtrasCustomLinksCreateRequest**](ExtrasCustomLinksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -5739,7 +6578,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasEventRulesCreate
 
-> EventRule ExtrasEventRulesCreate(ctx).WritableEventRuleRequest(writableEventRuleRequest).Execute()
+> EventRule ExtrasEventRulesCreate(ctx).ExtrasEventRulesCreateRequest(extrasEventRulesCreateRequest).Execute()
 
 
 
@@ -5758,11 +6597,11 @@ import (
 )
 
 func main() {
-	writableEventRuleRequest := *openapiclient.NewWritableEventRuleRequest([]string{"ObjectTypes_example"}, "Name_example", []openapiclient.EventRuleEventTypesInner{openapiclient.EventRule_event_types_inner("object_created")}, "ActionObjectType_example") // WritableEventRuleRequest | 
+	extrasEventRulesCreateRequest := openapiclient.extras_event_rules_create_request{WritableEventRuleRequest: openapiclient.NewWritableEventRuleRequest([]string{"ObjectTypes_example"}, "Name_example", []openapiclient.EventRuleEventTypesInner{openapiclient.EventRule_event_types_inner("object_created")}, "ActionObjectType_example")} // ExtrasEventRulesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasEventRulesCreate(context.Background()).WritableEventRuleRequest(writableEventRuleRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasEventRulesCreate(context.Background()).ExtrasEventRulesCreateRequest(extrasEventRulesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasEventRulesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -5783,7 +6622,7 @@ Other parameters are passed through a pointer to a apiExtrasEventRulesCreateRequ
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableEventRuleRequest** | [**WritableEventRuleRequest**](WritableEventRuleRequest.md) |  | 
+ **extrasEventRulesCreateRequest** | [**ExtrasEventRulesCreateRequest**](ExtrasEventRulesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -5986,8 +6825,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -6106,8 +6945,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -6540,7 +7379,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasExportTemplatesCreate
 
-> ExportTemplate ExtrasExportTemplatesCreate(ctx).ExportTemplateRequest(exportTemplateRequest).Execute()
+> ExportTemplate ExtrasExportTemplatesCreate(ctx).ExtrasExportTemplatesCreateRequest(extrasExportTemplatesCreateRequest).Execute()
 
 
 
@@ -6559,11 +7398,11 @@ import (
 )
 
 func main() {
-	exportTemplateRequest := *openapiclient.NewExportTemplateRequest([]string{"ObjectTypes_example"}, "Name_example", "TemplateCode_example") // ExportTemplateRequest | 
+	extrasExportTemplatesCreateRequest := openapiclient.extras_export_templates_create_request{ExportTemplateRequest: openapiclient.NewExportTemplateRequest([]string{"ObjectTypes_example"}, "Name_example", "TemplateCode_example")} // ExtrasExportTemplatesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasExportTemplatesCreate(context.Background()).ExportTemplateRequest(exportTemplateRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasExportTemplatesCreate(context.Background()).ExtrasExportTemplatesCreateRequest(extrasExportTemplatesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasExportTemplatesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -6584,7 +7423,7 @@ Other parameters are passed through a pointer to a apiExtrasExportTemplatesCreat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **exportTemplateRequest** | [**ExportTemplateRequest**](ExportTemplateRequest.md) |  | 
+ **extrasExportTemplatesCreateRequest** | [**ExtrasExportTemplatesCreateRequest**](ExtrasExportTemplatesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7461,7 +8300,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasImageAttachmentsCreate
 
-> ImageAttachment ExtrasImageAttachmentsCreate(ctx).ImageAttachmentRequest(imageAttachmentRequest).Execute()
+> ImageAttachment ExtrasImageAttachmentsCreate(ctx).ExtrasImageAttachmentsCreateRequest(extrasImageAttachmentsCreateRequest).Execute()
 
 
 
@@ -7480,11 +8319,11 @@ import (
 )
 
 func main() {
-	imageAttachmentRequest := *openapiclient.NewImageAttachmentRequest("ObjectType_example", int64(123), "TODO") // ImageAttachmentRequest | 
+	extrasImageAttachmentsCreateRequest := openapiclient.extras_image_attachments_create_request{ImageAttachmentRequest: openapiclient.NewImageAttachmentRequest("ObjectType_example", int64(123), "TODO")} // ExtrasImageAttachmentsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasImageAttachmentsCreate(context.Background()).ImageAttachmentRequest(imageAttachmentRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasImageAttachmentsCreate(context.Background()).ExtrasImageAttachmentsCreateRequest(extrasImageAttachmentsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasImageAttachmentsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7505,7 +8344,7 @@ Other parameters are passed through a pointer to a apiExtrasImageAttachmentsCrea
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **imageAttachmentRequest** | [**ImageAttachmentRequest**](ImageAttachmentRequest.md) |  | 
+ **extrasImageAttachmentsCreateRequest** | [**ExtrasImageAttachmentsCreateRequest**](ExtrasImageAttachmentsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7595,7 +8434,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasImageAttachmentsList
 
-> PaginatedImageAttachmentList ExtrasImageAttachmentsList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).ImageHeight(imageHeight).ImageHeightEmpty(imageHeightEmpty).ImageHeightGt(imageHeightGt).ImageHeightGte(imageHeightGte).ImageHeightLt(imageHeightLt).ImageHeightLte(imageHeightLte).ImageHeightN(imageHeightN).ImageWidth(imageWidth).ImageWidthEmpty(imageWidthEmpty).ImageWidthGt(imageWidthGt).ImageWidthGte(imageWidthGte).ImageWidthLt(imageWidthLt).ImageWidthLte(imageWidthLte).ImageWidthN(imageWidthN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).UpdatedByRequest(updatedByRequest).Execute()
+> PaginatedImageAttachmentList ExtrasImageAttachmentsList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).ImageHeight(imageHeight).ImageHeightEmpty(imageHeightEmpty).ImageHeightGt(imageHeightGt).ImageHeightGte(imageHeightGte).ImageHeightLt(imageHeightLt).ImageHeightLte(imageHeightLte).ImageHeightN(imageHeightN).ImageWidth(imageWidth).ImageWidthEmpty(imageWidthEmpty).ImageWidthGt(imageWidthGt).ImageWidthGte(imageWidthGte).ImageWidthLt(imageWidthLt).ImageWidthLte(imageWidthLte).ImageWidthN(imageWidthN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).UpdatedByRequest(updatedByRequest).Execute()
 
 
 
@@ -7623,6 +8462,19 @@ func main() {
 	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
 	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
 	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	description := []string{"Inner_example"} // []string |  (optional)
+	descriptionEmpty := true // bool |  (optional)
+	descriptionIc := []string{"Inner_example"} // []string |  (optional)
+	descriptionIe := []string{"Inner_example"} // []string |  (optional)
+	descriptionIew := []string{"Inner_example"} // []string |  (optional)
+	descriptionIregex := []string{"Inner_example"} // []string |  (optional)
+	descriptionIsw := []string{"Inner_example"} // []string |  (optional)
+	descriptionN := []string{"Inner_example"} // []string |  (optional)
+	descriptionNic := []string{"Inner_example"} // []string |  (optional)
+	descriptionNie := []string{"Inner_example"} // []string |  (optional)
+	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
+	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
+	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
 	id := []int32{int32(123)} // []int32 |  (optional)
 	idEmpty := true // bool |  (optional)
 	idGt := []int32{int32(123)} // []int32 |  (optional)
@@ -7684,7 +8536,7 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasImageAttachmentsList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).ImageHeight(imageHeight).ImageHeightEmpty(imageHeightEmpty).ImageHeightGt(imageHeightGt).ImageHeightGte(imageHeightGte).ImageHeightLt(imageHeightLt).ImageHeightLte(imageHeightLte).ImageHeightN(imageHeightN).ImageWidth(imageWidth).ImageWidthEmpty(imageWidthEmpty).ImageWidthGt(imageWidthGt).ImageWidthGte(imageWidthGte).ImageWidthLt(imageWidthLt).ImageWidthLte(imageWidthLte).ImageWidthN(imageWidthN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).UpdatedByRequest(updatedByRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasImageAttachmentsList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).ImageHeight(imageHeight).ImageHeightEmpty(imageHeightEmpty).ImageHeightGt(imageHeightGt).ImageHeightGte(imageHeightGte).ImageHeightLt(imageHeightLt).ImageHeightLte(imageHeightLte).ImageHeightN(imageHeightN).ImageWidth(imageWidth).ImageWidthEmpty(imageWidthEmpty).ImageWidthGt(imageWidthGt).ImageWidthGte(imageWidthGte).ImageWidthLt(imageWidthLt).ImageWidthLte(imageWidthLte).ImageWidthN(imageWidthN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).UpdatedByRequest(updatedByRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasImageAttachmentsList``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7713,6 +8565,19 @@ Name | Type | Description  | Notes
  **createdLte** | [**[]time.Time**](time.Time.md) |  | 
  **createdN** | [**[]time.Time**](time.Time.md) |  | 
  **createdByRequest** | **string** |  | 
+ **description** | **[]string** |  | 
+ **descriptionEmpty** | **bool** |  | 
+ **descriptionIc** | **[]string** |  | 
+ **descriptionIe** | **[]string** |  | 
+ **descriptionIew** | **[]string** |  | 
+ **descriptionIregex** | **[]string** |  | 
+ **descriptionIsw** | **[]string** |  | 
+ **descriptionN** | **[]string** |  | 
+ **descriptionNic** | **[]string** |  | 
+ **descriptionNie** | **[]string** |  | 
+ **descriptionNiew** | **[]string** |  | 
+ **descriptionNisw** | **[]string** |  | 
+ **descriptionRegex** | **[]string** |  | 
  **id** | **[]int32** |  | 
  **idEmpty** | **bool** |  | 
  **idGt** | **[]int32** |  | 
@@ -8202,7 +9067,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasJournalEntriesCreate
 
-> JournalEntry ExtrasJournalEntriesCreate(ctx).WritableJournalEntryRequest(writableJournalEntryRequest).Execute()
+> JournalEntry ExtrasJournalEntriesCreate(ctx).ExtrasJournalEntriesCreateRequest(extrasJournalEntriesCreateRequest).Execute()
 
 
 
@@ -8221,11 +9086,11 @@ import (
 )
 
 func main() {
-	writableJournalEntryRequest := *openapiclient.NewWritableJournalEntryRequest("AssignedObjectType_example", int64(123), "Comments_example") // WritableJournalEntryRequest | 
+	extrasJournalEntriesCreateRequest := openapiclient.extras_journal_entries_create_request{WritableJournalEntryRequest: openapiclient.NewWritableJournalEntryRequest("AssignedObjectType_example", int64(123), "Comments_example")} // ExtrasJournalEntriesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasJournalEntriesCreate(context.Background()).WritableJournalEntryRequest(writableJournalEntryRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasJournalEntriesCreate(context.Background()).ExtrasJournalEntriesCreateRequest(extrasJournalEntriesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasJournalEntriesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8246,7 +9111,7 @@ Other parameters are passed through a pointer to a apiExtrasJournalEntriesCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableJournalEntryRequest** | [**WritableJournalEntryRequest**](WritableJournalEntryRequest.md) |  | 
+ **extrasJournalEntriesCreateRequest** | [**ExtrasJournalEntriesCreateRequest**](ExtrasJournalEntriesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -8408,8 +9273,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -8487,8 +9352,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -8921,7 +9786,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasNotificationGroupsCreate
 
-> NotificationGroup ExtrasNotificationGroupsCreate(ctx).NotificationGroupRequest(notificationGroupRequest).Execute()
+> NotificationGroup ExtrasNotificationGroupsCreate(ctx).ExtrasNotificationGroupsCreateRequest(extrasNotificationGroupsCreateRequest).Execute()
 
 
 
@@ -8940,11 +9805,11 @@ import (
 )
 
 func main() {
-	notificationGroupRequest := *openapiclient.NewNotificationGroupRequest("Name_example") // NotificationGroupRequest | 
+	extrasNotificationGroupsCreateRequest := openapiclient.extras_notification_groups_create_request{NotificationGroupRequest: openapiclient.NewNotificationGroupRequest("Name_example")} // ExtrasNotificationGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasNotificationGroupsCreate(context.Background()).NotificationGroupRequest(notificationGroupRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasNotificationGroupsCreate(context.Background()).ExtrasNotificationGroupsCreateRequest(extrasNotificationGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasNotificationGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8965,7 +9830,7 @@ Other parameters are passed through a pointer to a apiExtrasNotificationGroupsCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **notificationGroupRequest** | [**NotificationGroupRequest**](NotificationGroupRequest.md) |  | 
+ **extrasNotificationGroupsCreateRequest** | [**ExtrasNotificationGroupsCreateRequest**](ExtrasNotificationGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -9535,7 +10400,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasNotificationsCreate
 
-> Notification ExtrasNotificationsCreate(ctx).NotificationRequest(notificationRequest).Execute()
+> Notification ExtrasNotificationsCreate(ctx).ExtrasNotificationsCreateRequest(extrasNotificationsCreateRequest).Execute()
 
 
 
@@ -9554,11 +10419,11 @@ import (
 )
 
 func main() {
-	notificationRequest := *openapiclient.NewNotificationRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")}, openapiclient.Event("object_created")) // NotificationRequest | 
+	extrasNotificationsCreateRequest := openapiclient.extras_notifications_create_request{NotificationRequest: openapiclient.NewNotificationRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")}, openapiclient.Event("object_created"))} // ExtrasNotificationsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasNotificationsCreate(context.Background()).NotificationRequest(notificationRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasNotificationsCreate(context.Background()).ExtrasNotificationsCreateRequest(extrasNotificationsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasNotificationsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -9579,7 +10444,7 @@ Other parameters are passed through a pointer to a apiExtrasNotificationsCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **notificationRequest** | [**NotificationRequest**](NotificationRequest.md) |  | 
+ **extrasNotificationsCreateRequest** | [**ExtrasNotificationsCreateRequest**](ExtrasNotificationsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -9953,7 +10818,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasObjectTypesList
 
-> PaginatedObjectTypeList ExtrasObjectTypesList(ctx).AppLabel(appLabel).Id(id).Limit(limit).Model(model).Offset(offset).Ordering(ordering).Q(q).Execute()
+> PaginatedObjectTypeList ExtrasObjectTypesList(ctx).AppLabel(appLabel).AppLabelEmpty(appLabelEmpty).AppLabelIc(appLabelIc).AppLabelIe(appLabelIe).AppLabelIew(appLabelIew).AppLabelIregex(appLabelIregex).AppLabelIsw(appLabelIsw).AppLabelN(appLabelN).AppLabelNic(appLabelNic).AppLabelNie(appLabelNie).AppLabelNiew(appLabelNiew).AppLabelNisw(appLabelNisw).AppLabelRegex(appLabelRegex).Features(features).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Limit(limit).Model(model).ModelEmpty(modelEmpty).ModelIc(modelIc).ModelIe(modelIe).ModelIew(modelIew).ModelIregex(modelIregex).ModelIsw(modelIsw).ModelN(modelN).ModelNic(modelNic).ModelNie(modelNie).ModelNiew(modelNiew).ModelNisw(modelNisw).ModelRegex(modelRegex).Offset(offset).Ordering(ordering).Public(public).Q(q).Execute()
 
 
 
@@ -9972,17 +10837,49 @@ import (
 )
 
 func main() {
-	appLabel := "appLabel_example" // string |  (optional)
-	id := int32(56) // int32 |  (optional)
+	appLabel := []string{"Inner_example"} // []string |  (optional)
+	appLabelEmpty := true // bool |  (optional)
+	appLabelIc := []string{"Inner_example"} // []string |  (optional)
+	appLabelIe := []string{"Inner_example"} // []string |  (optional)
+	appLabelIew := []string{"Inner_example"} // []string |  (optional)
+	appLabelIregex := []string{"Inner_example"} // []string |  (optional)
+	appLabelIsw := []string{"Inner_example"} // []string |  (optional)
+	appLabelN := []string{"Inner_example"} // []string |  (optional)
+	appLabelNic := []string{"Inner_example"} // []string |  (optional)
+	appLabelNie := []string{"Inner_example"} // []string |  (optional)
+	appLabelNiew := []string{"Inner_example"} // []string |  (optional)
+	appLabelNisw := []string{"Inner_example"} // []string |  (optional)
+	appLabelRegex := []string{"Inner_example"} // []string |  (optional)
+	features := "features_example" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
 	limit := int32(56) // int32 | Number of results to return per page. (optional)
-	model := "model_example" // string |  (optional)
+	model := []string{"Inner_example"} // []string |  (optional)
+	modelEmpty := true // bool |  (optional)
+	modelIc := []string{"Inner_example"} // []string |  (optional)
+	modelIe := []string{"Inner_example"} // []string |  (optional)
+	modelIew := []string{"Inner_example"} // []string |  (optional)
+	modelIregex := []string{"Inner_example"} // []string |  (optional)
+	modelIsw := []string{"Inner_example"} // []string |  (optional)
+	modelN := []string{"Inner_example"} // []string |  (optional)
+	modelNic := []string{"Inner_example"} // []string |  (optional)
+	modelNie := []string{"Inner_example"} // []string |  (optional)
+	modelNiew := []string{"Inner_example"} // []string |  (optional)
+	modelNisw := []string{"Inner_example"} // []string |  (optional)
+	modelRegex := []string{"Inner_example"} // []string |  (optional)
 	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
 	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	public := true // bool |  (optional)
 	q := "q_example" // string | Search (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasObjectTypesList(context.Background()).AppLabel(appLabel).Id(id).Limit(limit).Model(model).Offset(offset).Ordering(ordering).Q(q).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasObjectTypesList(context.Background()).AppLabel(appLabel).AppLabelEmpty(appLabelEmpty).AppLabelIc(appLabelIc).AppLabelIe(appLabelIe).AppLabelIew(appLabelIew).AppLabelIregex(appLabelIregex).AppLabelIsw(appLabelIsw).AppLabelN(appLabelN).AppLabelNic(appLabelNic).AppLabelNie(appLabelNie).AppLabelNiew(appLabelNiew).AppLabelNisw(appLabelNisw).AppLabelRegex(appLabelRegex).Features(features).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Limit(limit).Model(model).ModelEmpty(modelEmpty).ModelIc(modelIc).ModelIe(modelIe).ModelIew(modelIew).ModelIregex(modelIregex).ModelIsw(modelIsw).ModelN(modelN).ModelNic(modelNic).ModelNie(modelNie).ModelNiew(modelNiew).ModelNisw(modelNisw).ModelRegex(modelRegex).Offset(offset).Ordering(ordering).Public(public).Q(q).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasObjectTypesList``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -10003,12 +10900,44 @@ Other parameters are passed through a pointer to a apiExtrasObjectTypesListReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **appLabel** | **string** |  | 
- **id** | **int32** |  | 
+ **appLabel** | **[]string** |  | 
+ **appLabelEmpty** | **bool** |  | 
+ **appLabelIc** | **[]string** |  | 
+ **appLabelIe** | **[]string** |  | 
+ **appLabelIew** | **[]string** |  | 
+ **appLabelIregex** | **[]string** |  | 
+ **appLabelIsw** | **[]string** |  | 
+ **appLabelN** | **[]string** |  | 
+ **appLabelNic** | **[]string** |  | 
+ **appLabelNie** | **[]string** |  | 
+ **appLabelNiew** | **[]string** |  | 
+ **appLabelNisw** | **[]string** |  | 
+ **appLabelRegex** | **[]string** |  | 
+ **features** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
  **limit** | **int32** | Number of results to return per page. | 
- **model** | **string** |  | 
+ **model** | **[]string** |  | 
+ **modelEmpty** | **bool** |  | 
+ **modelIc** | **[]string** |  | 
+ **modelIe** | **[]string** |  | 
+ **modelIew** | **[]string** |  | 
+ **modelIregex** | **[]string** |  | 
+ **modelIsw** | **[]string** |  | 
+ **modelN** | **[]string** |  | 
+ **modelNic** | **[]string** |  | 
+ **modelNie** | **[]string** |  | 
+ **modelNiew** | **[]string** |  | 
+ **modelNisw** | **[]string** |  | 
+ **modelRegex** | **[]string** |  | 
  **offset** | **int32** | The initial index from which to return the results. | 
  **ordering** | **string** | Which field to use when ordering the results. | 
+ **public** | **bool** |  | 
  **q** | **string** | Search | 
 
 ### Return type
@@ -10297,7 +11226,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasSavedFiltersCreate
 
-> SavedFilter ExtrasSavedFiltersCreate(ctx).SavedFilterRequest(savedFilterRequest).Execute()
+> SavedFilter ExtrasSavedFiltersCreate(ctx).ExtrasSavedFiltersCreateRequest(extrasSavedFiltersCreateRequest).Execute()
 
 
 
@@ -10316,11 +11245,11 @@ import (
 )
 
 func main() {
-	savedFilterRequest := *openapiclient.NewSavedFilterRequest([]string{"ObjectTypes_example"}, "Name_example", "Slug_example", interface{}(123)) // SavedFilterRequest | 
+	extrasSavedFiltersCreateRequest := openapiclient.extras_saved_filters_create_request{SavedFilterRequest: openapiclient.NewSavedFilterRequest([]string{"ObjectTypes_example"}, "Name_example", "Slug_example", interface{}(123))} // ExtrasSavedFiltersCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasSavedFiltersCreate(context.Background()).SavedFilterRequest(savedFilterRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasSavedFiltersCreate(context.Background()).ExtrasSavedFiltersCreateRequest(extrasSavedFiltersCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasSavedFiltersCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -10341,7 +11270,7 @@ Other parameters are passed through a pointer to a apiExtrasSavedFiltersCreateRe
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **savedFilterRequest** | [**SavedFilterRequest**](SavedFilterRequest.md) |  | 
+ **extrasSavedFiltersCreateRequest** | [**ExtrasSavedFiltersCreateRequest**](ExtrasSavedFiltersCreateRequest.md) |  | 
 
 ### Return type
 
@@ -11557,7 +12486,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasSubscriptionsCreate
 
-> Subscription ExtrasSubscriptionsCreate(ctx).SubscriptionRequest(subscriptionRequest).Execute()
+> Subscription ExtrasSubscriptionsCreate(ctx).ExtrasSubscriptionsCreateRequest(extrasSubscriptionsCreateRequest).Execute()
 
 
 
@@ -11576,11 +12505,11 @@ import (
 )
 
 func main() {
-	subscriptionRequest := *openapiclient.NewSubscriptionRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")}) // SubscriptionRequest | 
+	extrasSubscriptionsCreateRequest := openapiclient.extras_subscriptions_create_request{SubscriptionRequest: openapiclient.NewSubscriptionRequest("ObjectType_example", int64(123), openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")})} // ExtrasSubscriptionsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasSubscriptionsCreate(context.Background()).SubscriptionRequest(subscriptionRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasSubscriptionsCreate(context.Background()).ExtrasSubscriptionsCreateRequest(extrasSubscriptionsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasSubscriptionsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -11601,7 +12530,7 @@ Other parameters are passed through a pointer to a apiExtrasSubscriptionsCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **subscriptionRequest** | [**SubscriptionRequest**](SubscriptionRequest.md) |  | 
+ **extrasSubscriptionsCreateRequest** | [**ExtrasSubscriptionsCreateRequest**](ExtrasSubscriptionsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -12171,7 +13100,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasTableConfigsCreate
 
-> TableConfig ExtrasTableConfigsCreate(ctx).TableConfigRequest(tableConfigRequest).Execute()
+> TableConfig ExtrasTableConfigsCreate(ctx).ExtrasTableConfigsCreateRequest(extrasTableConfigsCreateRequest).Execute()
 
 
 
@@ -12190,11 +13119,11 @@ import (
 )
 
 func main() {
-	tableConfigRequest := *openapiclient.NewTableConfigRequest("ObjectType_example", "Table_example", "Name_example", []string{"Columns_example"}) // TableConfigRequest | 
+	extrasTableConfigsCreateRequest := openapiclient.extras_table_configs_create_request{TableConfigRequest: openapiclient.NewTableConfigRequest("ObjectType_example", "Table_example", "Name_example", []string{"Columns_example"})} // ExtrasTableConfigsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasTableConfigsCreate(context.Background()).TableConfigRequest(tableConfigRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasTableConfigsCreate(context.Background()).ExtrasTableConfigsCreateRequest(extrasTableConfigsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasTableConfigsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -12215,7 +13144,7 @@ Other parameters are passed through a pointer to a apiExtrasTableConfigsCreateRe
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tableConfigRequest** | [**TableConfigRequest**](TableConfigRequest.md) |  | 
+ **extrasTableConfigsCreateRequest** | [**ExtrasTableConfigsCreateRequest**](ExtrasTableConfigsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13136,7 +14065,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasTagsCreate
 
-> Tag ExtrasTagsCreate(ctx).TagRequest(tagRequest).Execute()
+> Tag ExtrasTagsCreate(ctx).ExtrasTagsCreateRequest(extrasTagsCreateRequest).Execute()
 
 
 
@@ -13155,11 +14084,11 @@ import (
 )
 
 func main() {
-	tagRequest := *openapiclient.NewTagRequest("Name_example", "Slug_example") // TagRequest | 
+	extrasTagsCreateRequest := openapiclient.extras_tags_create_request{TagRequest: openapiclient.NewTagRequest("Name_example", "Slug_example")} // ExtrasTagsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasTagsCreate(context.Background()).TagRequest(tagRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasTagsCreate(context.Background()).ExtrasTagsCreateRequest(extrasTagsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasTagsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -13180,7 +14109,7 @@ Other parameters are passed through a pointer to a apiExtrasTagsCreateRequest st
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tagRequest** | [**TagRequest**](TagRequest.md) |  | 
+ **extrasTagsCreateRequest** | [**ExtrasTagsCreateRequest**](ExtrasTagsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13929,7 +14858,7 @@ Name | Type | Description  | Notes
 
 ## ExtrasWebhooksCreate
 
-> Webhook ExtrasWebhooksCreate(ctx).WebhookRequest(webhookRequest).Execute()
+> Webhook ExtrasWebhooksCreate(ctx).ExtrasWebhooksCreateRequest(extrasWebhooksCreateRequest).Execute()
 
 
 
@@ -13948,11 +14877,11 @@ import (
 )
 
 func main() {
-	webhookRequest := *openapiclient.NewWebhookRequest("Name_example", "PayloadUrl_example") // WebhookRequest | 
+	extrasWebhooksCreateRequest := openapiclient.extras_webhooks_create_request{WebhookRequest: openapiclient.NewWebhookRequest("Name_example", "PayloadUrl_example")} // ExtrasWebhooksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.ExtrasAPI.ExtrasWebhooksCreate(context.Background()).WebhookRequest(webhookRequest).Execute()
+	resp, r, err := apiClient.ExtrasAPI.ExtrasWebhooksCreate(context.Background()).ExtrasWebhooksCreateRequest(extrasWebhooksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `ExtrasAPI.ExtrasWebhooksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -13973,7 +14902,7 @@ Other parameters are passed through a pointer to a apiExtrasWebhooksCreateReques
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **webhookRequest** | [**WebhookRequest**](WebhookRequest.md) |  | 
+ **extrasWebhooksCreateRequest** | [**ExtrasWebhooksCreateRequest**](ExtrasWebhooksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -14192,8 +15121,8 @@ func main() {
 	sslVerification := true // bool |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -14328,8 +15257,8 @@ Name | Type | Description  | Notes
  **sslVerification** | **bool** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type

@@ -5,6 +5,8 @@
 
 * `DENY` (value: `"deny"`)
 
+* `NULL` (value: `"null"`)
+
 * `PERMIT` (value: `"permit"`)
 
 

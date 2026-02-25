@@ -304,7 +304,7 @@ Name | Type | Description  | Notes
 
 ## UsersGroupsCreate
 
-> Group UsersGroupsCreate(ctx).GroupRequest(groupRequest).Execute()
+> Group UsersGroupsCreate(ctx).UsersGroupsCreateRequest(usersGroupsCreateRequest).Execute()
 
 
 
@@ -323,11 +323,11 @@ import (
 )
 
 func main() {
-	groupRequest := *openapiclient.NewGroupRequest("Name_example") // GroupRequest | 
+	usersGroupsCreateRequest := openapiclient.users_groups_create_request{GroupRequest: openapiclient.NewGroupRequest("Name_example")} // UsersGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.UsersAPI.UsersGroupsCreate(context.Background()).GroupRequest(groupRequest).Execute()
+	resp, r, err := apiClient.UsersAPI.UsersGroupsCreate(context.Background()).UsersGroupsCreateRequest(usersGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `UsersAPI.UsersGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -348,7 +348,7 @@ Other parameters are passed through a pointer to a apiUsersGroupsCreateRequest s
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **groupRequest** | [**GroupRequest**](GroupRequest.md) |  | 
+ **usersGroupsCreateRequest** | [**UsersGroupsCreateRequest**](UsersGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -998,7 +998,7 @@ Name | Type | Description  | Notes
 
 ## UsersPermissionsCreate
 
-> ObjectPermission UsersPermissionsCreate(ctx).ObjectPermissionRequest(objectPermissionRequest).Execute()
+> ObjectPermission UsersPermissionsCreate(ctx).UsersPermissionsCreateRequest(usersPermissionsCreateRequest).Execute()
 
 
 
@@ -1017,11 +1017,11 @@ import (
 )
 
 func main() {
-	objectPermissionRequest := *openapiclient.NewObjectPermissionRequest("Name_example", []string{"ObjectTypes_example"}, []string{"Actions_example"}) // ObjectPermissionRequest | 
+	usersPermissionsCreateRequest := openapiclient.users_permissions_create_request{ObjectPermissionRequest: openapiclient.NewObjectPermissionRequest("Name_example", []string{"ObjectTypes_example"}, []string{"Actions_example"})} // UsersPermissionsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.UsersAPI.UsersPermissionsCreate(context.Background()).ObjectPermissionRequest(objectPermissionRequest).Execute()
+	resp, r, err := apiClient.UsersAPI.UsersPermissionsCreate(context.Background()).UsersPermissionsCreateRequest(usersPermissionsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `UsersAPI.UsersPermissionsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1042,7 +1042,7 @@ Other parameters are passed through a pointer to a apiUsersPermissionsCreateRequ
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **objectPermissionRequest** | [**ObjectPermissionRequest**](ObjectPermissionRequest.md) |  | 
+ **usersPermissionsCreateRequest** | [**UsersPermissionsCreateRequest**](UsersPermissionsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1738,7 +1738,7 @@ Name | Type | Description  | Notes
 
 ## UsersTokensCreate
 
-> Token UsersTokensCreate(ctx).TokenRequest(tokenRequest).Execute()
+> Token UsersTokensCreate(ctx).UsersTokensCreateRequest(usersTokensCreateRequest).Execute()
 
 
 
@@ -1757,11 +1757,11 @@ import (
 )
 
 func main() {
-	tokenRequest := *openapiclient.NewTokenRequest(openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")}) // TokenRequest | 
+	usersTokensCreateRequest := openapiclient.users_tokens_create_request{TokenRequest: openapiclient.NewTokenRequest(openapiclient.BookmarkRequest_user{BriefUserRequest: openapiclient.NewBriefUserRequest("Username_example")})} // UsersTokensCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.UsersAPI.UsersTokensCreate(context.Background()).TokenRequest(tokenRequest).Execute()
+	resp, r, err := apiClient.UsersAPI.UsersTokensCreate(context.Background()).UsersTokensCreateRequest(usersTokensCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `UsersAPI.UsersTokensCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1782,7 +1782,7 @@ Other parameters are passed through a pointer to a apiUsersTokensCreateRequest s
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tokenRequest** | [**TokenRequest**](TokenRequest.md) |  | 
+ **usersTokensCreateRequest** | [**UsersTokensCreateRequest**](UsersTokensCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2523,7 +2523,7 @@ Name | Type | Description  | Notes
 
 ## UsersUsersCreate
 
-> User UsersUsersCreate(ctx).UserRequest(userRequest).Execute()
+> User UsersUsersCreate(ctx).UsersUsersCreateRequest(usersUsersCreateRequest).Execute()
 
 
 
@@ -2542,11 +2542,11 @@ import (
 )
 
 func main() {
-	userRequest := *openapiclient.NewUserRequest("Username_example", "Password_example") // UserRequest | 
+	usersUsersCreateRequest := openapiclient.users_users_create_request{UserRequest: openapiclient.NewUserRequest("Username_example", "Password_example")} // UsersUsersCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.UsersAPI.UsersUsersCreate(context.Background()).UserRequest(userRequest).Execute()
+	resp, r, err := apiClient.UsersAPI.UsersUsersCreate(context.Background()).UsersUsersCreateRequest(usersUsersCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `UsersAPI.UsersUsersCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2567,7 +2567,7 @@ Other parameters are passed through a pointer to a apiUsersUsersCreateRequest st
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **userRequest** | [**UserRequest**](UserRequest.md) |  | 
+ **usersUsersCreateRequest** | [**UsersUsersCreateRequest**](UsersUsersCreateRequest.md) |  | 
 
 ### Return type
 

@@ -35,13 +35,13 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 	})
 
-	t.Run("Test CoreAPIService CoreBackgroundQueuesRetrieve2", func(t *testing.T) {
+	t.Run("Test CoreAPIService CoreBackgroundQueuesRetrieveByName", func(t *testing.T) {
 
 		t.Skip("skip test") // remove to run test
 
 		var name string
 
-		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundQueuesRetrieve2(context.Background(), name).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundQueuesRetrieveByName(context.Background(), name).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
@@ -55,9 +55,10 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksDeleteCreate(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksDeleteCreate(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -68,9 +69,10 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksEnqueueCreate(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksEnqueueCreate(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -81,9 +83,10 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksRequeueCreate(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksRequeueCreate(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -100,13 +103,13 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 	})
 
-	t.Run("Test CoreAPIService CoreBackgroundTasksRetrieve2", func(t *testing.T) {
+	t.Run("Test CoreAPIService CoreBackgroundTasksRetrieveById", func(t *testing.T) {
 
 		t.Skip("skip test") // remove to run test
 
 		var id string
 
-		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksRetrieve2(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksRetrieveById(context.Background(), id).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
@@ -120,9 +123,10 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksStopCreate(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundTasksStopCreate(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -139,15 +143,16 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 
 	})
 
-	t.Run("Test CoreAPIService CoreBackgroundWorkersRetrieve2", func(t *testing.T) {
+	t.Run("Test CoreAPIService CoreBackgroundWorkersRetrieveByName", func(t *testing.T) {
 
 		t.Skip("skip test") // remove to run test
 
 		var name string
 
-		httpRes, err := apiClient.CoreAPI.CoreBackgroundWorkersRetrieve2(context.Background(), name).Execute()
+		resp, httpRes, err := apiClient.CoreAPI.CoreBackgroundWorkersRetrieveByName(context.Background(), name).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -351,6 +356,32 @@ func Test_netbox_CoreAPIService(t *testing.T) {
 		var id int32
 
 		resp, httpRes, err := apiClient.CoreAPI.CoreObjectChangesRetrieve(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test CoreAPIService CoreObjectTypesList", func(t *testing.T) {
+
+		t.Skip("skip test") // remove to run test
+
+		resp, httpRes, err := apiClient.CoreAPI.CoreObjectTypesList(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test CoreAPIService CoreObjectTypesRetrieve", func(t *testing.T) {
+
+		t.Skip("skip test") // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.CoreAPI.CoreObjectTypesRetrieve(context.Background(), id).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)

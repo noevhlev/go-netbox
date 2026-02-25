@@ -232,7 +232,7 @@ Name | Type | Description  | Notes
 
 ## WirelessWirelessLanGroupsCreate
 
-> WirelessLANGroup WirelessWirelessLanGroupsCreate(ctx).WritableWirelessLANGroupRequest(writableWirelessLANGroupRequest).Execute()
+> WirelessLANGroup WirelessWirelessLanGroupsCreate(ctx).WirelessWirelessLanGroupsCreateRequest(wirelessWirelessLanGroupsCreateRequest).Execute()
 
 
 
@@ -251,11 +251,11 @@ import (
 )
 
 func main() {
-	writableWirelessLANGroupRequest := *openapiclient.NewWritableWirelessLANGroupRequest("Name_example", "Slug_example") // WritableWirelessLANGroupRequest | 
+	wirelessWirelessLanGroupsCreateRequest := openapiclient.wireless_wireless_lan_groups_create_request{WritableWirelessLANGroupRequest: openapiclient.NewWritableWirelessLANGroupRequest("Name_example", "Slug_example")} // WirelessWirelessLanGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLanGroupsCreate(context.Background()).WritableWirelessLANGroupRequest(writableWirelessLANGroupRequest).Execute()
+	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLanGroupsCreate(context.Background()).WirelessWirelessLanGroupsCreateRequest(wirelessWirelessLanGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `WirelessAPI.WirelessWirelessLanGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -276,7 +276,7 @@ Other parameters are passed through a pointer to a apiWirelessWirelessLanGroupsC
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableWirelessLANGroupRequest** | [**WritableWirelessLANGroupRequest**](WritableWirelessLANGroupRequest.md) |  | 
+ **wirelessWirelessLanGroupsCreateRequest** | [**WirelessWirelessLanGroupsCreateRequest**](WirelessWirelessLanGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -462,8 +462,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -565,8 +565,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -999,7 +999,7 @@ Name | Type | Description  | Notes
 
 ## WirelessWirelessLansCreate
 
-> WirelessLAN WirelessWirelessLansCreate(ctx).WritableWirelessLANRequest(writableWirelessLANRequest).Execute()
+> WirelessLAN WirelessWirelessLansCreate(ctx).WirelessWirelessLansCreateRequest(wirelessWirelessLansCreateRequest).Execute()
 
 
 
@@ -1018,11 +1018,11 @@ import (
 )
 
 func main() {
-	writableWirelessLANRequest := *openapiclient.NewWritableWirelessLANRequest("Ssid_example") // WritableWirelessLANRequest | 
+	wirelessWirelessLansCreateRequest := openapiclient.wireless_wireless_lans_create_request{WritableWirelessLANRequest: openapiclient.NewWritableWirelessLANRequest("Ssid_example")} // WirelessWirelessLansCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLansCreate(context.Background()).WritableWirelessLANRequest(writableWirelessLANRequest).Execute()
+	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLansCreate(context.Background()).WirelessWirelessLansCreateRequest(wirelessWirelessLansCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `WirelessAPI.WirelessWirelessLansCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1043,7 +1043,7 @@ Other parameters are passed through a pointer to a apiWirelessWirelessLansCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableWirelessLANRequest** | [**WritableWirelessLANRequest**](WritableWirelessLANRequest.md) |  | 
+ **wirelessWirelessLansCreateRequest** | [**WirelessWirelessLansCreateRequest**](WirelessWirelessLansCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1291,8 +1291,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -1466,8 +1466,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -1910,7 +1910,7 @@ Name | Type | Description  | Notes
 
 ## WirelessWirelessLinksCreate
 
-> WirelessLink WirelessWirelessLinksCreate(ctx).WritableWirelessLinkRequest(writableWirelessLinkRequest).Execute()
+> WirelessLink WirelessWirelessLinksCreate(ctx).WirelessWirelessLinksCreateRequest(wirelessWirelessLinksCreateRequest).Execute()
 
 
 
@@ -1929,11 +1929,11 @@ import (
 )
 
 func main() {
-	writableWirelessLinkRequest := *openapiclient.NewWritableWirelessLinkRequest(openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")}, openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")}) // WritableWirelessLinkRequest | 
+	wirelessWirelessLinksCreateRequest := openapiclient.wireless_wireless_links_create_request{WritableWirelessLinkRequest: openapiclient.NewWritableWirelessLinkRequest(openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")}, openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")})} // WirelessWirelessLinksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLinksCreate(context.Background()).WritableWirelessLinkRequest(writableWirelessLinkRequest).Execute()
+	resp, r, err := apiClient.WirelessAPI.WirelessWirelessLinksCreate(context.Background()).WirelessWirelessLinksCreateRequest(wirelessWirelessLinksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `WirelessAPI.WirelessWirelessLinksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1954,7 +1954,7 @@ Other parameters are passed through a pointer to a apiWirelessWirelessLinksCreat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableWirelessLinkRequest** | [**WritableWirelessLinkRequest**](WritableWirelessLinkRequest.md) |  | 
+ **wirelessWirelessLinksCreateRequest** | [**WirelessWirelessLinksCreateRequest**](WirelessWirelessLinksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2183,8 +2183,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -2337,8 +2337,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 

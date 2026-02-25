@@ -5,15 +5,15 @@ All URIs are relative to *http://localhost*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**CoreBackgroundQueuesRetrieve**](CoreAPI.md#CoreBackgroundQueuesRetrieve) | **Get** /api/core/background-queues/ | 
-[**CoreBackgroundQueuesRetrieve2**](CoreAPI.md#CoreBackgroundQueuesRetrieve2) | **Get** /api/core/background-queues/{name}/ | 
+[**CoreBackgroundQueuesRetrieveByName**](CoreAPI.md#CoreBackgroundQueuesRetrieveByName) | **Get** /api/core/background-queues/{name}/ | 
 [**CoreBackgroundTasksDeleteCreate**](CoreAPI.md#CoreBackgroundTasksDeleteCreate) | **Post** /api/core/background-tasks/{id}/delete/ | 
 [**CoreBackgroundTasksEnqueueCreate**](CoreAPI.md#CoreBackgroundTasksEnqueueCreate) | **Post** /api/core/background-tasks/{id}/enqueue/ | 
 [**CoreBackgroundTasksRequeueCreate**](CoreAPI.md#CoreBackgroundTasksRequeueCreate) | **Post** /api/core/background-tasks/{id}/requeue/ | 
 [**CoreBackgroundTasksRetrieve**](CoreAPI.md#CoreBackgroundTasksRetrieve) | **Get** /api/core/background-tasks/ | 
-[**CoreBackgroundTasksRetrieve2**](CoreAPI.md#CoreBackgroundTasksRetrieve2) | **Get** /api/core/background-tasks/{id}/ | 
+[**CoreBackgroundTasksRetrieveById**](CoreAPI.md#CoreBackgroundTasksRetrieveById) | **Get** /api/core/background-tasks/{id}/ | 
 [**CoreBackgroundTasksStopCreate**](CoreAPI.md#CoreBackgroundTasksStopCreate) | **Post** /api/core/background-tasks/{id}/stop/ | 
 [**CoreBackgroundWorkersRetrieve**](CoreAPI.md#CoreBackgroundWorkersRetrieve) | **Get** /api/core/background-workers/ | 
-[**CoreBackgroundWorkersRetrieve2**](CoreAPI.md#CoreBackgroundWorkersRetrieve2) | **Get** /api/core/background-workers/{name}/ | 
+[**CoreBackgroundWorkersRetrieveByName**](CoreAPI.md#CoreBackgroundWorkersRetrieveByName) | **Get** /api/core/background-workers/{name}/ | 
 [**CoreDataFilesList**](CoreAPI.md#CoreDataFilesList) | **Get** /api/core/data-files/ | 
 [**CoreDataFilesRetrieve**](CoreAPI.md#CoreDataFilesRetrieve) | **Get** /api/core/data-files/{id}/ | 
 [**CoreDataSourcesBulkDestroy**](CoreAPI.md#CoreDataSourcesBulkDestroy) | **Delete** /api/core/data-sources/ | 
@@ -30,6 +30,8 @@ Method | HTTP request | Description
 [**CoreJobsRetrieve**](CoreAPI.md#CoreJobsRetrieve) | **Get** /api/core/jobs/{id}/ | 
 [**CoreObjectChangesList**](CoreAPI.md#CoreObjectChangesList) | **Get** /api/core/object-changes/ | 
 [**CoreObjectChangesRetrieve**](CoreAPI.md#CoreObjectChangesRetrieve) | **Get** /api/core/object-changes/{id}/ | 
+[**CoreObjectTypesList**](CoreAPI.md#CoreObjectTypesList) | **Get** /api/core/object-types/ | 
+[**CoreObjectTypesRetrieve**](CoreAPI.md#CoreObjectTypesRetrieve) | **Get** /api/core/object-types/{id}/ | 
 
 
 
@@ -94,9 +96,9 @@ Other parameters are passed through a pointer to a apiCoreBackgroundQueuesRetrie
 [[Back to README]](../README.md)
 
 
-## CoreBackgroundQueuesRetrieve2
+## CoreBackgroundQueuesRetrieveByName
 
-> map[string]interface{} CoreBackgroundQueuesRetrieve2(ctx, name).Execute()
+> map[string]interface{} CoreBackgroundQueuesRetrieveByName(ctx, name).Execute()
 
 
 
@@ -119,13 +121,13 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CoreAPI.CoreBackgroundQueuesRetrieve2(context.Background(), name).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundQueuesRetrieveByName(context.Background(), name).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundQueuesRetrieve2``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundQueuesRetrieveByName``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `CoreBackgroundQueuesRetrieve2`: map[string]interface{}
-	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundQueuesRetrieve2`: %v\n", resp)
+	// response from `CoreBackgroundQueuesRetrieveByName`: map[string]interface{}
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundQueuesRetrieveByName`: %v\n", resp)
 }
 ```
 
@@ -139,7 +141,7 @@ Name | Type | Description  | Notes
 
 ### Other Parameters
 
-Other parameters are passed through a pointer to a apiCoreBackgroundQueuesRetrieve2Request struct via the builder pattern
+Other parameters are passed through a pointer to a apiCoreBackgroundQueuesRetrieveByNameRequest struct via the builder pattern
 
 
 Name | Type | Description  | Notes
@@ -166,7 +168,7 @@ Name | Type | Description  | Notes
 
 ## CoreBackgroundTasksDeleteCreate
 
-> CoreBackgroundTasksDeleteCreate(ctx, id).Execute()
+> BackgroundTask CoreBackgroundTasksDeleteCreate(ctx, id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 
 
 
@@ -181,19 +183,23 @@ import (
 	"context"
 	"fmt"
 	"os"
+    "time"
 	openapiclient "github.com/netbox-community/go-netbox/v4"
 )
 
 func main() {
 	id := "id_example" // string | 
+	backgroundTaskRequest := *openapiclient.NewBackgroundTaskRequest("Id_example", "Description_example", "Origin_example", "FuncName_example", "Result_example", int32(123), int32(123), time.Now(), time.Now(), time.Now(), time.Now(), "WorkerName_example", map[string]interface{}{"key": interface{}(123)}, "LastHeartbeat_example", false, false, false, false, false, false, false, false) // BackgroundTaskRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	r, err := apiClient.CoreAPI.CoreBackgroundTasksDeleteCreate(context.Background(), id).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksDeleteCreate(context.Background(), id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksDeleteCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
+	// response from `CoreBackgroundTasksDeleteCreate`: BackgroundTask
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksDeleteCreate`: %v\n", resp)
 }
 ```
 
@@ -213,10 +219,11 @@ Other parameters are passed through a pointer to a apiCoreBackgroundTasksDeleteC
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
+ **backgroundTaskRequest** | [**BackgroundTaskRequest**](BackgroundTaskRequest.md) |  | 
 
 ### Return type
 
- (empty response body)
+[**BackgroundTask**](BackgroundTask.md)
 
 ### Authorization
 
@@ -224,8 +231,8 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)
@@ -234,7 +241,7 @@ Name | Type | Description  | Notes
 
 ## CoreBackgroundTasksEnqueueCreate
 
-> CoreBackgroundTasksEnqueueCreate(ctx, id).Execute()
+> BackgroundTask CoreBackgroundTasksEnqueueCreate(ctx, id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 
 
 
@@ -249,19 +256,23 @@ import (
 	"context"
 	"fmt"
 	"os"
+    "time"
 	openapiclient "github.com/netbox-community/go-netbox/v4"
 )
 
 func main() {
 	id := "id_example" // string | 
+	backgroundTaskRequest := *openapiclient.NewBackgroundTaskRequest("Id_example", "Description_example", "Origin_example", "FuncName_example", "Result_example", int32(123), int32(123), time.Now(), time.Now(), time.Now(), time.Now(), "WorkerName_example", map[string]interface{}{"key": interface{}(123)}, "LastHeartbeat_example", false, false, false, false, false, false, false, false) // BackgroundTaskRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	r, err := apiClient.CoreAPI.CoreBackgroundTasksEnqueueCreate(context.Background(), id).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksEnqueueCreate(context.Background(), id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksEnqueueCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
+	// response from `CoreBackgroundTasksEnqueueCreate`: BackgroundTask
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksEnqueueCreate`: %v\n", resp)
 }
 ```
 
@@ -281,10 +292,11 @@ Other parameters are passed through a pointer to a apiCoreBackgroundTasksEnqueue
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
+ **backgroundTaskRequest** | [**BackgroundTaskRequest**](BackgroundTaskRequest.md) |  | 
 
 ### Return type
 
- (empty response body)
+[**BackgroundTask**](BackgroundTask.md)
 
 ### Authorization
 
@@ -292,8 +304,8 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)
@@ -302,7 +314,7 @@ Name | Type | Description  | Notes
 
 ## CoreBackgroundTasksRequeueCreate
 
-> CoreBackgroundTasksRequeueCreate(ctx, id).Execute()
+> BackgroundTask CoreBackgroundTasksRequeueCreate(ctx, id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 
 
 
@@ -317,19 +329,23 @@ import (
 	"context"
 	"fmt"
 	"os"
+    "time"
 	openapiclient "github.com/netbox-community/go-netbox/v4"
 )
 
 func main() {
 	id := "id_example" // string | 
+	backgroundTaskRequest := *openapiclient.NewBackgroundTaskRequest("Id_example", "Description_example", "Origin_example", "FuncName_example", "Result_example", int32(123), int32(123), time.Now(), time.Now(), time.Now(), time.Now(), "WorkerName_example", map[string]interface{}{"key": interface{}(123)}, "LastHeartbeat_example", false, false, false, false, false, false, false, false) // BackgroundTaskRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	r, err := apiClient.CoreAPI.CoreBackgroundTasksRequeueCreate(context.Background(), id).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksRequeueCreate(context.Background(), id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksRequeueCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
+	// response from `CoreBackgroundTasksRequeueCreate`: BackgroundTask
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksRequeueCreate`: %v\n", resp)
 }
 ```
 
@@ -349,10 +365,11 @@ Other parameters are passed through a pointer to a apiCoreBackgroundTasksRequeue
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
+ **backgroundTaskRequest** | [**BackgroundTaskRequest**](BackgroundTaskRequest.md) |  | 
 
 ### Return type
 
- (empty response body)
+[**BackgroundTask**](BackgroundTask.md)
 
 ### Authorization
 
@@ -360,8 +377,8 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)
@@ -429,9 +446,9 @@ Other parameters are passed through a pointer to a apiCoreBackgroundTasksRetriev
 [[Back to README]](../README.md)
 
 
-## CoreBackgroundTasksRetrieve2
+## CoreBackgroundTasksRetrieveById
 
-> map[string]interface{} CoreBackgroundTasksRetrieve2(ctx, id).Execute()
+> map[string]interface{} CoreBackgroundTasksRetrieveById(ctx, id).Execute()
 
 
 
@@ -454,13 +471,13 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksRetrieve2(context.Background(), id).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksRetrieveById(context.Background(), id).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksRetrieve2``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksRetrieveById``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
-	// response from `CoreBackgroundTasksRetrieve2`: map[string]interface{}
-	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksRetrieve2`: %v\n", resp)
+	// response from `CoreBackgroundTasksRetrieveById`: map[string]interface{}
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksRetrieveById`: %v\n", resp)
 }
 ```
 
@@ -474,7 +491,7 @@ Name | Type | Description  | Notes
 
 ### Other Parameters
 
-Other parameters are passed through a pointer to a apiCoreBackgroundTasksRetrieve2Request struct via the builder pattern
+Other parameters are passed through a pointer to a apiCoreBackgroundTasksRetrieveByIdRequest struct via the builder pattern
 
 
 Name | Type | Description  | Notes
@@ -501,7 +518,7 @@ Name | Type | Description  | Notes
 
 ## CoreBackgroundTasksStopCreate
 
-> CoreBackgroundTasksStopCreate(ctx, id).Execute()
+> BackgroundTask CoreBackgroundTasksStopCreate(ctx, id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 
 
 
@@ -516,19 +533,23 @@ import (
 	"context"
 	"fmt"
 	"os"
+    "time"
 	openapiclient "github.com/netbox-community/go-netbox/v4"
 )
 
 func main() {
 	id := "id_example" // string | 
+	backgroundTaskRequest := *openapiclient.NewBackgroundTaskRequest("Id_example", "Description_example", "Origin_example", "FuncName_example", "Result_example", int32(123), int32(123), time.Now(), time.Now(), time.Now(), time.Now(), "WorkerName_example", map[string]interface{}{"key": interface{}(123)}, "LastHeartbeat_example", false, false, false, false, false, false, false, false) // BackgroundTaskRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	r, err := apiClient.CoreAPI.CoreBackgroundTasksStopCreate(context.Background(), id).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundTasksStopCreate(context.Background(), id).BackgroundTaskRequest(backgroundTaskRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundTasksStopCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
+	// response from `CoreBackgroundTasksStopCreate`: BackgroundTask
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundTasksStopCreate`: %v\n", resp)
 }
 ```
 
@@ -548,10 +569,11 @@ Other parameters are passed through a pointer to a apiCoreBackgroundTasksStopCre
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
+ **backgroundTaskRequest** | [**BackgroundTaskRequest**](BackgroundTaskRequest.md) |  | 
 
 ### Return type
 
- (empty response body)
+[**BackgroundTask**](BackgroundTask.md)
 
 ### Authorization
 
@@ -559,8 +581,8 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)
@@ -628,9 +650,9 @@ Other parameters are passed through a pointer to a apiCoreBackgroundWorkersRetri
 [[Back to README]](../README.md)
 
 
-## CoreBackgroundWorkersRetrieve2
+## CoreBackgroundWorkersRetrieveByName
 
-> CoreBackgroundWorkersRetrieve2(ctx, name).Execute()
+> map[string]interface{} CoreBackgroundWorkersRetrieveByName(ctx, name).Execute()
 
 
 
@@ -653,11 +675,13 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	r, err := apiClient.CoreAPI.CoreBackgroundWorkersRetrieve2(context.Background(), name).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreBackgroundWorkersRetrieveByName(context.Background(), name).Execute()
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundWorkersRetrieve2``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreBackgroundWorkersRetrieveByName``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
 	}
+	// response from `CoreBackgroundWorkersRetrieveByName`: map[string]interface{}
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreBackgroundWorkersRetrieveByName`: %v\n", resp)
 }
 ```
 
@@ -671,7 +695,7 @@ Name | Type | Description  | Notes
 
 ### Other Parameters
 
-Other parameters are passed through a pointer to a apiCoreBackgroundWorkersRetrieve2Request struct via the builder pattern
+Other parameters are passed through a pointer to a apiCoreBackgroundWorkersRetrieveByNameRequest struct via the builder pattern
 
 
 Name | Type | Description  | Notes
@@ -680,7 +704,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
- (empty response body)
+**map[string]interface{}**
 
 ### Authorization
 
@@ -689,7 +713,7 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
 - **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)
@@ -1159,7 +1183,7 @@ Name | Type | Description  | Notes
 
 ## CoreDataSourcesCreate
 
-> DataSource CoreDataSourcesCreate(ctx).WritableDataSourceRequest(writableDataSourceRequest).Execute()
+> DataSource CoreDataSourcesCreate(ctx).CoreDataSourcesCreateRequest(coreDataSourcesCreateRequest).Execute()
 
 
 
@@ -1178,11 +1202,11 @@ import (
 )
 
 func main() {
-	writableDataSourceRequest := *openapiclient.NewWritableDataSourceRequest("Name_example", "Type_example", "SourceUrl_example") // WritableDataSourceRequest | 
+	coreDataSourcesCreateRequest := openapiclient.core_data_sources_create_request{WritableDataSourceRequest: openapiclient.NewWritableDataSourceRequest("Name_example", "Type_example", "SourceUrl_example")} // CoreDataSourcesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CoreAPI.CoreDataSourcesCreate(context.Background()).WritableDataSourceRequest(writableDataSourceRequest).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreDataSourcesCreate(context.Background()).CoreDataSourcesCreateRequest(coreDataSourcesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreDataSourcesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1203,7 +1227,7 @@ Other parameters are passed through a pointer to a apiCoreDataSourcesCreateReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableDataSourceRequest** | [**WritableDataSourceRequest**](WritableDataSourceRequest.md) |  | 
+ **coreDataSourcesCreateRequest** | [**CoreDataSourcesCreateRequest**](CoreDataSourcesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1414,8 +1438,8 @@ func main() {
 	syncIntervalRegex := []*int32{int32(123)} // []*int32 |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	type_ := []string{"Inner_example"} // []string |  (optional)
 	typeEmpty := true // bool |  (optional)
 	typeIc := []string{"Inner_example"} // []string |  (optional)
@@ -1555,8 +1579,8 @@ Name | Type | Description  | Notes
  **syncIntervalRegex** | **[]int32** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **type_** | **[]string** |  | 
  **typeEmpty** | **bool** |  | 
  **typeIc** | **[]string** |  | 
@@ -1878,7 +1902,7 @@ Name | Type | Description  | Notes
 
 ## CoreJobsList
 
-> PaginatedJobList CoreJobsList(ctx).Completed(completed).CompletedAfter(completedAfter).CompletedBefore(completedBefore).Created(created).CreatedAfter(createdAfter).CreatedBefore(createdBefore).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Interval(interval).IntervalEmpty(intervalEmpty).IntervalGt(intervalGt).IntervalGte(intervalGte).IntervalLt(intervalLt).IntervalLte(intervalLte).IntervalN(intervalN).JobId(jobId).Limit(limit).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).Offset(offset).Ordering(ordering).Q(q).Scheduled(scheduled).ScheduledAfter(scheduledAfter).ScheduledBefore(scheduledBefore).Started(started).StartedAfter(startedAfter).StartedBefore(startedBefore).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).User(user).UserN(userN).Execute()
+> PaginatedJobList CoreJobsList(ctx).Completed(completed).CompletedAfter(completedAfter).CompletedBefore(completedBefore).Created(created).CreatedAfter(createdAfter).CreatedBefore(createdBefore).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Interval(interval).IntervalEmpty(intervalEmpty).IntervalGt(intervalGt).IntervalGte(intervalGte).IntervalLt(intervalLt).IntervalLte(intervalLte).IntervalN(intervalN).JobId(jobId).Limit(limit).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).Scheduled(scheduled).ScheduledAfter(scheduledAfter).ScheduledBefore(scheduledBefore).Started(started).StartedAfter(startedAfter).StartedBefore(startedBefore).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).User(user).UserN(userN).Execute()
 
 
 
@@ -1940,8 +1964,10 @@ func main() {
 	objectIdLt := []int32{int32(123)} // []int32 |  (optional)
 	objectIdLte := []int32{int32(123)} // []int32 |  (optional)
 	objectIdN := []int32{int32(123)} // []int32 |  (optional)
-	objectType := int32(56) // int32 |  (optional)
-	objectTypeN := int32(56) // int32 |  (optional)
+	objectType := "objectType_example" // string |  (optional)
+	objectTypeN := "objectTypeN_example" // string |  (optional)
+	objectTypeId := []*int32{int32(123)} // []*int32 |  (optional)
+	objectTypeIdN := []*int32{int32(123)} // []*int32 |  (optional)
 	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
 	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
 	q := "q_example" // string | Search (optional)
@@ -1969,7 +1995,7 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CoreAPI.CoreJobsList(context.Background()).Completed(completed).CompletedAfter(completedAfter).CompletedBefore(completedBefore).Created(created).CreatedAfter(createdAfter).CreatedBefore(createdBefore).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Interval(interval).IntervalEmpty(intervalEmpty).IntervalGt(intervalGt).IntervalGte(intervalGte).IntervalLt(intervalLt).IntervalLte(intervalLte).IntervalN(intervalN).JobId(jobId).Limit(limit).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).Offset(offset).Ordering(ordering).Q(q).Scheduled(scheduled).ScheduledAfter(scheduledAfter).ScheduledBefore(scheduledBefore).Started(started).StartedAfter(startedAfter).StartedBefore(startedBefore).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).User(user).UserN(userN).Execute()
+	resp, r, err := apiClient.CoreAPI.CoreJobsList(context.Background()).Completed(completed).CompletedAfter(completedAfter).CompletedBefore(completedBefore).Created(created).CreatedAfter(createdAfter).CreatedBefore(createdBefore).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Interval(interval).IntervalEmpty(intervalEmpty).IntervalGt(intervalGt).IntervalGte(intervalGte).IntervalLt(intervalLt).IntervalLte(intervalLte).IntervalN(intervalN).JobId(jobId).Limit(limit).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).Scheduled(scheduled).ScheduledAfter(scheduledAfter).ScheduledBefore(scheduledBefore).Started(started).StartedAfter(startedAfter).StartedBefore(startedBefore).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).User(user).UserN(userN).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreJobsList``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2032,8 +2058,10 @@ Name | Type | Description  | Notes
  **objectIdLt** | **[]int32** |  | 
  **objectIdLte** | **[]int32** |  | 
  **objectIdN** | **[]int32** |  | 
- **objectType** | **int32** |  | 
- **objectTypeN** | **int32** |  | 
+ **objectType** | **string** |  | 
+ **objectTypeN** | **string** |  | 
+ **objectTypeId** | **[]int32** |  | 
+ **objectTypeIdN** | **[]int32** |  | 
  **offset** | **int32** | The initial index from which to return the results. | 
  **ordering** | **string** | Which field to use when ordering the results. | 
  **q** | **string** | Search | 
@@ -2212,8 +2240,8 @@ func main() {
 	relatedObjectIdLt := []int32{int32(123)} // []int32 |  (optional)
 	relatedObjectIdLte := []int32{int32(123)} // []int32 |  (optional)
 	relatedObjectIdN := []int32{int32(123)} // []int32 |  (optional)
-	relatedObjectType := int32(56) // int32 |  (optional)
-	relatedObjectTypeN := int32(56) // int32 |  (optional)
+	relatedObjectType := "relatedObjectType_example" // string |  (optional)
+	relatedObjectTypeN := "relatedObjectTypeN_example" // string |  (optional)
 	requestId := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	timeAfter := time.Now() // time.Time |  (optional)
 	timeBefore := time.Now() // time.Time |  (optional)
@@ -2301,8 +2329,8 @@ Name | Type | Description  | Notes
  **relatedObjectIdLt** | **[]int32** |  | 
  **relatedObjectIdLte** | **[]int32** |  | 
  **relatedObjectIdN** | **[]int32** |  | 
- **relatedObjectType** | **int32** |  | 
- **relatedObjectTypeN** | **int32** |  | 
+ **relatedObjectType** | **string** |  | 
+ **relatedObjectTypeN** | **string** |  | 
  **requestId** | **string** |  | 
  **timeAfter** | **time.Time** |  | 
  **timeBefore** | **time.Time** |  | 
@@ -2397,6 +2425,218 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**ObjectChange**](ObjectChange.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## CoreObjectTypesList
+
+> PaginatedObjectTypeList CoreObjectTypesList(ctx).AppLabel(appLabel).AppLabelEmpty(appLabelEmpty).AppLabelIc(appLabelIc).AppLabelIe(appLabelIe).AppLabelIew(appLabelIew).AppLabelIregex(appLabelIregex).AppLabelIsw(appLabelIsw).AppLabelN(appLabelN).AppLabelNic(appLabelNic).AppLabelNie(appLabelNie).AppLabelNiew(appLabelNiew).AppLabelNisw(appLabelNisw).AppLabelRegex(appLabelRegex).Features(features).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Limit(limit).Model(model).ModelEmpty(modelEmpty).ModelIc(modelIc).ModelIe(modelIe).ModelIew(modelIew).ModelIregex(modelIregex).ModelIsw(modelIsw).ModelN(modelN).ModelNic(modelNic).ModelNie(modelNie).ModelNiew(modelNiew).ModelNisw(modelNisw).ModelRegex(modelRegex).Offset(offset).Ordering(ordering).Public(public).Q(q).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	appLabel := []string{"Inner_example"} // []string |  (optional)
+	appLabelEmpty := true // bool |  (optional)
+	appLabelIc := []string{"Inner_example"} // []string |  (optional)
+	appLabelIe := []string{"Inner_example"} // []string |  (optional)
+	appLabelIew := []string{"Inner_example"} // []string |  (optional)
+	appLabelIregex := []string{"Inner_example"} // []string |  (optional)
+	appLabelIsw := []string{"Inner_example"} // []string |  (optional)
+	appLabelN := []string{"Inner_example"} // []string |  (optional)
+	appLabelNic := []string{"Inner_example"} // []string |  (optional)
+	appLabelNie := []string{"Inner_example"} // []string |  (optional)
+	appLabelNiew := []string{"Inner_example"} // []string |  (optional)
+	appLabelNisw := []string{"Inner_example"} // []string |  (optional)
+	appLabelRegex := []string{"Inner_example"} // []string |  (optional)
+	features := "features_example" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	model := []string{"Inner_example"} // []string |  (optional)
+	modelEmpty := true // bool |  (optional)
+	modelIc := []string{"Inner_example"} // []string |  (optional)
+	modelIe := []string{"Inner_example"} // []string |  (optional)
+	modelIew := []string{"Inner_example"} // []string |  (optional)
+	modelIregex := []string{"Inner_example"} // []string |  (optional)
+	modelIsw := []string{"Inner_example"} // []string |  (optional)
+	modelN := []string{"Inner_example"} // []string |  (optional)
+	modelNic := []string{"Inner_example"} // []string |  (optional)
+	modelNie := []string{"Inner_example"} // []string |  (optional)
+	modelNiew := []string{"Inner_example"} // []string |  (optional)
+	modelNisw := []string{"Inner_example"} // []string |  (optional)
+	modelRegex := []string{"Inner_example"} // []string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	public := true // bool |  (optional)
+	q := "q_example" // string | Search (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.CoreAPI.CoreObjectTypesList(context.Background()).AppLabel(appLabel).AppLabelEmpty(appLabelEmpty).AppLabelIc(appLabelIc).AppLabelIe(appLabelIe).AppLabelIew(appLabelIew).AppLabelIregex(appLabelIregex).AppLabelIsw(appLabelIsw).AppLabelN(appLabelN).AppLabelNic(appLabelNic).AppLabelNie(appLabelNie).AppLabelNiew(appLabelNiew).AppLabelNisw(appLabelNisw).AppLabelRegex(appLabelRegex).Features(features).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Limit(limit).Model(model).ModelEmpty(modelEmpty).ModelIc(modelIc).ModelIe(modelIe).ModelIew(modelIew).ModelIregex(modelIregex).ModelIsw(modelIsw).ModelN(modelN).ModelNic(modelNic).ModelNie(modelNie).ModelNiew(modelNiew).ModelNisw(modelNisw).ModelRegex(modelRegex).Offset(offset).Ordering(ordering).Public(public).Q(q).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreObjectTypesList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `CoreObjectTypesList`: PaginatedObjectTypeList
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreObjectTypesList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiCoreObjectTypesListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **appLabel** | **[]string** |  | 
+ **appLabelEmpty** | **bool** |  | 
+ **appLabelIc** | **[]string** |  | 
+ **appLabelIe** | **[]string** |  | 
+ **appLabelIew** | **[]string** |  | 
+ **appLabelIregex** | **[]string** |  | 
+ **appLabelIsw** | **[]string** |  | 
+ **appLabelN** | **[]string** |  | 
+ **appLabelNic** | **[]string** |  | 
+ **appLabelNie** | **[]string** |  | 
+ **appLabelNiew** | **[]string** |  | 
+ **appLabelNisw** | **[]string** |  | 
+ **appLabelRegex** | **[]string** |  | 
+ **features** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **model** | **[]string** |  | 
+ **modelEmpty** | **bool** |  | 
+ **modelIc** | **[]string** |  | 
+ **modelIe** | **[]string** |  | 
+ **modelIew** | **[]string** |  | 
+ **modelIregex** | **[]string** |  | 
+ **modelIsw** | **[]string** |  | 
+ **modelN** | **[]string** |  | 
+ **modelNic** | **[]string** |  | 
+ **modelNie** | **[]string** |  | 
+ **modelNiew** | **[]string** |  | 
+ **modelNisw** | **[]string** |  | 
+ **modelRegex** | **[]string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **public** | **bool** |  | 
+ **q** | **string** | Search | 
+
+### Return type
+
+[**PaginatedObjectTypeList**](PaginatedObjectTypeList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## CoreObjectTypesRetrieve
+
+> ObjectType CoreObjectTypesRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this object type.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.CoreAPI.CoreObjectTypesRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `CoreAPI.CoreObjectTypesRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `CoreObjectTypesRetrieve`: ObjectType
+	fmt.Fprintf(os.Stdout, "Response from `CoreAPI.CoreObjectTypesRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this object type. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiCoreObjectTypesRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**ObjectType**](ObjectType.md)
 
 ### Authorization
 

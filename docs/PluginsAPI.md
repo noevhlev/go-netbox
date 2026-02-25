@@ -248,6 +248,78 @@ Method | HTTP request | Description
 [**PluginsInventorySuppliersPartialUpdate**](PluginsAPI.md#PluginsInventorySuppliersPartialUpdate) | **Patch** /api/plugins/inventory/suppliers/{id}/ | 
 [**PluginsInventorySuppliersRetrieve**](PluginsAPI.md#PluginsInventorySuppliersRetrieve) | **Get** /api/plugins/inventory/suppliers/{id}/ | 
 [**PluginsInventorySuppliersUpdate**](PluginsAPI.md#PluginsInventorySuppliersUpdate) | **Put** /api/plugins/inventory/suppliers/{id}/ | 
+[**PluginsLifecycleHardwarelifecycleBulkDestroy**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleBulkDestroy) | **Delete** /api/plugins/lifecycle/hardwarelifecycle/ | 
+[**PluginsLifecycleHardwarelifecycleBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/hardwarelifecycle/ | 
+[**PluginsLifecycleHardwarelifecycleBulkUpdate**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleBulkUpdate) | **Put** /api/plugins/lifecycle/hardwarelifecycle/ | 
+[**PluginsLifecycleHardwarelifecycleCreate**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleCreate) | **Post** /api/plugins/lifecycle/hardwarelifecycle/ | 
+[**PluginsLifecycleHardwarelifecycleDestroy**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleDestroy) | **Delete** /api/plugins/lifecycle/hardwarelifecycle/{id}/ | 
+[**PluginsLifecycleHardwarelifecycleList**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleList) | **Get** /api/plugins/lifecycle/hardwarelifecycle/ | 
+[**PluginsLifecycleHardwarelifecyclePartialUpdate**](PluginsAPI.md#PluginsLifecycleHardwarelifecyclePartialUpdate) | **Patch** /api/plugins/lifecycle/hardwarelifecycle/{id}/ | 
+[**PluginsLifecycleHardwarelifecycleRetrieve**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleRetrieve) | **Get** /api/plugins/lifecycle/hardwarelifecycle/{id}/ | 
+[**PluginsLifecycleHardwarelifecycleUpdate**](PluginsAPI.md#PluginsLifecycleHardwarelifecycleUpdate) | **Put** /api/plugins/lifecycle/hardwarelifecycle/{id}/ | 
+[**PluginsLifecycleLicenseBulkDestroy**](PluginsAPI.md#PluginsLifecycleLicenseBulkDestroy) | **Delete** /api/plugins/lifecycle/license/ | 
+[**PluginsLifecycleLicenseBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleLicenseBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/license/ | 
+[**PluginsLifecycleLicenseBulkUpdate**](PluginsAPI.md#PluginsLifecycleLicenseBulkUpdate) | **Put** /api/plugins/lifecycle/license/ | 
+[**PluginsLifecycleLicenseCreate**](PluginsAPI.md#PluginsLifecycleLicenseCreate) | **Post** /api/plugins/lifecycle/license/ | 
+[**PluginsLifecycleLicenseDestroy**](PluginsAPI.md#PluginsLifecycleLicenseDestroy) | **Delete** /api/plugins/lifecycle/license/{id}/ | 
+[**PluginsLifecycleLicenseList**](PluginsAPI.md#PluginsLifecycleLicenseList) | **Get** /api/plugins/lifecycle/license/ | 
+[**PluginsLifecycleLicensePartialUpdate**](PluginsAPI.md#PluginsLifecycleLicensePartialUpdate) | **Patch** /api/plugins/lifecycle/license/{id}/ | 
+[**PluginsLifecycleLicenseRetrieve**](PluginsAPI.md#PluginsLifecycleLicenseRetrieve) | **Get** /api/plugins/lifecycle/license/{id}/ | 
+[**PluginsLifecycleLicenseUpdate**](PluginsAPI.md#PluginsLifecycleLicenseUpdate) | **Put** /api/plugins/lifecycle/license/{id}/ | 
+[**PluginsLifecycleLicenseassignmentBulkDestroy**](PluginsAPI.md#PluginsLifecycleLicenseassignmentBulkDestroy) | **Delete** /api/plugins/lifecycle/licenseassignment/ | 
+[**PluginsLifecycleLicenseassignmentBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleLicenseassignmentBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/licenseassignment/ | 
+[**PluginsLifecycleLicenseassignmentBulkUpdate**](PluginsAPI.md#PluginsLifecycleLicenseassignmentBulkUpdate) | **Put** /api/plugins/lifecycle/licenseassignment/ | 
+[**PluginsLifecycleLicenseassignmentCreate**](PluginsAPI.md#PluginsLifecycleLicenseassignmentCreate) | **Post** /api/plugins/lifecycle/licenseassignment/ | 
+[**PluginsLifecycleLicenseassignmentDestroy**](PluginsAPI.md#PluginsLifecycleLicenseassignmentDestroy) | **Delete** /api/plugins/lifecycle/licenseassignment/{id}/ | 
+[**PluginsLifecycleLicenseassignmentList**](PluginsAPI.md#PluginsLifecycleLicenseassignmentList) | **Get** /api/plugins/lifecycle/licenseassignment/ | 
+[**PluginsLifecycleLicenseassignmentPartialUpdate**](PluginsAPI.md#PluginsLifecycleLicenseassignmentPartialUpdate) | **Patch** /api/plugins/lifecycle/licenseassignment/{id}/ | 
+[**PluginsLifecycleLicenseassignmentRetrieve**](PluginsAPI.md#PluginsLifecycleLicenseassignmentRetrieve) | **Get** /api/plugins/lifecycle/licenseassignment/{id}/ | 
+[**PluginsLifecycleLicenseassignmentUpdate**](PluginsAPI.md#PluginsLifecycleLicenseassignmentUpdate) | **Put** /api/plugins/lifecycle/licenseassignment/{id}/ | 
+[**PluginsLifecycleSkuBulkDestroy**](PluginsAPI.md#PluginsLifecycleSkuBulkDestroy) | **Delete** /api/plugins/lifecycle/sku/ | 
+[**PluginsLifecycleSkuBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleSkuBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/sku/ | 
+[**PluginsLifecycleSkuBulkUpdate**](PluginsAPI.md#PluginsLifecycleSkuBulkUpdate) | **Put** /api/plugins/lifecycle/sku/ | 
+[**PluginsLifecycleSkuCreate**](PluginsAPI.md#PluginsLifecycleSkuCreate) | **Post** /api/plugins/lifecycle/sku/ | 
+[**PluginsLifecycleSkuDestroy**](PluginsAPI.md#PluginsLifecycleSkuDestroy) | **Delete** /api/plugins/lifecycle/sku/{id}/ | 
+[**PluginsLifecycleSkuList**](PluginsAPI.md#PluginsLifecycleSkuList) | **Get** /api/plugins/lifecycle/sku/ | 
+[**PluginsLifecycleSkuPartialUpdate**](PluginsAPI.md#PluginsLifecycleSkuPartialUpdate) | **Patch** /api/plugins/lifecycle/sku/{id}/ | 
+[**PluginsLifecycleSkuRetrieve**](PluginsAPI.md#PluginsLifecycleSkuRetrieve) | **Get** /api/plugins/lifecycle/sku/{id}/ | 
+[**PluginsLifecycleSkuUpdate**](PluginsAPI.md#PluginsLifecycleSkuUpdate) | **Put** /api/plugins/lifecycle/sku/{id}/ | 
+[**PluginsLifecycleSupportcontractBulkDestroy**](PluginsAPI.md#PluginsLifecycleSupportcontractBulkDestroy) | **Delete** /api/plugins/lifecycle/supportcontract/ | 
+[**PluginsLifecycleSupportcontractBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/supportcontract/ | 
+[**PluginsLifecycleSupportcontractBulkUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractBulkUpdate) | **Put** /api/plugins/lifecycle/supportcontract/ | 
+[**PluginsLifecycleSupportcontractCreate**](PluginsAPI.md#PluginsLifecycleSupportcontractCreate) | **Post** /api/plugins/lifecycle/supportcontract/ | 
+[**PluginsLifecycleSupportcontractDestroy**](PluginsAPI.md#PluginsLifecycleSupportcontractDestroy) | **Delete** /api/plugins/lifecycle/supportcontract/{id}/ | 
+[**PluginsLifecycleSupportcontractList**](PluginsAPI.md#PluginsLifecycleSupportcontractList) | **Get** /api/plugins/lifecycle/supportcontract/ | 
+[**PluginsLifecycleSupportcontractPartialUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractPartialUpdate) | **Patch** /api/plugins/lifecycle/supportcontract/{id}/ | 
+[**PluginsLifecycleSupportcontractRetrieve**](PluginsAPI.md#PluginsLifecycleSupportcontractRetrieve) | **Get** /api/plugins/lifecycle/supportcontract/{id}/ | 
+[**PluginsLifecycleSupportcontractUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractUpdate) | **Put** /api/plugins/lifecycle/supportcontract/{id}/ | 
+[**PluginsLifecycleSupportcontractassignmentBulkDestroy**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentBulkDestroy) | **Delete** /api/plugins/lifecycle/supportcontractassignment/ | 
+[**PluginsLifecycleSupportcontractassignmentBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/supportcontractassignment/ | 
+[**PluginsLifecycleSupportcontractassignmentBulkUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentBulkUpdate) | **Put** /api/plugins/lifecycle/supportcontractassignment/ | 
+[**PluginsLifecycleSupportcontractassignmentCreate**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentCreate) | **Post** /api/plugins/lifecycle/supportcontractassignment/ | 
+[**PluginsLifecycleSupportcontractassignmentDestroy**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentDestroy) | **Delete** /api/plugins/lifecycle/supportcontractassignment/{id}/ | 
+[**PluginsLifecycleSupportcontractassignmentList**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentList) | **Get** /api/plugins/lifecycle/supportcontractassignment/ | 
+[**PluginsLifecycleSupportcontractassignmentPartialUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentPartialUpdate) | **Patch** /api/plugins/lifecycle/supportcontractassignment/{id}/ | 
+[**PluginsLifecycleSupportcontractassignmentRetrieve**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentRetrieve) | **Get** /api/plugins/lifecycle/supportcontractassignment/{id}/ | 
+[**PluginsLifecycleSupportcontractassignmentUpdate**](PluginsAPI.md#PluginsLifecycleSupportcontractassignmentUpdate) | **Put** /api/plugins/lifecycle/supportcontractassignment/{id}/ | 
+[**PluginsLifecycleVendorBulkDestroy**](PluginsAPI.md#PluginsLifecycleVendorBulkDestroy) | **Delete** /api/plugins/lifecycle/vendor/ | 
+[**PluginsLifecycleVendorBulkPartialUpdate**](PluginsAPI.md#PluginsLifecycleVendorBulkPartialUpdate) | **Patch** /api/plugins/lifecycle/vendor/ | 
+[**PluginsLifecycleVendorBulkUpdate**](PluginsAPI.md#PluginsLifecycleVendorBulkUpdate) | **Put** /api/plugins/lifecycle/vendor/ | 
+[**PluginsLifecycleVendorCreate**](PluginsAPI.md#PluginsLifecycleVendorCreate) | **Post** /api/plugins/lifecycle/vendor/ | 
+[**PluginsLifecycleVendorDestroy**](PluginsAPI.md#PluginsLifecycleVendorDestroy) | **Delete** /api/plugins/lifecycle/vendor/{id}/ | 
+[**PluginsLifecycleVendorList**](PluginsAPI.md#PluginsLifecycleVendorList) | **Get** /api/plugins/lifecycle/vendor/ | 
+[**PluginsLifecycleVendorPartialUpdate**](PluginsAPI.md#PluginsLifecycleVendorPartialUpdate) | **Patch** /api/plugins/lifecycle/vendor/{id}/ | 
+[**PluginsLifecycleVendorRetrieve**](PluginsAPI.md#PluginsLifecycleVendorRetrieve) | **Get** /api/plugins/lifecycle/vendor/{id}/ | 
+[**PluginsLifecycleVendorUpdate**](PluginsAPI.md#PluginsLifecycleVendorUpdate) | **Put** /api/plugins/lifecycle/vendor/{id}/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy) | **Delete** /api/plugins/netbox-attachments/netbox-attachments/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate) | **Patch** /api/plugins/netbox-attachments/netbox-attachments/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate) | **Put** /api/plugins/netbox-attachments/netbox-attachments/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsCreate**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsCreate) | **Post** /api/plugins/netbox-attachments/netbox-attachments/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsDestroy**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsDestroy) | **Delete** /api/plugins/netbox-attachments/netbox-attachments/{id}/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsList**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsList) | **Get** /api/plugins/netbox-attachments/netbox-attachments/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate) | **Patch** /api/plugins/netbox-attachments/netbox-attachments/{id}/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsRetrieve**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsRetrieve) | **Get** /api/plugins/netbox-attachments/netbox-attachments/{id}/ | 
+[**PluginsNetboxAttachmentsNetboxAttachmentsUpdate**](PluginsAPI.md#PluginsNetboxAttachmentsNetboxAttachmentsUpdate) | **Put** /api/plugins/netbox-attachments/netbox-attachments/{id}/ | 
 [**PluginsSecretsActivateUserKeyCreate**](PluginsAPI.md#PluginsSecretsActivateUserKeyCreate) | **Post** /api/plugins/secrets/activate-user-key/ | 
 [**PluginsSecretsGenerateRsaKeyPairList**](PluginsAPI.md#PluginsSecretsGenerateRsaKeyPairList) | **Get** /api/plugins/secrets/generate-rsa-key-pair/ | 
 [**PluginsSecretsGetSessionKeyCreate**](PluginsAPI.md#PluginsSecretsGetSessionKeyCreate) | **Post** /api/plugins/secrets/get-session-key/ | 
@@ -477,7 +549,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpAspathListCreate
 
-> ASPathList PluginsBgpAspathListCreate(ctx).ASPathListRequest(aSPathListRequest).Execute()
+> ASPathList PluginsBgpAspathListCreate(ctx).PluginsBgpAspathListCreateRequest(pluginsBgpAspathListCreateRequest).Execute()
 
 
 
@@ -496,11 +568,11 @@ import (
 )
 
 func main() {
-	aSPathListRequest := *openapiclient.NewASPathListRequest("Name_example") // ASPathListRequest | 
+	pluginsBgpAspathListCreateRequest := openapiclient.plugins_bgp_aspath_list_create_request{ASPathListRequest: openapiclient.NewASPathListRequest("Name_example")} // PluginsBgpAspathListCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpAspathListCreate(context.Background()).ASPathListRequest(aSPathListRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpAspathListCreate(context.Background()).PluginsBgpAspathListCreateRequest(pluginsBgpAspathListCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpAspathListCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -521,7 +593,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpAspathListCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **aSPathListRequest** | [**ASPathListRequest**](ASPathListRequest.md) |  | 
+ **pluginsBgpAspathListCreateRequest** | [**PluginsBgpAspathListCreateRequest**](PluginsBgpAspathListCreateRequest.md) |  | 
 
 ### Return type
 
@@ -686,8 +758,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -768,8 +840,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -1130,7 +1202,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpAspathListRuleCreate
 
-> ASPathListRule PluginsBgpAspathListRuleCreate(ctx).ASPathListRuleRequest(aSPathListRuleRequest).Execute()
+> ASPathListRule PluginsBgpAspathListRuleCreate(ctx).PluginsBgpAspathListRuleCreateRequest(pluginsBgpAspathListRuleCreateRequest).Execute()
 
 
 
@@ -1149,11 +1221,11 @@ import (
 )
 
 func main() {
-	aSPathListRuleRequest := *openapiclient.NewASPathListRuleRequest(openapiclient.ASPathListRuleRequest_aspath_list{BriefASPathListRequest: openapiclient.NewBriefASPathListRequest("Name_example")}, int32(123), openapiclient.ASPathListRule_action("permit"), "Pattern_example") // ASPathListRuleRequest | 
+	pluginsBgpAspathListRuleCreateRequest := openapiclient.plugins_bgp_aspath_list_rule_create_request{ASPathListRuleRequest: openapiclient.NewASPathListRuleRequest(openapiclient.ASPathListRuleRequest_aspath_list{BriefASPathListRequest: openapiclient.NewBriefASPathListRequest("Name_example")}, int32(123), openapiclient.ASPathListRule_action("permit"), "Pattern_example")} // PluginsBgpAspathListRuleCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpAspathListRuleCreate(context.Background()).ASPathListRuleRequest(aSPathListRuleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpAspathListRuleCreate(context.Background()).PluginsBgpAspathListRuleCreateRequest(pluginsBgpAspathListRuleCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpAspathListRuleCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1174,7 +1246,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpAspathListRuleCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **aSPathListRuleRequest** | [**ASPathListRuleRequest**](ASPathListRuleRequest.md) |  | 
+ **pluginsBgpAspathListRuleCreateRequest** | [**PluginsBgpAspathListRuleCreateRequest**](PluginsBgpAspathListRuleCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1318,8 +1390,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -1379,8 +1451,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -1885,7 +1957,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpBgppeergroupCreate
 
-> BGPPeerGroup PluginsBgpBgppeergroupCreate(ctx).BGPPeerGroupRequest(bGPPeerGroupRequest).Execute()
+> BGPPeerGroup PluginsBgpBgppeergroupCreate(ctx).PluginsBgpBgppeergroupCreateRequest(pluginsBgpBgppeergroupCreateRequest).Execute()
 
 
 
@@ -1904,11 +1976,11 @@ import (
 )
 
 func main() {
-	bGPPeerGroupRequest := *openapiclient.NewBGPPeerGroupRequest("Name_example") // BGPPeerGroupRequest | 
+	pluginsBgpBgppeergroupCreateRequest := openapiclient.plugins_bgp_bgppeergroup_create_request{BGPPeerGroupRequest: openapiclient.NewBGPPeerGroupRequest("Name_example")} // PluginsBgpBgppeergroupCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpBgppeergroupCreate(context.Background()).BGPPeerGroupRequest(bGPPeerGroupRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpBgppeergroupCreate(context.Background()).PluginsBgpBgppeergroupCreateRequest(pluginsBgpBgppeergroupCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpBgppeergroupCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1929,7 +2001,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpBgppeergroupCrea
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **bGPPeerGroupRequest** | [**BGPPeerGroupRequest**](BGPPeerGroupRequest.md) |  | 
+ **pluginsBgpBgppeergroupCreateRequest** | [**PluginsBgpBgppeergroupCreateRequest**](PluginsBgpBgppeergroupCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2094,8 +2166,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -2176,8 +2248,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -2610,7 +2682,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpBgpsessionCreate
 
-> BGPSession PluginsBgpBgpsessionCreate(ctx).WritableBGPSessionRequest(writableBGPSessionRequest).Execute()
+> BGPSession PluginsBgpBgpsessionCreate(ctx).PluginsBgpBgpsessionCreateRequest(pluginsBgpBgpsessionCreateRequest).Execute()
 
 
 
@@ -2629,11 +2701,11 @@ import (
 )
 
 func main() {
-	writableBGPSessionRequest := *openapiclient.NewWritableBGPSessionRequest(openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}) // WritableBGPSessionRequest | 
+	pluginsBgpBgpsessionCreateRequest := openapiclient.plugins_bgp_bgpsession_create_request{WritableBGPSessionRequest: openapiclient.NewWritableBGPSessionRequest(openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))})} // PluginsBgpBgpsessionCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpBgpsessionCreate(context.Background()).WritableBGPSessionRequest(writableBGPSessionRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpBgpsessionCreate(context.Background()).PluginsBgpBgpsessionCreateRequest(pluginsBgpBgpsessionCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpBgpsessionCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2654,7 +2726,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpBgpsessionCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableBGPSessionRequest** | [**WritableBGPSessionRequest**](WritableBGPSessionRequest.md) |  | 
+ **pluginsBgpBgpsessionCreateRequest** | [**PluginsBgpBgpsessionCreateRequest**](PluginsBgpBgpsessionCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2787,10 +2859,10 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	device := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceN := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceId := []int32{int32(123)} // []int32 | Device (ID) (optional)
-	deviceIdN := []int32{int32(123)} // []int32 | Device (ID) (optional)
+	device := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceId := []string{"Inner_example"} // []string | Device (ID) (optional)
+	deviceIdN := []string{"Inner_example"} // []string | Device (ID) (optional)
 	exportPolicies := []int32{int32(123)} // []int32 |  (optional)
 	exportPoliciesN := []int32{int32(123)} // []int32 |  (optional)
 	id := []int32{int32(123)} // []int32 |  (optional)
@@ -2812,12 +2884,12 @@ func main() {
 	limit := int32(56) // int32 | Number of results to return per page. (optional)
 	localAddress := []string{"Inner_example"} // []string | Local Address (optional)
 	localAddressN := []string{"Inner_example"} // []string | Local Address (optional)
-	localAddressId := []int32{int32(123)} // []int32 | Local Address (ID) (optional)
-	localAddressIdN := []int32{int32(123)} // []int32 | Local Address (ID) (optional)
-	localAs := []int64{int64(123)} // []int64 | Local AS (Number) (optional)
-	localAsN := []int64{int64(123)} // []int64 | Local AS (Number) (optional)
-	localAsId := []int32{int32(123)} // []int32 | Local AS (ID) (optional)
-	localAsIdN := []int32{int32(123)} // []int32 | Local AS (ID) (optional)
+	localAddressId := []string{"Inner_example"} // []string | Local Address (ID) (optional)
+	localAddressIdN := []string{"Inner_example"} // []string | Local Address (ID) (optional)
+	localAs := []string{"Inner_example"} // []string | Local AS (Number) (optional)
+	localAsN := []string{"Inner_example"} // []string | Local AS (Number) (optional)
+	localAsId := []string{"Inner_example"} // []string | Local AS (ID) (optional)
+	localAsIdN := []string{"Inner_example"} // []string | Local AS (ID) (optional)
 	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	name := []string{"Inner_example"} // []string |  (optional)
 	nameEmpty := true // bool |  (optional)
@@ -2839,21 +2911,21 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	remoteAddress := []string{"Inner_example"} // []string | Remote Address (optional)
 	remoteAddressN := []string{"Inner_example"} // []string | Remote Address (optional)
-	remoteAddressId := []int32{int32(123)} // []int32 | Remote Address (ID) (optional)
-	remoteAddressIdN := []int32{int32(123)} // []int32 | Remote Address (ID) (optional)
-	remoteAs := []int64{int64(123)} // []int64 | Remote AS (Number) (optional)
-	remoteAsN := []int64{int64(123)} // []int64 | Remote AS (Number) (optional)
-	remoteAsId := []int32{int32(123)} // []int32 | Remote AS (ID) (optional)
-	remoteAsIdN := []int32{int32(123)} // []int32 | Remote AS (ID) (optional)
+	remoteAddressId := []string{"Inner_example"} // []string | Remote Address (ID) (optional)
+	remoteAddressIdN := []string{"Inner_example"} // []string | Remote Address (ID) (optional)
+	remoteAs := []string{"Inner_example"} // []string | Remote AS (Number) (optional)
+	remoteAsN := []string{"Inner_example"} // []string | Remote AS (Number) (optional)
+	remoteAsId := []string{"Inner_example"} // []string | Remote AS (ID) (optional)
+	remoteAsIdN := []string{"Inner_example"} // []string | Remote AS (ID) (optional)
 	site := []string{"Inner_example"} // []string | DSite (name) (optional)
 	siteN := []string{"Inner_example"} // []string | DSite (name) (optional)
-	siteId := []int32{int32(123)} // []int32 | Site (ID) (optional)
-	siteIdN := []int32{int32(123)} // []int32 | Site (ID) (optional)
+	siteId := []string{"Inner_example"} // []string | Site (ID) (optional)
+	siteIdN := []string{"Inner_example"} // []string | Site (ID) (optional)
 	status := openapiclient.plugins_bgp_bgpsession_list_status_parameter("active") // PluginsBgpBgpsessionListStatusParameter | * `offline` - Offline * `active` - Active * `planned` - Planned * `failed` - Failed (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -2865,8 +2937,8 @@ func main() {
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualmachine := []string{"Inner_example"} // []string | VirtualMachine (name) (optional)
 	virtualmachineN := []string{"Inner_example"} // []string | VirtualMachine (name) (optional)
-	virtualmachineId := []int32{int32(123)} // []int32 | VirtualMachine (ID) (optional)
-	virtualmachineIdN := []int32{int32(123)} // []int32 | VirtualMachine (ID) (optional)
+	virtualmachineId := []string{"Inner_example"} // []string | VirtualMachine (ID) (optional)
+	virtualmachineIdN := []string{"Inner_example"} // []string | VirtualMachine (ID) (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -2916,8 +2988,8 @@ Name | Type | Description  | Notes
  **descriptionRegex** | **[]string** |  | 
  **device** | **[]string** | Device (name) | 
  **deviceN** | **[]string** | Device (name) | 
- **deviceId** | **[]int32** | Device (ID) | 
- **deviceIdN** | **[]int32** | Device (ID) | 
+ **deviceId** | **[]string** | Device (ID) | 
+ **deviceIdN** | **[]string** | Device (ID) | 
  **exportPolicies** | **[]int32** |  | 
  **exportPoliciesN** | **[]int32** |  | 
  **id** | **[]int32** |  | 
@@ -2939,12 +3011,12 @@ Name | Type | Description  | Notes
  **limit** | **int32** | Number of results to return per page. | 
  **localAddress** | **[]string** | Local Address | 
  **localAddressN** | **[]string** | Local Address | 
- **localAddressId** | **[]int32** | Local Address (ID) | 
- **localAddressIdN** | **[]int32** | Local Address (ID) | 
- **localAs** | **[]int64** | Local AS (Number) | 
- **localAsN** | **[]int64** | Local AS (Number) | 
- **localAsId** | **[]int32** | Local AS (ID) | 
- **localAsIdN** | **[]int32** | Local AS (ID) | 
+ **localAddressId** | **[]string** | Local Address (ID) | 
+ **localAddressIdN** | **[]string** | Local Address (ID) | 
+ **localAs** | **[]string** | Local AS (Number) | 
+ **localAsN** | **[]string** | Local AS (Number) | 
+ **localAsId** | **[]string** | Local AS (ID) | 
+ **localAsIdN** | **[]string** | Local AS (ID) | 
  **modifiedByRequest** | **string** |  | 
  **name** | **[]string** |  | 
  **nameEmpty** | **bool** |  | 
@@ -2966,21 +3038,21 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **remoteAddress** | **[]string** | Remote Address | 
  **remoteAddressN** | **[]string** | Remote Address | 
- **remoteAddressId** | **[]int32** | Remote Address (ID) | 
- **remoteAddressIdN** | **[]int32** | Remote Address (ID) | 
- **remoteAs** | **[]int64** | Remote AS (Number) | 
- **remoteAsN** | **[]int64** | Remote AS (Number) | 
- **remoteAsId** | **[]int32** | Remote AS (ID) | 
- **remoteAsIdN** | **[]int32** | Remote AS (ID) | 
+ **remoteAddressId** | **[]string** | Remote Address (ID) | 
+ **remoteAddressIdN** | **[]string** | Remote Address (ID) | 
+ **remoteAs** | **[]string** | Remote AS (Number) | 
+ **remoteAsN** | **[]string** | Remote AS (Number) | 
+ **remoteAsId** | **[]string** | Remote AS (ID) | 
+ **remoteAsIdN** | **[]string** | Remote AS (ID) | 
  **site** | **[]string** | DSite (name) | 
  **siteN** | **[]string** | DSite (name) | 
- **siteId** | **[]int32** | Site (ID) | 
- **siteIdN** | **[]int32** | Site (ID) | 
+ **siteId** | **[]string** | Site (ID) | 
+ **siteIdN** | **[]string** | Site (ID) | 
  **status** | [**PluginsBgpBgpsessionListStatusParameter**](PluginsBgpBgpsessionListStatusParameter.md) | * &#x60;offline&#x60; - Offline * &#x60;active&#x60; - Active * &#x60;planned&#x60; - Planned * &#x60;failed&#x60; - Failed | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -2992,8 +3064,8 @@ Name | Type | Description  | Notes
  **updatedByRequest** | **string** |  | 
  **virtualmachine** | **[]string** | VirtualMachine (name) | 
  **virtualmachineN** | **[]string** | VirtualMachine (name) | 
- **virtualmachineId** | **[]int32** | VirtualMachine (ID) | 
- **virtualmachineIdN** | **[]int32** | VirtualMachine (ID) | 
+ **virtualmachineId** | **[]string** | VirtualMachine (ID) | 
+ **virtualmachineIdN** | **[]string** | VirtualMachine (ID) | 
 
 ### Return type
 
@@ -3425,7 +3497,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpCommunityCreate
 
-> Community PluginsBgpCommunityCreate(ctx).WritableCommunityRequest(writableCommunityRequest).Execute()
+> Community PluginsBgpCommunityCreate(ctx).PluginsBgpCommunityCreateRequest(pluginsBgpCommunityCreateRequest).Execute()
 
 
 
@@ -3444,11 +3516,11 @@ import (
 )
 
 func main() {
-	writableCommunityRequest := *openapiclient.NewWritableCommunityRequest("Value_example") // WritableCommunityRequest | 
+	pluginsBgpCommunityCreateRequest := openapiclient.plugins_bgp_community_create_request{WritableCommunityRequest: openapiclient.NewWritableCommunityRequest("Value_example")} // PluginsBgpCommunityCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityCreate(context.Background()).WritableCommunityRequest(writableCommunityRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityCreate(context.Background()).PluginsBgpCommunityCreateRequest(pluginsBgpCommunityCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpCommunityCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3469,7 +3541,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpCommunityCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableCommunityRequest** | [**WritableCommunityRequest**](WritableCommunityRequest.md) |  | 
+ **pluginsBgpCommunityCreateRequest** | [**PluginsBgpCommunityCreateRequest**](PluginsBgpCommunityCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3622,8 +3694,8 @@ func main() {
 	status := openapiclient.plugins_bgp_community_list_status_parameter("active") // PluginsBgpCommunityListStatusParameter | * `active` - Active * `reserved` - Reserved * `deprecated` - Deprecated (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -3713,8 +3785,8 @@ Name | Type | Description  | Notes
  **status** | [**PluginsBgpCommunityListStatusParameter**](PluginsBgpCommunityListStatusParameter.md) | * &#x60;active&#x60; - Active * &#x60;reserved&#x60; - Reserved * &#x60;deprecated&#x60; - Deprecated | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -3954,7 +4026,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpCommunityListCreate
 
-> CommunityList PluginsBgpCommunityListCreate(ctx).CommunityListRequest(communityListRequest).Execute()
+> CommunityList PluginsBgpCommunityListCreate(ctx).PluginsBgpCommunityListCreateRequest(pluginsBgpCommunityListCreateRequest).Execute()
 
 
 
@@ -3973,11 +4045,11 @@ import (
 )
 
 func main() {
-	communityListRequest := *openapiclient.NewCommunityListRequest("Name_example") // CommunityListRequest | 
+	pluginsBgpCommunityListCreateRequest := openapiclient.plugins_bgp_community_list_create_request{CommunityListRequest: openapiclient.NewCommunityListRequest("Name_example")} // PluginsBgpCommunityListCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityListCreate(context.Background()).CommunityListRequest(communityListRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityListCreate(context.Background()).PluginsBgpCommunityListCreateRequest(pluginsBgpCommunityListCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpCommunityListCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3998,7 +4070,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpCommunityListCre
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **communityListRequest** | [**CommunityListRequest**](CommunityListRequest.md) |  | 
+ **pluginsBgpCommunityListCreateRequest** | [**PluginsBgpCommunityListCreateRequest**](PluginsBgpCommunityListCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4163,8 +4235,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -4245,8 +4317,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -4607,7 +4679,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpCommunityListRuleCreate
 
-> CommunityListRule PluginsBgpCommunityListRuleCreate(ctx).CommunityListRuleRequest(communityListRuleRequest).Execute()
+> CommunityListRule PluginsBgpCommunityListRuleCreate(ctx).PluginsBgpCommunityListRuleCreateRequest(pluginsBgpCommunityListRuleCreateRequest).Execute()
 
 
 
@@ -4626,11 +4698,11 @@ import (
 )
 
 func main() {
-	communityListRuleRequest := *openapiclient.NewCommunityListRuleRequest(openapiclient.CommunityListRuleRequest_community_list{BriefCommunityListRequest: openapiclient.NewBriefCommunityListRequest("Name_example")}, openapiclient.ASPathListRule_action("permit")) // CommunityListRuleRequest | 
+	pluginsBgpCommunityListRuleCreateRequest := openapiclient.plugins_bgp_community_list_rule_create_request{CommunityListRuleRequest: openapiclient.NewCommunityListRuleRequest(openapiclient.CommunityListRuleRequest_community_list{BriefCommunityListRequest: openapiclient.NewBriefCommunityListRequest("Name_example")}, openapiclient.ASPathListRule_action("permit"))} // PluginsBgpCommunityListRuleCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityListRuleCreate(context.Background()).CommunityListRuleRequest(communityListRuleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpCommunityListRuleCreate(context.Background()).PluginsBgpCommunityListRuleCreateRequest(pluginsBgpCommunityListRuleCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpCommunityListRuleCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4651,7 +4723,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpCommunityListRul
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **communityListRuleRequest** | [**CommunityListRuleRequest**](CommunityListRuleRequest.md) |  | 
+ **pluginsBgpCommunityListRuleCreateRequest** | [**PluginsBgpCommunityListRuleCreateRequest**](PluginsBgpCommunityListRuleCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4795,8 +4867,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -4856,8 +4928,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -5576,7 +5648,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpPeerGroupCreate
 
-> BGPPeerGroup PluginsBgpPeerGroupCreate(ctx).BGPPeerGroupRequest(bGPPeerGroupRequest).Execute()
+> BGPPeerGroup PluginsBgpPeerGroupCreate(ctx).PluginsBgpBgppeergroupCreateRequest(pluginsBgpBgppeergroupCreateRequest).Execute()
 
 
 
@@ -5595,11 +5667,11 @@ import (
 )
 
 func main() {
-	bGPPeerGroupRequest := *openapiclient.NewBGPPeerGroupRequest("Name_example") // BGPPeerGroupRequest | 
+	pluginsBgpBgppeergroupCreateRequest := openapiclient.plugins_bgp_bgppeergroup_create_request{BGPPeerGroupRequest: openapiclient.NewBGPPeerGroupRequest("Name_example")} // PluginsBgpBgppeergroupCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpPeerGroupCreate(context.Background()).BGPPeerGroupRequest(bGPPeerGroupRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpPeerGroupCreate(context.Background()).PluginsBgpBgppeergroupCreateRequest(pluginsBgpBgppeergroupCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpPeerGroupCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -5620,7 +5692,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpPeerGroupCreateR
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **bGPPeerGroupRequest** | [**BGPPeerGroupRequest**](BGPPeerGroupRequest.md) |  | 
+ **pluginsBgpBgppeergroupCreateRequest** | [**PluginsBgpBgppeergroupCreateRequest**](PluginsBgpBgppeergroupCreateRequest.md) |  | 
 
 ### Return type
 
@@ -5785,8 +5857,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -5867,8 +5939,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -6301,7 +6373,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpPrefixListCreate
 
-> PrefixList PluginsBgpPrefixListCreate(ctx).PrefixListRequest(prefixListRequest).Execute()
+> PrefixList PluginsBgpPrefixListCreate(ctx).PluginsBgpPrefixListCreateRequest(pluginsBgpPrefixListCreateRequest).Execute()
 
 
 
@@ -6320,11 +6392,11 @@ import (
 )
 
 func main() {
-	prefixListRequest := *openapiclient.NewPrefixListRequest("Name_example", openapiclient.PatchedPrefixListRequest_family("ipv4")) // PrefixListRequest | 
+	pluginsBgpPrefixListCreateRequest := openapiclient.plugins_bgp_prefix_list_create_request{PrefixListRequest: openapiclient.NewPrefixListRequest("Name_example", openapiclient.PatchedPrefixListRequest_family("ipv4"))} // PluginsBgpPrefixListCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpPrefixListCreate(context.Background()).PrefixListRequest(prefixListRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpPrefixListCreate(context.Background()).PluginsBgpPrefixListCreateRequest(pluginsBgpPrefixListCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpPrefixListCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -6345,7 +6417,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpPrefixListCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **prefixListRequest** | [**PrefixListRequest**](PrefixListRequest.md) |  | 
+ **pluginsBgpPrefixListCreateRequest** | [**PluginsBgpPrefixListCreateRequest**](PluginsBgpPrefixListCreateRequest.md) |  | 
 
 ### Return type
 
@@ -6511,8 +6583,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -6594,8 +6666,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -6956,7 +7028,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpPrefixListRuleCreate
 
-> PrefixListRule PluginsBgpPrefixListRuleCreate(ctx).PrefixListRuleRequest(prefixListRuleRequest).Execute()
+> PrefixListRule PluginsBgpPrefixListRuleCreate(ctx).PluginsBgpPrefixListRuleCreateRequest(pluginsBgpPrefixListRuleCreateRequest).Execute()
 
 
 
@@ -6975,11 +7047,11 @@ import (
 )
 
 func main() {
-	prefixListRuleRequest := *openapiclient.NewPrefixListRuleRequest(openapiclient.PatchedPrefixListRuleRequest_prefix_list{BriefPrefixListRequest: openapiclient.NewBriefPrefixListRequest("Name_example")}, int32(123), openapiclient.ASPathListRule_action("permit")) // PrefixListRuleRequest | 
+	pluginsBgpPrefixListRuleCreateRequest := openapiclient.plugins_bgp_prefix_list_rule_create_request{PrefixListRuleRequest: openapiclient.NewPrefixListRuleRequest(openapiclient.PatchedPrefixListRuleRequest_prefix_list{BriefPrefixListRequest: openapiclient.NewBriefPrefixListRequest("Name_example")}, int32(123), openapiclient.ASPathListRule_action("permit"))} // PluginsBgpPrefixListRuleCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpPrefixListRuleCreate(context.Background()).PrefixListRuleRequest(prefixListRuleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpPrefixListRuleCreate(context.Background()).PluginsBgpPrefixListRuleCreateRequest(pluginsBgpPrefixListRuleCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpPrefixListRuleCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7000,7 +7072,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpPrefixListRuleCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **prefixListRuleRequest** | [**PrefixListRuleRequest**](PrefixListRuleRequest.md) |  | 
+ **pluginsBgpPrefixListRuleCreateRequest** | [**PluginsBgpPrefixListRuleCreateRequest**](PluginsBgpPrefixListRuleCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7165,8 +7237,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -7247,8 +7319,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -7753,7 +7825,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpRoutingPolicyCreate
 
-> RoutingPolicy PluginsBgpRoutingPolicyCreate(ctx).RoutingPolicyRequest(routingPolicyRequest).Execute()
+> RoutingPolicy PluginsBgpRoutingPolicyCreate(ctx).PluginsBgpRoutingPolicyCreateRequest(pluginsBgpRoutingPolicyCreateRequest).Execute()
 
 
 
@@ -7772,11 +7844,11 @@ import (
 )
 
 func main() {
-	routingPolicyRequest := *openapiclient.NewRoutingPolicyRequest("Name_example") // RoutingPolicyRequest | 
+	pluginsBgpRoutingPolicyCreateRequest := openapiclient.plugins_bgp_routing_policy_create_request{RoutingPolicyRequest: openapiclient.NewRoutingPolicyRequest("Name_example")} // PluginsBgpRoutingPolicyCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpRoutingPolicyCreate(context.Background()).RoutingPolicyRequest(routingPolicyRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpRoutingPolicyCreate(context.Background()).PluginsBgpRoutingPolicyCreateRequest(pluginsBgpRoutingPolicyCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpRoutingPolicyCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7797,7 +7869,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpRoutingPolicyCre
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **routingPolicyRequest** | [**RoutingPolicyRequest**](RoutingPolicyRequest.md) |  | 
+ **pluginsBgpRoutingPolicyCreateRequest** | [**PluginsBgpRoutingPolicyCreateRequest**](PluginsBgpRoutingPolicyCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7962,8 +8034,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -8044,8 +8116,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -8406,7 +8478,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpRoutingPolicyRuleCreate
 
-> RoutingPolicyRule PluginsBgpRoutingPolicyRuleCreate(ctx).RoutingPolicyRuleRequest(routingPolicyRuleRequest).Execute()
+> RoutingPolicyRule PluginsBgpRoutingPolicyRuleCreate(ctx).PluginsBgpRoutingPolicyRuleCreateRequest(pluginsBgpRoutingPolicyRuleCreateRequest).Execute()
 
 
 
@@ -8425,11 +8497,11 @@ import (
 )
 
 func main() {
-	routingPolicyRuleRequest := *openapiclient.NewRoutingPolicyRuleRequest(int32(123), openapiclient.ASPathListRule_action("permit"), openapiclient.PatchedRoutingPolicyRuleRequest_routing_policy{BriefRoutingPolicyRequest: openapiclient.NewBriefRoutingPolicyRequest("Name_example")}) // RoutingPolicyRuleRequest | 
+	pluginsBgpRoutingPolicyRuleCreateRequest := openapiclient.plugins_bgp_routing_policy_rule_create_request{RoutingPolicyRuleRequest: openapiclient.NewRoutingPolicyRuleRequest(int32(123), openapiclient.ASPathListRule_action("permit"), openapiclient.PatchedRoutingPolicyRuleRequest_routing_policy{BriefRoutingPolicyRequest: openapiclient.NewBriefRoutingPolicyRequest("Name_example")})} // PluginsBgpRoutingPolicyRuleCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpRoutingPolicyRuleCreate(context.Background()).RoutingPolicyRuleRequest(routingPolicyRuleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpRoutingPolicyRuleCreate(context.Background()).PluginsBgpRoutingPolicyRuleCreateRequest(pluginsBgpRoutingPolicyRuleCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpRoutingPolicyRuleCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8450,7 +8522,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpRoutingPolicyRul
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **routingPolicyRuleRequest** | [**RoutingPolicyRuleRequest**](RoutingPolicyRuleRequest.md) |  | 
+ **pluginsBgpRoutingPolicyRuleCreateRequest** | [**PluginsBgpRoutingPolicyRuleCreateRequest**](PluginsBgpRoutingPolicyRuleCreateRequest.md) |  | 
 
 ### Return type
 
@@ -8619,8 +8691,8 @@ func main() {
 	routingPolicyIdN := int32(56) // int32 |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -8705,8 +8777,8 @@ Name | Type | Description  | Notes
  **routingPolicyIdN** | **int32** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -9211,7 +9283,7 @@ Name | Type | Description  | Notes
 
 ## PluginsBgpSessionCreate
 
-> BGPSession PluginsBgpSessionCreate(ctx).WritableBGPSessionRequest(writableBGPSessionRequest).Execute()
+> BGPSession PluginsBgpSessionCreate(ctx).PluginsBgpBgpsessionCreateRequest(pluginsBgpBgpsessionCreateRequest).Execute()
 
 
 
@@ -9230,11 +9302,11 @@ import (
 )
 
 func main() {
-	writableBGPSessionRequest := *openapiclient.NewWritableBGPSessionRequest(openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}) // WritableBGPSessionRequest | 
+	pluginsBgpBgpsessionCreateRequest := openapiclient.plugins_bgp_bgpsession_create_request{WritableBGPSessionRequest: openapiclient.NewWritableBGPSessionRequest(openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_address{BriefIPAddressRequest: openapiclient.NewBriefIPAddressRequest("Address_example")}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))}, openapiclient.BGPSessionRequest_local_as{BriefASNRequest: openapiclient.NewBriefASNRequest(int64(123))})} // PluginsBgpBgpsessionCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsBgpSessionCreate(context.Background()).WritableBGPSessionRequest(writableBGPSessionRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsBgpSessionCreate(context.Background()).PluginsBgpBgpsessionCreateRequest(pluginsBgpBgpsessionCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsBgpSessionCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -9255,7 +9327,7 @@ Other parameters are passed through a pointer to a apiPluginsBgpSessionCreateReq
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableBGPSessionRequest** | [**WritableBGPSessionRequest**](WritableBGPSessionRequest.md) |  | 
+ **pluginsBgpBgpsessionCreateRequest** | [**PluginsBgpBgpsessionCreateRequest**](PluginsBgpBgpsessionCreateRequest.md) |  | 
 
 ### Return type
 
@@ -9388,10 +9460,10 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	device := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceN := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceId := []int32{int32(123)} // []int32 | Device (ID) (optional)
-	deviceIdN := []int32{int32(123)} // []int32 | Device (ID) (optional)
+	device := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceId := []string{"Inner_example"} // []string | Device (ID) (optional)
+	deviceIdN := []string{"Inner_example"} // []string | Device (ID) (optional)
 	exportPolicies := []int32{int32(123)} // []int32 |  (optional)
 	exportPoliciesN := []int32{int32(123)} // []int32 |  (optional)
 	id := []int32{int32(123)} // []int32 |  (optional)
@@ -9413,12 +9485,12 @@ func main() {
 	limit := int32(56) // int32 | Number of results to return per page. (optional)
 	localAddress := []string{"Inner_example"} // []string | Local Address (optional)
 	localAddressN := []string{"Inner_example"} // []string | Local Address (optional)
-	localAddressId := []int32{int32(123)} // []int32 | Local Address (ID) (optional)
-	localAddressIdN := []int32{int32(123)} // []int32 | Local Address (ID) (optional)
-	localAs := []int64{int64(123)} // []int64 | Local AS (Number) (optional)
-	localAsN := []int64{int64(123)} // []int64 | Local AS (Number) (optional)
-	localAsId := []int32{int32(123)} // []int32 | Local AS (ID) (optional)
-	localAsIdN := []int32{int32(123)} // []int32 | Local AS (ID) (optional)
+	localAddressId := []string{"Inner_example"} // []string | Local Address (ID) (optional)
+	localAddressIdN := []string{"Inner_example"} // []string | Local Address (ID) (optional)
+	localAs := []string{"Inner_example"} // []string | Local AS (Number) (optional)
+	localAsN := []string{"Inner_example"} // []string | Local AS (Number) (optional)
+	localAsId := []string{"Inner_example"} // []string | Local AS (ID) (optional)
+	localAsIdN := []string{"Inner_example"} // []string | Local AS (ID) (optional)
 	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	name := []string{"Inner_example"} // []string |  (optional)
 	nameEmpty := true // bool |  (optional)
@@ -9440,21 +9512,21 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	remoteAddress := []string{"Inner_example"} // []string | Remote Address (optional)
 	remoteAddressN := []string{"Inner_example"} // []string | Remote Address (optional)
-	remoteAddressId := []int32{int32(123)} // []int32 | Remote Address (ID) (optional)
-	remoteAddressIdN := []int32{int32(123)} // []int32 | Remote Address (ID) (optional)
-	remoteAs := []int64{int64(123)} // []int64 | Remote AS (Number) (optional)
-	remoteAsN := []int64{int64(123)} // []int64 | Remote AS (Number) (optional)
-	remoteAsId := []int32{int32(123)} // []int32 | Remote AS (ID) (optional)
-	remoteAsIdN := []int32{int32(123)} // []int32 | Remote AS (ID) (optional)
+	remoteAddressId := []string{"Inner_example"} // []string | Remote Address (ID) (optional)
+	remoteAddressIdN := []string{"Inner_example"} // []string | Remote Address (ID) (optional)
+	remoteAs := []string{"Inner_example"} // []string | Remote AS (Number) (optional)
+	remoteAsN := []string{"Inner_example"} // []string | Remote AS (Number) (optional)
+	remoteAsId := []string{"Inner_example"} // []string | Remote AS (ID) (optional)
+	remoteAsIdN := []string{"Inner_example"} // []string | Remote AS (ID) (optional)
 	site := []string{"Inner_example"} // []string | DSite (name) (optional)
 	siteN := []string{"Inner_example"} // []string | DSite (name) (optional)
-	siteId := []int32{int32(123)} // []int32 | Site (ID) (optional)
-	siteIdN := []int32{int32(123)} // []int32 | Site (ID) (optional)
+	siteId := []string{"Inner_example"} // []string | Site (ID) (optional)
+	siteIdN := []string{"Inner_example"} // []string | Site (ID) (optional)
 	status := openapiclient.plugins_bgp_bgpsession_list_status_parameter("active") // PluginsBgpBgpsessionListStatusParameter | * `offline` - Offline * `active` - Active * `planned` - Planned * `failed` - Failed (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -9466,8 +9538,8 @@ func main() {
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualmachine := []string{"Inner_example"} // []string | VirtualMachine (name) (optional)
 	virtualmachineN := []string{"Inner_example"} // []string | VirtualMachine (name) (optional)
-	virtualmachineId := []int32{int32(123)} // []int32 | VirtualMachine (ID) (optional)
-	virtualmachineIdN := []int32{int32(123)} // []int32 | VirtualMachine (ID) (optional)
+	virtualmachineId := []string{"Inner_example"} // []string | VirtualMachine (ID) (optional)
+	virtualmachineIdN := []string{"Inner_example"} // []string | VirtualMachine (ID) (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -9517,8 +9589,8 @@ Name | Type | Description  | Notes
  **descriptionRegex** | **[]string** |  | 
  **device** | **[]string** | Device (name) | 
  **deviceN** | **[]string** | Device (name) | 
- **deviceId** | **[]int32** | Device (ID) | 
- **deviceIdN** | **[]int32** | Device (ID) | 
+ **deviceId** | **[]string** | Device (ID) | 
+ **deviceIdN** | **[]string** | Device (ID) | 
  **exportPolicies** | **[]int32** |  | 
  **exportPoliciesN** | **[]int32** |  | 
  **id** | **[]int32** |  | 
@@ -9540,12 +9612,12 @@ Name | Type | Description  | Notes
  **limit** | **int32** | Number of results to return per page. | 
  **localAddress** | **[]string** | Local Address | 
  **localAddressN** | **[]string** | Local Address | 
- **localAddressId** | **[]int32** | Local Address (ID) | 
- **localAddressIdN** | **[]int32** | Local Address (ID) | 
- **localAs** | **[]int64** | Local AS (Number) | 
- **localAsN** | **[]int64** | Local AS (Number) | 
- **localAsId** | **[]int32** | Local AS (ID) | 
- **localAsIdN** | **[]int32** | Local AS (ID) | 
+ **localAddressId** | **[]string** | Local Address (ID) | 
+ **localAddressIdN** | **[]string** | Local Address (ID) | 
+ **localAs** | **[]string** | Local AS (Number) | 
+ **localAsN** | **[]string** | Local AS (Number) | 
+ **localAsId** | **[]string** | Local AS (ID) | 
+ **localAsIdN** | **[]string** | Local AS (ID) | 
  **modifiedByRequest** | **string** |  | 
  **name** | **[]string** |  | 
  **nameEmpty** | **bool** |  | 
@@ -9567,21 +9639,21 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **remoteAddress** | **[]string** | Remote Address | 
  **remoteAddressN** | **[]string** | Remote Address | 
- **remoteAddressId** | **[]int32** | Remote Address (ID) | 
- **remoteAddressIdN** | **[]int32** | Remote Address (ID) | 
- **remoteAs** | **[]int64** | Remote AS (Number) | 
- **remoteAsN** | **[]int64** | Remote AS (Number) | 
- **remoteAsId** | **[]int32** | Remote AS (ID) | 
- **remoteAsIdN** | **[]int32** | Remote AS (ID) | 
+ **remoteAddressId** | **[]string** | Remote Address (ID) | 
+ **remoteAddressIdN** | **[]string** | Remote Address (ID) | 
+ **remoteAs** | **[]string** | Remote AS (Number) | 
+ **remoteAsN** | **[]string** | Remote AS (Number) | 
+ **remoteAsId** | **[]string** | Remote AS (ID) | 
+ **remoteAsIdN** | **[]string** | Remote AS (ID) | 
  **site** | **[]string** | DSite (name) | 
  **siteN** | **[]string** | DSite (name) | 
- **siteId** | **[]int32** | Site (ID) | 
- **siteIdN** | **[]int32** | Site (ID) | 
+ **siteId** | **[]string** | Site (ID) | 
+ **siteIdN** | **[]string** | Site (ID) | 
  **status** | [**PluginsBgpBgpsessionListStatusParameter**](PluginsBgpBgpsessionListStatusParameter.md) | * &#x60;offline&#x60; - Offline * &#x60;active&#x60; - Active * &#x60;planned&#x60; - Planned * &#x60;failed&#x60; - Failed | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -9593,8 +9665,8 @@ Name | Type | Description  | Notes
  **updatedByRequest** | **string** |  | 
  **virtualmachine** | **[]string** | VirtualMachine (name) | 
  **virtualmachineN** | **[]string** | VirtualMachine (name) | 
- **virtualmachineId** | **[]int32** | VirtualMachine (ID) | 
- **virtualmachineIdN** | **[]int32** | VirtualMachine (ID) | 
+ **virtualmachineId** | **[]string** | VirtualMachine (ID) | 
+ **virtualmachineIdN** | **[]string** | VirtualMachine (ID) | 
 
 ### Return type
 
@@ -10026,7 +10098,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAssetsCreate
 
-> Asset PluginsInventoryAssetsCreate(ctx).AssetRequest(assetRequest).Execute()
+> Asset PluginsInventoryAssetsCreate(ctx).PluginsInventoryAssetsCreateRequest(pluginsInventoryAssetsCreateRequest).Execute()
 
 
 
@@ -10045,11 +10117,11 @@ import (
 )
 
 func main() {
-	assetRequest := *openapiclient.NewAssetRequest(openapiclient.Asset_status("stored")) // AssetRequest | 
+	pluginsInventoryAssetsCreateRequest := openapiclient.plugins_inventory_assets_create_request{AssetRequest: openapiclient.NewAssetRequest(openapiclient.Asset_status("stored"))} // PluginsInventoryAssetsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAssetsCreate(context.Background()).AssetRequest(assetRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAssetsCreate(context.Background()).PluginsInventoryAssetsCreateRequest(pluginsInventoryAssetsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAssetsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -10070,7 +10142,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAssetsCrea
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **assetRequest** | [**AssetRequest**](AssetRequest.md) |  | 
+ **pluginsInventoryAssetsCreateRequest** | [**PluginsInventoryAssetsCreateRequest**](PluginsInventoryAssetsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -10473,8 +10545,8 @@ func main() {
 	statusNiew := []string{"Inner_example"} // []string | Asset lifecycle status (optional)
 	statusNisw := []string{"Inner_example"} // []string | Asset lifecycle status (optional)
 	statusRegex := []string{"Inner_example"} // []string | Asset lifecycle status (optional)
-	storageLocationId := []int32{int32(123)} // []int32 | Storage location (ID) (optional)
-	storageLocationIdN := []int32{int32(123)} // []int32 | Storage location (ID) (optional)
+	storageLocationId := []string{"Inner_example"} // []string |  (optional)
+	storageLocationIdN := []string{"Inner_example"} // []string |  (optional)
 	storageSiteId := []int32{int32(123)} // []int32 | Storage site (ID) (optional)
 	storageSiteIdN := []int32{int32(123)} // []int32 | Storage site (ID) (optional)
 	supplier := "supplier_example" // string | Supplier (name) (optional)
@@ -10494,8 +10566,8 @@ func main() {
 	supplierIdN := []int32{int32(123)} // []int32 | Supplier (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantAny := []string{"Inner_example"} // []string |  (optional)
@@ -10825,8 +10897,8 @@ Name | Type | Description  | Notes
  **statusNiew** | **[]string** | Asset lifecycle status | 
  **statusNisw** | **[]string** | Asset lifecycle status | 
  **statusRegex** | **[]string** | Asset lifecycle status | 
- **storageLocationId** | **[]int32** | Storage location (ID) | 
- **storageLocationIdN** | **[]int32** | Storage location (ID) | 
+ **storageLocationId** | **[]string** |  | 
+ **storageLocationIdN** | **[]string** |  | 
  **storageSiteId** | **[]int32** | Storage site (ID) | 
  **storageSiteIdN** | **[]int32** | Storage site (ID) | 
  **supplier** | **string** | Supplier (name) | 
@@ -10846,8 +10918,8 @@ Name | Type | Description  | Notes
  **supplierIdN** | **[]int32** | Supplier (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantAny** | **[]string** |  | 
@@ -11291,7 +11363,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAuditFlowpageAssignmentsCreate
 
-> AuditFlowPageAssignment PluginsInventoryAuditFlowpageAssignmentsCreate(ctx).AuditFlowPageAssignmentRequest(auditFlowPageAssignmentRequest).Execute()
+> AuditFlowPageAssignment PluginsInventoryAuditFlowpageAssignmentsCreate(ctx).PluginsInventoryAuditFlowpageAssignmentsCreateRequest(pluginsInventoryAuditFlowpageAssignmentsCreateRequest).Execute()
 
 
 
@@ -11310,11 +11382,11 @@ import (
 )
 
 func main() {
-	auditFlowPageAssignmentRequest := *openapiclient.NewAuditFlowPageAssignmentRequest(openapiclient.AuditFlowPageAssignmentRequest_flow{BriefAuditFlowRequest: openapiclient.NewBriefAuditFlowRequest("Name_example")}, openapiclient.AuditFlowPageAssignmentRequest_page{BriefAuditFlowPageRequest: openapiclient.NewBriefAuditFlowPageRequest("Name_example")}) // AuditFlowPageAssignmentRequest | 
+	pluginsInventoryAuditFlowpageAssignmentsCreateRequest := openapiclient.plugins_inventory_audit_flowpage_assignments_create_request{AuditFlowPageAssignmentRequest: openapiclient.NewAuditFlowPageAssignmentRequest(openapiclient.AuditFlowPageAssignmentRequest_flow{BriefAuditFlowRequest: openapiclient.NewBriefAuditFlowRequest("Name_example")}, openapiclient.AuditFlowPageAssignmentRequest_page{BriefAuditFlowPageRequest: openapiclient.NewBriefAuditFlowPageRequest("Name_example")})} // PluginsInventoryAuditFlowpageAssignmentsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowpageAssignmentsCreate(context.Background()).AuditFlowPageAssignmentRequest(auditFlowPageAssignmentRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowpageAssignmentsCreate(context.Background()).PluginsInventoryAuditFlowpageAssignmentsCreateRequest(pluginsInventoryAuditFlowpageAssignmentsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAuditFlowpageAssignmentsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -11335,7 +11407,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAuditFlowp
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **auditFlowPageAssignmentRequest** | [**AuditFlowPageAssignmentRequest**](AuditFlowPageAssignmentRequest.md) |  | 
+ **pluginsInventoryAuditFlowpageAssignmentsCreateRequest** | [**PluginsInventoryAuditFlowpageAssignmentsCreateRequest**](PluginsInventoryAuditFlowpageAssignmentsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -11905,7 +11977,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAuditFlowpagesCreate
 
-> AuditFlowPage PluginsInventoryAuditFlowpagesCreate(ctx).AuditFlowPageRequest(auditFlowPageRequest).Execute()
+> AuditFlowPage PluginsInventoryAuditFlowpagesCreate(ctx).PluginsInventoryAuditFlowpagesCreateRequest(pluginsInventoryAuditFlowpagesCreateRequest).Execute()
 
 
 
@@ -11924,11 +11996,11 @@ import (
 )
 
 func main() {
-	auditFlowPageRequest := *openapiclient.NewAuditFlowPageRequest("Name_example", "ObjectType_example") // AuditFlowPageRequest | 
+	pluginsInventoryAuditFlowpagesCreateRequest := openapiclient.plugins_inventory_audit_flowpages_create_request{AuditFlowPageRequest: openapiclient.NewAuditFlowPageRequest("Name_example", "ObjectType_example")} // PluginsInventoryAuditFlowpagesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowpagesCreate(context.Background()).AuditFlowPageRequest(auditFlowPageRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowpagesCreate(context.Background()).PluginsInventoryAuditFlowpagesCreateRequest(pluginsInventoryAuditFlowpagesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAuditFlowpagesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -11949,7 +12021,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAuditFlowp
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **auditFlowPageRequest** | [**AuditFlowPageRequest**](AuditFlowPageRequest.md) |  | 
+ **pluginsInventoryAuditFlowpagesCreateRequest** | [**PluginsInventoryAuditFlowpagesCreateRequest**](PluginsInventoryAuditFlowpagesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -12519,7 +12591,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAuditFlowsCreate
 
-> AuditFlow PluginsInventoryAuditFlowsCreate(ctx).AuditFlowRequest(auditFlowRequest).Execute()
+> AuditFlow PluginsInventoryAuditFlowsCreate(ctx).PluginsInventoryAuditFlowsCreateRequest(pluginsInventoryAuditFlowsCreateRequest).Execute()
 
 
 
@@ -12538,11 +12610,11 @@ import (
 )
 
 func main() {
-	auditFlowRequest := *openapiclient.NewAuditFlowRequest("Name_example", "ObjectType_example") // AuditFlowRequest | 
+	pluginsInventoryAuditFlowsCreateRequest := openapiclient.plugins_inventory_audit_flows_create_request{AuditFlowRequest: openapiclient.NewAuditFlowRequest("Name_example", "ObjectType_example")} // PluginsInventoryAuditFlowsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowsCreate(context.Background()).AuditFlowRequest(auditFlowRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditFlowsCreate(context.Background()).PluginsInventoryAuditFlowsCreateRequest(pluginsInventoryAuditFlowsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAuditFlowsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -12563,7 +12635,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAuditFlows
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **auditFlowRequest** | [**AuditFlowRequest**](AuditFlowRequest.md) |  | 
+ **pluginsInventoryAuditFlowsCreateRequest** | [**PluginsInventoryAuditFlowsCreateRequest**](PluginsInventoryAuditFlowsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13133,7 +13205,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAuditTrailSourcesCreate
 
-> AuditTrailSource PluginsInventoryAuditTrailSourcesCreate(ctx).AuditTrailSourceRequest(auditTrailSourceRequest).Execute()
+> AuditTrailSource PluginsInventoryAuditTrailSourcesCreate(ctx).PluginsInventoryAuditTrailSourcesCreateRequest(pluginsInventoryAuditTrailSourcesCreateRequest).Execute()
 
 
 
@@ -13152,11 +13224,11 @@ import (
 )
 
 func main() {
-	auditTrailSourceRequest := *openapiclient.NewAuditTrailSourceRequest("Name_example", "Slug_example") // AuditTrailSourceRequest | 
+	pluginsInventoryAuditTrailSourcesCreateRequest := openapiclient.plugins_inventory_audit_trail_sources_create_request{AuditTrailSourceRequest: openapiclient.NewAuditTrailSourceRequest("Name_example", "Slug_example")} // PluginsInventoryAuditTrailSourcesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditTrailSourcesCreate(context.Background()).AuditTrailSourceRequest(auditTrailSourceRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditTrailSourcesCreate(context.Background()).PluginsInventoryAuditTrailSourcesCreateRequest(pluginsInventoryAuditTrailSourcesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAuditTrailSourcesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -13177,7 +13249,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAuditTrail
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **auditTrailSourceRequest** | [**AuditTrailSourceRequest**](AuditTrailSourceRequest.md) |  | 
+ **pluginsInventoryAuditTrailSourcesCreateRequest** | [**PluginsInventoryAuditTrailSourcesCreateRequest**](PluginsInventoryAuditTrailSourcesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -13747,7 +13819,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryAuditTrailsCreate
 
-> AuditTrail PluginsInventoryAuditTrailsCreate(ctx).AuditTrailRequest(auditTrailRequest).Execute()
+> AuditTrail PluginsInventoryAuditTrailsCreate(ctx).PluginsInventoryAuditTrailsCreateRequest(pluginsInventoryAuditTrailsCreateRequest).Execute()
 
 
 
@@ -13766,11 +13838,11 @@ import (
 )
 
 func main() {
-	auditTrailRequest := *openapiclient.NewAuditTrailRequest("ObjectType_example", int64(123)) // AuditTrailRequest | 
+	pluginsInventoryAuditTrailsCreateRequest := openapiclient.plugins_inventory_audit_trails_create_request{AuditTrailRequest: openapiclient.NewAuditTrailRequest("ObjectType_example", int64(123))} // PluginsInventoryAuditTrailsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditTrailsCreate(context.Background()).AuditTrailRequest(auditTrailRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryAuditTrailsCreate(context.Background()).PluginsInventoryAuditTrailsCreateRequest(pluginsInventoryAuditTrailsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryAuditTrailsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -13791,7 +13863,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryAuditTrail
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **auditTrailRequest** | [**AuditTrailRequest**](AuditTrailRequest.md) |  | 
+ **pluginsInventoryAuditTrailsCreateRequest** | [**PluginsInventoryAuditTrailsCreateRequest**](PluginsInventoryAuditTrailsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -14361,7 +14433,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryDcimDevicesCreate
 
-> DeviceWithConfigContext PluginsInventoryDcimDevicesCreate(ctx).WritableDeviceWithConfigContextRequest(writableDeviceWithConfigContextRequest).Execute()
+> DeviceWithConfigContext PluginsInventoryDcimDevicesCreate(ctx).DcimDevicesCreateRequest(dcimDevicesCreateRequest).Execute()
 
 
 
@@ -14380,11 +14452,11 @@ import (
 )
 
 func main() {
-	writableDeviceWithConfigContextRequest := *openapiclient.NewWritableDeviceWithConfigContextRequest(openapiclient.DeviceBayTemplateRequest_device_type{BriefDeviceTypeRequest: openapiclient.NewBriefDeviceTypeRequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Model_example", "Slug_example")}, openapiclient.DeviceWithConfigContextRequest_role{BriefDeviceRoleRequest: openapiclient.NewBriefDeviceRoleRequest("Name_example", "Slug_example")}, openapiclient.DeviceWithConfigContextRequest_site{BriefSiteRequest: openapiclient.NewBriefSiteRequest("Name_example", "Slug_example")}) // WritableDeviceWithConfigContextRequest | 
+	dcimDevicesCreateRequest := openapiclient.dcim_devices_create_request{WritableDeviceWithConfigContextRequest: openapiclient.NewWritableDeviceWithConfigContextRequest(openapiclient.DeviceBayTemplateRequest_device_type{BriefDeviceTypeRequest: openapiclient.NewBriefDeviceTypeRequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Model_example", "Slug_example")}, openapiclient.DeviceWithConfigContextRequest_role{BriefDeviceRoleRequest: openapiclient.NewBriefDeviceRoleRequest("Name_example", "Slug_example")}, openapiclient.DeviceWithConfigContextRequest_site{BriefSiteRequest: openapiclient.NewBriefSiteRequest("Name_example", "Slug_example")})} // DcimDevicesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimDevicesCreate(context.Background()).WritableDeviceWithConfigContextRequest(writableDeviceWithConfigContextRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimDevicesCreate(context.Background()).DcimDevicesCreateRequest(dcimDevicesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryDcimDevicesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -14405,7 +14477,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryDcimDevice
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableDeviceWithConfigContextRequest** | [**WritableDeviceWithConfigContextRequest**](WritableDeviceWithConfigContextRequest.md) |  | 
+ **dcimDevicesCreateRequest** | [**DcimDevicesCreateRequest**](DcimDevicesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -14703,10 +14775,10 @@ func main() {
 	parentDeviceId := []int32{int32(123)} // []int32 | Parent Device (ID) (optional)
 	parentDeviceIdN := []int32{int32(123)} // []int32 | Parent Device (ID) (optional)
 	passThroughPorts := true // bool | Has pass-through ports (optional)
-	platform := []string{"Inner_example"} // []string | Platform (slug) (optional)
-	platformN := []string{"Inner_example"} // []string | Platform (slug) (optional)
-	platformId := []*int32{int32(123)} // []*int32 | Platform (ID) (optional)
-	platformIdN := []*int32{int32(123)} // []*int32 | Platform (ID) (optional)
+	platform := []string{"Inner_example"} // []string |  (optional)
+	platformN := []string{"Inner_example"} // []string |  (optional)
+	platformId := []string{"Inner_example"} // []string |  (optional)
+	platformIdN := []string{"Inner_example"} // []string |  (optional)
 	position := []float64{float64(123)} // []float64 |  (optional)
 	positionEmpty := true // bool |  (optional)
 	positionGt := []float64{float64(123)} // []float64 |  (optional)
@@ -14792,8 +14864,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -15032,10 +15104,10 @@ Name | Type | Description  | Notes
  **parentDeviceId** | **[]int32** | Parent Device (ID) | 
  **parentDeviceIdN** | **[]int32** | Parent Device (ID) | 
  **passThroughPorts** | **bool** | Has pass-through ports | 
- **platform** | **[]string** | Platform (slug) | 
- **platformN** | **[]string** | Platform (slug) | 
- **platformId** | **[]int32** | Platform (ID) | 
- **platformIdN** | **[]int32** | Platform (ID) | 
+ **platform** | **[]string** |  | 
+ **platformN** | **[]string** |  | 
+ **platformId** | **[]string** |  | 
+ **platformIdN** | **[]string** |  | 
  **position** | **[]float64** |  | 
  **positionEmpty** | **bool** |  | 
  **positionGt** | **[]float64** |  | 
@@ -15121,8 +15193,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -15654,7 +15726,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryDcimInventoryItemsCreate
 
-> InventoryItem PluginsInventoryDcimInventoryItemsCreate(ctx).WritableInventoryItemRequest(writableInventoryItemRequest).Execute()
+> InventoryItem PluginsInventoryDcimInventoryItemsCreate(ctx).DcimInventoryItemsCreateRequest(dcimInventoryItemsCreateRequest).Execute()
 
 
 
@@ -15673,11 +15745,11 @@ import (
 )
 
 func main() {
-	writableInventoryItemRequest := *openapiclient.NewWritableInventoryItemRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example") // WritableInventoryItemRequest | 
+	dcimInventoryItemsCreateRequest := openapiclient.dcim_inventory_items_create_request{WritableInventoryItemRequest: openapiclient.NewWritableInventoryItemRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")} // DcimInventoryItemsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimInventoryItemsCreate(context.Background()).WritableInventoryItemRequest(writableInventoryItemRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimInventoryItemsCreate(context.Background()).DcimInventoryItemsCreateRequest(dcimInventoryItemsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryDcimInventoryItemsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -15698,7 +15770,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryDcimInvent
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableInventoryItemRequest** | [**WritableInventoryItemRequest**](WritableInventoryItemRequest.md) |  | 
+ **dcimInventoryItemsCreateRequest** | [**DcimInventoryItemsCreateRequest**](DcimInventoryItemsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -15788,7 +15860,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryDcimInventoryItemsList
 
-> PaginatedInventoryItemList PluginsInventoryDcimInventoryItemsList(ctx).AssetTag(assetTag).AssetTagEmpty(assetTagEmpty).AssetTagIc(assetTagIc).AssetTagIe(assetTagIe).AssetTagIew(assetTagIew).AssetTagIregex(assetTagIregex).AssetTagIsw(assetTagIsw).AssetTagN(assetTagN).AssetTagNic(assetTagNic).AssetTagNie(assetTagNie).AssetTagNiew(assetTagNiew).AssetTagNisw(assetTagNisw).AssetTagRegex(assetTagRegex).ComponentId(componentId).ComponentIdEmpty(componentIdEmpty).ComponentIdGt(componentIdGt).ComponentIdGte(componentIdGte).ComponentIdLt(componentIdLt).ComponentIdLte(componentIdLte).ComponentIdN(componentIdN).ComponentType(componentType).ComponentTypeN(componentTypeN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceStatus(deviceStatus).DeviceStatusEmpty(deviceStatusEmpty).DeviceStatusIc(deviceStatusIc).DeviceStatusIe(deviceStatusIe).DeviceStatusIew(deviceStatusIew).DeviceStatusIregex(deviceStatusIregex).DeviceStatusIsw(deviceStatusIsw).DeviceStatusN(deviceStatusN).DeviceStatusNic(deviceStatusNic).DeviceStatusNie(deviceStatusNie).DeviceStatusNiew(deviceStatusNiew).DeviceStatusNisw(deviceStatusNisw).DeviceStatusRegex(deviceStatusRegex).DeviceType(deviceType).DeviceTypeN(deviceTypeN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Discovered(discovered).HasAssetAssigned(hasAssetAssigned).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Label(label).LabelEmpty(labelEmpty).LabelIc(labelIc).LabelIe(labelIe).LabelIew(labelIew).LabelIregex(labelIregex).LabelIsw(labelIsw).LabelN(labelN).LabelNic(labelNic).LabelNie(labelNie).LabelNiew(labelNiew).LabelNisw(labelNisw).LabelRegex(labelRegex).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).ParentId(parentId).ParentIdN(parentIdN).PartId(partId).PartIdEmpty(partIdEmpty).PartIdIc(partIdIc).PartIdIe(partIdIe).PartIdIew(partIdIew).PartIdIregex(partIdIregex).PartIdIsw(partIdIsw).PartIdN(partIdN).PartIdNic(partIdNic).PartIdNie(partIdNie).PartIdNiew(partIdNiew).PartIdNisw(partIdNisw).PartIdRegex(partIdRegex).Q(q).Rack(rack).RackN(rackN).RackId(rackId).RackIdN(rackIdN).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Role(role).RoleN(roleN).RoleId(roleId).RoleIdN(roleIdN).Serial(serial).SerialEmpty(serialEmpty).SerialIc(serialIc).SerialIe(serialIe).SerialIew(serialIew).SerialIregex(serialIregex).SerialIsw(serialIsw).SerialN(serialN).SerialNic(serialNic).SerialNie(serialNie).SerialNiew(serialNiew).SerialNisw(serialNisw).SerialRegex(serialRegex).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).VirtualChassis(virtualChassis).VirtualChassisN(virtualChassisN).VirtualChassisId(virtualChassisId).VirtualChassisIdN(virtualChassisIdN).Execute()
+> PaginatedInventoryItemList PluginsInventoryDcimInventoryItemsList(ctx).AssetTag(assetTag).AssetTagEmpty(assetTagEmpty).AssetTagIc(assetTagIc).AssetTagIe(assetTagIe).AssetTagIew(assetTagIew).AssetTagIregex(assetTagIregex).AssetTagIsw(assetTagIsw).AssetTagN(assetTagN).AssetTagNic(assetTagNic).AssetTagNie(assetTagNie).AssetTagNiew(assetTagNiew).AssetTagNisw(assetTagNisw).AssetTagRegex(assetTagRegex).ComponentId(componentId).ComponentIdEmpty(componentIdEmpty).ComponentIdGt(componentIdGt).ComponentIdGte(componentIdGte).ComponentIdLt(componentIdLt).ComponentIdLte(componentIdLte).ComponentIdN(componentIdN).ComponentType(componentType).ComponentTypeN(componentTypeN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceStatus(deviceStatus).DeviceStatusEmpty(deviceStatusEmpty).DeviceStatusIc(deviceStatusIc).DeviceStatusIe(deviceStatusIe).DeviceStatusIew(deviceStatusIew).DeviceStatusIregex(deviceStatusIregex).DeviceStatusIsw(deviceStatusIsw).DeviceStatusN(deviceStatusN).DeviceStatusNic(deviceStatusNic).DeviceStatusNie(deviceStatusNie).DeviceStatusNiew(deviceStatusNiew).DeviceStatusNisw(deviceStatusNisw).DeviceStatusRegex(deviceStatusRegex).DeviceType(deviceType).DeviceTypeN(deviceTypeN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Discovered(discovered).HasAssetAssigned(hasAssetAssigned).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Label(label).LabelEmpty(labelEmpty).LabelIc(labelIc).LabelIe(labelIe).LabelIew(labelIew).LabelIregex(labelIregex).LabelIsw(labelIsw).LabelN(labelN).LabelNic(labelNic).LabelNie(labelNie).LabelNiew(labelNiew).LabelNisw(labelNisw).LabelRegex(labelRegex).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).ParentId(parentId).ParentIdN(parentIdN).PartId(partId).PartIdEmpty(partIdEmpty).PartIdIc(partIdIc).PartIdIe(partIdIe).PartIdIew(partIdIew).PartIdIregex(partIdIregex).PartIdIsw(partIdIsw).PartIdN(partIdN).PartIdNic(partIdNic).PartIdNie(partIdNie).PartIdNiew(partIdNiew).PartIdNisw(partIdNisw).PartIdRegex(partIdRegex).Q(q).Rack(rack).RackN(rackN).RackId(rackId).RackIdN(rackIdN).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Role(role).RoleN(roleN).RoleId(roleId).RoleIdN(roleIdN).Serial(serial).SerialEmpty(serialEmpty).SerialIc(serialIc).SerialIe(serialIe).SerialIew(serialIew).SerialIregex(serialIregex).SerialIsw(serialIsw).SerialN(serialN).SerialNic(serialNic).SerialNie(serialNie).SerialNiew(serialNiew).SerialNisw(serialNisw).SerialRegex(serialRegex).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).VirtualChassis(virtualChassis).VirtualChassisN(virtualChassisN).VirtualChassisId(virtualChassisId).VirtualChassisIdN(virtualChassisIdN).Execute()
 
 
 
@@ -15851,8 +15923,8 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	device := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceN := []*string{"Inner_example"} // []*string | Device (name) (optional)
+	device := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (name) (optional)
 	deviceId := []int32{int32(123)} // []int32 | Device (ID) (optional)
 	deviceIdN := []int32{int32(123)} // []int32 | Device (ID) (optional)
 	deviceRole := []string{"Inner_example"} // []string | Device role (slug) (optional)
@@ -15994,8 +16066,12 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
+	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
+	tenantId := []int32{int32(123)} // []int32 | Tenant (ID) (optional)
+	tenantIdN := []int32{int32(123)} // []int32 | Tenant (ID) (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualChassis := []string{"Inner_example"} // []string | Virtual Chassis (optional)
 	virtualChassisN := []string{"Inner_example"} // []string | Virtual Chassis (optional)
@@ -16004,7 +16080,7 @@ func main() {
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimInventoryItemsList(context.Background()).AssetTag(assetTag).AssetTagEmpty(assetTagEmpty).AssetTagIc(assetTagIc).AssetTagIe(assetTagIe).AssetTagIew(assetTagIew).AssetTagIregex(assetTagIregex).AssetTagIsw(assetTagIsw).AssetTagN(assetTagN).AssetTagNic(assetTagNic).AssetTagNie(assetTagNie).AssetTagNiew(assetTagNiew).AssetTagNisw(assetTagNisw).AssetTagRegex(assetTagRegex).ComponentId(componentId).ComponentIdEmpty(componentIdEmpty).ComponentIdGt(componentIdGt).ComponentIdGte(componentIdGte).ComponentIdLt(componentIdLt).ComponentIdLte(componentIdLte).ComponentIdN(componentIdN).ComponentType(componentType).ComponentTypeN(componentTypeN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceStatus(deviceStatus).DeviceStatusEmpty(deviceStatusEmpty).DeviceStatusIc(deviceStatusIc).DeviceStatusIe(deviceStatusIe).DeviceStatusIew(deviceStatusIew).DeviceStatusIregex(deviceStatusIregex).DeviceStatusIsw(deviceStatusIsw).DeviceStatusN(deviceStatusN).DeviceStatusNic(deviceStatusNic).DeviceStatusNie(deviceStatusNie).DeviceStatusNiew(deviceStatusNiew).DeviceStatusNisw(deviceStatusNisw).DeviceStatusRegex(deviceStatusRegex).DeviceType(deviceType).DeviceTypeN(deviceTypeN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Discovered(discovered).HasAssetAssigned(hasAssetAssigned).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Label(label).LabelEmpty(labelEmpty).LabelIc(labelIc).LabelIe(labelIe).LabelIew(labelIew).LabelIregex(labelIregex).LabelIsw(labelIsw).LabelN(labelN).LabelNic(labelNic).LabelNie(labelNie).LabelNiew(labelNiew).LabelNisw(labelNisw).LabelRegex(labelRegex).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).ParentId(parentId).ParentIdN(parentIdN).PartId(partId).PartIdEmpty(partIdEmpty).PartIdIc(partIdIc).PartIdIe(partIdIe).PartIdIew(partIdIew).PartIdIregex(partIdIregex).PartIdIsw(partIdIsw).PartIdN(partIdN).PartIdNic(partIdNic).PartIdNie(partIdNie).PartIdNiew(partIdNiew).PartIdNisw(partIdNisw).PartIdRegex(partIdRegex).Q(q).Rack(rack).RackN(rackN).RackId(rackId).RackIdN(rackIdN).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Role(role).RoleN(roleN).RoleId(roleId).RoleIdN(roleIdN).Serial(serial).SerialEmpty(serialEmpty).SerialIc(serialIc).SerialIe(serialIe).SerialIew(serialIew).SerialIregex(serialIregex).SerialIsw(serialIsw).SerialN(serialN).SerialNic(serialNic).SerialNie(serialNie).SerialNiew(serialNiew).SerialNisw(serialNisw).SerialRegex(serialRegex).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).VirtualChassis(virtualChassis).VirtualChassisN(virtualChassisN).VirtualChassisId(virtualChassisId).VirtualChassisIdN(virtualChassisIdN).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimInventoryItemsList(context.Background()).AssetTag(assetTag).AssetTagEmpty(assetTagEmpty).AssetTagIc(assetTagIc).AssetTagIe(assetTagIe).AssetTagIew(assetTagIew).AssetTagIregex(assetTagIregex).AssetTagIsw(assetTagIsw).AssetTagN(assetTagN).AssetTagNic(assetTagNic).AssetTagNie(assetTagNie).AssetTagNiew(assetTagNiew).AssetTagNisw(assetTagNisw).AssetTagRegex(assetTagRegex).ComponentId(componentId).ComponentIdEmpty(componentIdEmpty).ComponentIdGt(componentIdGt).ComponentIdGte(componentIdGte).ComponentIdLt(componentIdLt).ComponentIdLte(componentIdLte).ComponentIdN(componentIdN).ComponentType(componentType).ComponentTypeN(componentTypeN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Description(description).DescriptionEmpty(descriptionEmpty).DescriptionIc(descriptionIc).DescriptionIe(descriptionIe).DescriptionIew(descriptionIew).DescriptionIregex(descriptionIregex).DescriptionIsw(descriptionIsw).DescriptionN(descriptionN).DescriptionNic(descriptionNic).DescriptionNie(descriptionNie).DescriptionNiew(descriptionNiew).DescriptionNisw(descriptionNisw).DescriptionRegex(descriptionRegex).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceRole(deviceRole).DeviceRoleN(deviceRoleN).DeviceRoleId(deviceRoleId).DeviceRoleIdN(deviceRoleIdN).DeviceStatus(deviceStatus).DeviceStatusEmpty(deviceStatusEmpty).DeviceStatusIc(deviceStatusIc).DeviceStatusIe(deviceStatusIe).DeviceStatusIew(deviceStatusIew).DeviceStatusIregex(deviceStatusIregex).DeviceStatusIsw(deviceStatusIsw).DeviceStatusN(deviceStatusN).DeviceStatusNic(deviceStatusNic).DeviceStatusNie(deviceStatusNie).DeviceStatusNiew(deviceStatusNiew).DeviceStatusNisw(deviceStatusNisw).DeviceStatusRegex(deviceStatusRegex).DeviceType(deviceType).DeviceTypeN(deviceTypeN).DeviceTypeId(deviceTypeId).DeviceTypeIdN(deviceTypeIdN).Discovered(discovered).HasAssetAssigned(hasAssetAssigned).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).Label(label).LabelEmpty(labelEmpty).LabelIc(labelIc).LabelIe(labelIe).LabelIew(labelIew).LabelIregex(labelIregex).LabelIsw(labelIsw).LabelN(labelN).LabelNic(labelNic).LabelNie(labelNie).LabelNiew(labelNiew).LabelNisw(labelNisw).LabelRegex(labelRegex).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Location(location).LocationN(locationN).LocationId(locationId).LocationIdN(locationIdN).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).ParentId(parentId).ParentIdN(parentIdN).PartId(partId).PartIdEmpty(partIdEmpty).PartIdIc(partIdIc).PartIdIe(partIdIe).PartIdIew(partIdIew).PartIdIregex(partIdIregex).PartIdIsw(partIdIsw).PartIdN(partIdN).PartIdNic(partIdNic).PartIdNie(partIdNie).PartIdNiew(partIdNiew).PartIdNisw(partIdNisw).PartIdRegex(partIdRegex).Q(q).Rack(rack).RackN(rackN).RackId(rackId).RackIdN(rackIdN).Region(region).RegionN(regionN).RegionId(regionId).RegionIdN(regionIdN).Role(role).RoleN(roleN).RoleId(roleId).RoleIdN(roleIdN).Serial(serial).SerialEmpty(serialEmpty).SerialIc(serialIc).SerialIe(serialIe).SerialIew(serialIew).SerialIregex(serialIregex).SerialIsw(serialIsw).SerialN(serialN).SerialNic(serialNic).SerialNie(serialNie).SerialNiew(serialNiew).SerialNisw(serialNisw).SerialRegex(serialRegex).Site(site).SiteN(siteN).SiteGroup(siteGroup).SiteGroupN(siteGroupN).SiteGroupId(siteGroupId).SiteGroupIdN(siteGroupIdN).SiteId(siteId).SiteIdN(siteIdN).Status(status).StatusEmpty(statusEmpty).StatusIc(statusIc).StatusIe(statusIe).StatusIew(statusIew).StatusIregex(statusIregex).StatusIsw(statusIsw).StatusN(statusN).StatusNic(statusNic).StatusNie(statusNie).StatusNiew(statusNiew).StatusNisw(statusNisw).StatusRegex(statusRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).Tenant(tenant).TenantN(tenantN).TenantId(tenantId).TenantIdN(tenantIdN).UpdatedByRequest(updatedByRequest).VirtualChassis(virtualChassis).VirtualChassisN(virtualChassisN).VirtualChassisId(virtualChassisId).VirtualChassisIdN(virtualChassisIdN).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryDcimInventoryItemsList``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -16211,8 +16287,12 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **tenant** | **[]string** | Tenant (slug) | 
+ **tenantN** | **[]string** | Tenant (slug) | 
+ **tenantId** | **[]int32** | Tenant (ID) | 
+ **tenantIdN** | **[]int32** | Tenant (ID) | 
  **updatedByRequest** | **string** |  | 
  **virtualChassis** | **[]string** | Virtual Chassis | 
  **virtualChassisN** | **[]string** | Virtual Chassis | 
@@ -16649,7 +16729,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryDcimModulesCreate
 
-> Module PluginsInventoryDcimModulesCreate(ctx).WritableModuleRequest(writableModuleRequest).Execute()
+> Module PluginsInventoryDcimModulesCreate(ctx).DcimModulesCreateRequest(dcimModulesCreateRequest).Execute()
 
 
 
@@ -16668,11 +16748,11 @@ import (
 )
 
 func main() {
-	writableModuleRequest := *openapiclient.NewWritableModuleRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, int32(123), openapiclient.ModuleRequest_module_type{BriefModuleTypeRequest: openapiclient.NewBriefModuleTypeRequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Model_example")}) // WritableModuleRequest | 
+	dcimModulesCreateRequest := openapiclient.dcim_modules_create_request{WritableModuleRequest: openapiclient.NewWritableModuleRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, int32(123), openapiclient.ModuleRequest_module_type{BriefModuleTypeRequest: openapiclient.NewBriefModuleTypeRequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Model_example")})} // DcimModulesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimModulesCreate(context.Background()).WritableModuleRequest(writableModuleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDcimModulesCreate(context.Background()).DcimModulesCreateRequest(dcimModulesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryDcimModulesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -16693,7 +16773,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryDcimModule
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableModuleRequest** | [**WritableModuleRequest**](WritableModuleRequest.md) |  | 
+ **dcimModulesCreateRequest** | [**DcimModulesCreateRequest**](DcimModulesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -16837,8 +16917,8 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	device := []*string{"Inner_example"} // []*string | Device (name) (optional)
-	deviceN := []*string{"Inner_example"} // []*string | Device (name) (optional)
+	device := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (name) (optional)
 	deviceId := []int32{int32(123)} // []int32 | Device (ID) (optional)
 	deviceIdN := []int32{int32(123)} // []int32 | Device (ID) (optional)
 	hasAssetAssigned := true // bool | Has an asset assigned (optional)
@@ -16919,8 +16999,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -17062,8 +17142,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -17496,7 +17576,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryDeliveriesCreate
 
-> Delivery PluginsInventoryDeliveriesCreate(ctx).DeliveryRequest(deliveryRequest).Execute()
+> Delivery PluginsInventoryDeliveriesCreate(ctx).PluginsInventoryDeliveriesCreateRequest(pluginsInventoryDeliveriesCreateRequest).Execute()
 
 
 
@@ -17515,11 +17595,11 @@ import (
 )
 
 func main() {
-	deliveryRequest := *openapiclient.NewDeliveryRequest(openapiclient.DeliveryRequest_purchase{BriefPurchaseRequest: openapiclient.NewBriefPurchaseRequest(openapiclient.BriefPurchaseRequest_supplier{BriefSupplierRequest: openapiclient.NewBriefSupplierRequest("Name_example", "Slug_example")}, "Name_example", openapiclient.BriefPurchase_status("open"))}, "Name_example") // DeliveryRequest | 
+	pluginsInventoryDeliveriesCreateRequest := openapiclient.plugins_inventory_deliveries_create_request{DeliveryRequest: openapiclient.NewDeliveryRequest(openapiclient.DeliveryRequest_purchase{BriefPurchaseRequest: openapiclient.NewBriefPurchaseRequest(openapiclient.BriefPurchaseRequest_supplier{BriefSupplierRequest: openapiclient.NewBriefSupplierRequest("Name_example", "Slug_example")}, "Name_example", openapiclient.BriefPurchase_status("open"))}, "Name_example")} // PluginsInventoryDeliveriesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDeliveriesCreate(context.Background()).DeliveryRequest(deliveryRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryDeliveriesCreate(context.Background()).PluginsInventoryDeliveriesCreateRequest(pluginsInventoryDeliveriesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryDeliveriesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -17540,7 +17620,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryDeliveries
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **deliveryRequest** | [**DeliveryRequest**](DeliveryRequest.md) |  | 
+ **pluginsInventoryDeliveriesCreateRequest** | [**PluginsInventoryDeliveriesCreateRequest**](PluginsInventoryDeliveriesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -17719,8 +17799,8 @@ func main() {
 	supplierIdN := []int32{int32(123)} // []int32 | Supplier (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -17815,8 +17895,8 @@ Name | Type | Description  | Notes
  **supplierIdN** | **[]int32** | Supplier (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -18249,7 +18329,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryInventoryItemGroupsCreate
 
-> InventoryItemGroup PluginsInventoryInventoryItemGroupsCreate(ctx).WritableInventoryItemGroupRequest(writableInventoryItemGroupRequest).Execute()
+> InventoryItemGroup PluginsInventoryInventoryItemGroupsCreate(ctx).PluginsInventoryInventoryItemGroupsCreateRequest(pluginsInventoryInventoryItemGroupsCreateRequest).Execute()
 
 
 
@@ -18268,11 +18348,11 @@ import (
 )
 
 func main() {
-	writableInventoryItemGroupRequest := *openapiclient.NewWritableInventoryItemGroupRequest("Name_example") // WritableInventoryItemGroupRequest | 
+	pluginsInventoryInventoryItemGroupsCreateRequest := openapiclient.plugins_inventory_inventory_item_groups_create_request{WritableInventoryItemGroupRequest: openapiclient.NewWritableInventoryItemGroupRequest("Name_example")} // PluginsInventoryInventoryItemGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryInventoryItemGroupsCreate(context.Background()).WritableInventoryItemGroupRequest(writableInventoryItemGroupRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryInventoryItemGroupsCreate(context.Background()).PluginsInventoryInventoryItemGroupsCreateRequest(pluginsInventoryInventoryItemGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryInventoryItemGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -18293,7 +18373,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryInventoryI
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableInventoryItemGroupRequest** | [**WritableInventoryItemGroupRequest**](WritableInventoryItemGroupRequest.md) |  | 
+ **pluginsInventoryInventoryItemGroupsCreateRequest** | [**PluginsInventoryInventoryItemGroupsCreateRequest**](PluginsInventoryInventoryItemGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -18462,8 +18542,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -18548,8 +18628,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -18982,7 +19062,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryInventoryItemTypesCreate
 
-> InventoryItemType PluginsInventoryInventoryItemTypesCreate(ctx).InventoryItemTypeRequest(inventoryItemTypeRequest).Execute()
+> InventoryItemType PluginsInventoryInventoryItemTypesCreate(ctx).PluginsInventoryInventoryItemTypesCreateRequest(pluginsInventoryInventoryItemTypesCreateRequest).Execute()
 
 
 
@@ -19001,11 +19081,11 @@ import (
 )
 
 func main() {
-	inventoryItemTypeRequest := *openapiclient.NewInventoryItemTypeRequest("Model_example", "Slug_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}) // InventoryItemTypeRequest | 
+	pluginsInventoryInventoryItemTypesCreateRequest := openapiclient.plugins_inventory_inventory_item_types_create_request{InventoryItemTypeRequest: openapiclient.NewInventoryItemTypeRequest("Model_example", "Slug_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")})} // PluginsInventoryInventoryItemTypesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryInventoryItemTypesCreate(context.Background()).InventoryItemTypeRequest(inventoryItemTypeRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryInventoryItemTypesCreate(context.Background()).PluginsInventoryInventoryItemTypesCreateRequest(pluginsInventoryInventoryItemTypesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryInventoryItemTypesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -19026,7 +19106,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryInventoryI
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **inventoryItemTypeRequest** | [**InventoryItemTypeRequest**](InventoryItemTypeRequest.md) |  | 
+ **pluginsInventoryInventoryItemTypesCreateRequest** | [**PluginsInventoryInventoryItemTypesCreateRequest**](PluginsInventoryInventoryItemTypesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -19223,8 +19303,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -19337,8 +19417,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -19771,7 +19851,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventoryPurchasesCreate
 
-> Purchase PluginsInventoryPurchasesCreate(ctx).PurchaseRequest(purchaseRequest).Execute()
+> Purchase PluginsInventoryPurchasesCreate(ctx).PluginsInventoryPurchasesCreateRequest(pluginsInventoryPurchasesCreateRequest).Execute()
 
 
 
@@ -19790,11 +19870,11 @@ import (
 )
 
 func main() {
-	purchaseRequest := *openapiclient.NewPurchaseRequest(openapiclient.BriefPurchaseRequest_supplier{BriefSupplierRequest: openapiclient.NewBriefSupplierRequest("Name_example", "Slug_example")}, "Name_example", openapiclient.BriefPurchase_status("open")) // PurchaseRequest | 
+	pluginsInventoryPurchasesCreateRequest := openapiclient.plugins_inventory_purchases_create_request{PurchaseRequest: openapiclient.NewPurchaseRequest(openapiclient.BriefPurchaseRequest_supplier{BriefSupplierRequest: openapiclient.NewBriefSupplierRequest("Name_example", "Slug_example")}, "Name_example", openapiclient.BriefPurchase_status("open"))} // PluginsInventoryPurchasesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventoryPurchasesCreate(context.Background()).PurchaseRequest(purchaseRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventoryPurchasesCreate(context.Background()).PluginsInventoryPurchasesCreateRequest(pluginsInventoryPurchasesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventoryPurchasesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -19815,7 +19895,7 @@ Other parameters are passed through a pointer to a apiPluginsInventoryPurchasesC
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **purchaseRequest** | [**PurchaseRequest**](PurchaseRequest.md) |  | 
+ **pluginsInventoryPurchasesCreateRequest** | [**PluginsInventoryPurchasesCreateRequest**](PluginsInventoryPurchasesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -19999,8 +20079,8 @@ func main() {
 	supplierIdN := []int32{int32(123)} // []int32 | Supplier (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -20100,8 +20180,8 @@ Name | Type | Description  | Notes
  **supplierIdN** | **[]int32** | Supplier (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -20534,7 +20614,7 @@ Name | Type | Description  | Notes
 
 ## PluginsInventorySuppliersCreate
 
-> Supplier PluginsInventorySuppliersCreate(ctx).SupplierRequest(supplierRequest).Execute()
+> Supplier PluginsInventorySuppliersCreate(ctx).PluginsInventorySuppliersCreateRequest(pluginsInventorySuppliersCreateRequest).Execute()
 
 
 
@@ -20553,11 +20633,11 @@ import (
 )
 
 func main() {
-	supplierRequest := *openapiclient.NewSupplierRequest("Name_example", "Slug_example") // SupplierRequest | 
+	pluginsInventorySuppliersCreateRequest := openapiclient.plugins_inventory_suppliers_create_request{SupplierRequest: openapiclient.NewSupplierRequest("Name_example", "Slug_example")} // PluginsInventorySuppliersCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsInventorySuppliersCreate(context.Background()).SupplierRequest(supplierRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsInventorySuppliersCreate(context.Background()).PluginsInventorySuppliersCreateRequest(pluginsInventorySuppliersCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsInventorySuppliersCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -20578,7 +20658,7 @@ Other parameters are passed through a pointer to a apiPluginsInventorySuppliersC
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **supplierRequest** | [**SupplierRequest**](SupplierRequest.md) |  | 
+ **pluginsInventorySuppliersCreateRequest** | [**PluginsInventorySuppliersCreateRequest**](PluginsInventorySuppliersCreateRequest.md) |  | 
 
 ### Return type
 
@@ -20762,8 +20842,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -20863,8 +20943,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -21084,6 +21164,5679 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**Supplier**](Supplier.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleBulkDestroy
+
+> PluginsLifecycleHardwarelifecycleBulkDestroy(ctx).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	hardwareLifecycleRequest := []openapiclient.HardwareLifecycleRequest{*openapiclient.NewHardwareLifecycleRequest("AssignedObjectType_example", time.Now(), time.Now())} // []HardwareLifecycleRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleBulkDestroy(context.Background()).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **hardwareLifecycleRequest** | [**[]HardwareLifecycleRequest**](HardwareLifecycleRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleBulkPartialUpdate
+
+> []HardwareLifecycle PluginsLifecycleHardwarelifecycleBulkPartialUpdate(ctx).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	hardwareLifecycleRequest := []openapiclient.HardwareLifecycleRequest{*openapiclient.NewHardwareLifecycleRequest("AssignedObjectType_example", time.Now(), time.Now())} // []HardwareLifecycleRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleBulkPartialUpdate(context.Background()).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleBulkPartialUpdate`: []HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **hardwareLifecycleRequest** | [**[]HardwareLifecycleRequest**](HardwareLifecycleRequest.md) |  | 
+
+### Return type
+
+[**[]HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleBulkUpdate
+
+> []HardwareLifecycle PluginsLifecycleHardwarelifecycleBulkUpdate(ctx).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	hardwareLifecycleRequest := []openapiclient.HardwareLifecycleRequest{*openapiclient.NewHardwareLifecycleRequest("AssignedObjectType_example", time.Now(), time.Now())} // []HardwareLifecycleRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleBulkUpdate(context.Background()).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleBulkUpdate`: []HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **hardwareLifecycleRequest** | [**[]HardwareLifecycleRequest**](HardwareLifecycleRequest.md) |  | 
+
+### Return type
+
+[**[]HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleCreate
+
+> HardwareLifecycle PluginsLifecycleHardwarelifecycleCreate(ctx).PluginsLifecycleHardwarelifecycleCreateRequest(pluginsLifecycleHardwarelifecycleCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleHardwarelifecycleCreateRequest := openapiclient.plugins_lifecycle_hardwarelifecycle_create_request{HardwareLifecycleRequest: openapiclient.NewHardwareLifecycleRequest("AssignedObjectType_example", time.Now(), time.Now())} // PluginsLifecycleHardwarelifecycleCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleCreate(context.Background()).PluginsLifecycleHardwarelifecycleCreateRequest(pluginsLifecycleHardwarelifecycleCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleCreate`: HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleHardwarelifecycleCreateRequest** | [**PluginsLifecycleHardwarelifecycleCreateRequest**](PluginsLifecycleHardwarelifecycleCreateRequest.md) |  | 
+
+### Return type
+
+[**HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleDestroy
+
+> PluginsLifecycleHardwarelifecycleDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this hardware lifecycle.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this hardware lifecycle. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleList
+
+> PaginatedHardwareLifecycleList PluginsLifecycleHardwarelifecycleList(ctx).AssignedObjectId(assignedObjectId).AssignedObjectIdEmpty(assignedObjectIdEmpty).AssignedObjectIdGt(assignedObjectIdGt).AssignedObjectIdGte(assignedObjectIdGte).AssignedObjectIdLt(assignedObjectIdLt).AssignedObjectIdLte(assignedObjectIdLte).AssignedObjectIdN(assignedObjectIdN).AssignedObjectTypeId(assignedObjectTypeId).AssignedObjectTypeIdN(assignedObjectTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DeviceType(deviceType).DeviceTypeId(deviceTypeId).EndOfMaintenance(endOfMaintenance).EndOfMaintenanceEmpty(endOfMaintenanceEmpty).EndOfMaintenanceGt(endOfMaintenanceGt).EndOfMaintenanceGte(endOfMaintenanceGte).EndOfMaintenanceLt(endOfMaintenanceLt).EndOfMaintenanceLte(endOfMaintenanceLte).EndOfMaintenanceN(endOfMaintenanceN).EndOfSale(endOfSale).EndOfSaleEmpty(endOfSaleEmpty).EndOfSaleGt(endOfSaleGt).EndOfSaleGte(endOfSaleGte).EndOfSaleLt(endOfSaleLt).EndOfSaleLte(endOfSaleLte).EndOfSaleN(endOfSaleN).EndOfSecurity(endOfSecurity).EndOfSecurityEmpty(endOfSecurityEmpty).EndOfSecurityGt(endOfSecurityGt).EndOfSecurityGte(endOfSecurityGte).EndOfSecurityLt(endOfSecurityLt).EndOfSecurityLte(endOfSecurityLte).EndOfSecurityN(endOfSecurityN).EndOfSupport(endOfSupport).EndOfSupportEmpty(endOfSupportEmpty).EndOfSupportGt(endOfSupportGt).EndOfSupportGte(endOfSupportGte).EndOfSupportLt(endOfSupportLt).EndOfSupportLte(endOfSupportLte).EndOfSupportN(endOfSupportN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).ModuleType(moduleType).ModuleTypeId(moduleTypeId).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	assignedObjectId := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectIdEmpty := true // bool |  (optional)
+	assignedObjectIdGt := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectIdGte := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectIdLt := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectIdLte := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectIdN := []int32{int32(123)} // []int32 |  (optional)
+	assignedObjectTypeId := []*int32{int32(123)} // []*int32 |  (optional)
+	assignedObjectTypeIdN := []*int32{int32(123)} // []*int32 |  (optional)
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	deviceType := []string{"Inner_example"} // []string | Device Type (Model) (optional)
+	deviceTypeId := []int32{int32(123)} // []int32 | Device Type (optional)
+	endOfMaintenance := []string{time.Now()} // []string |  (optional)
+	endOfMaintenanceEmpty := true // bool |  (optional)
+	endOfMaintenanceGt := []string{time.Now()} // []string |  (optional)
+	endOfMaintenanceGte := []string{time.Now()} // []string |  (optional)
+	endOfMaintenanceLt := []string{time.Now()} // []string |  (optional)
+	endOfMaintenanceLte := []string{time.Now()} // []string |  (optional)
+	endOfMaintenanceN := []string{time.Now()} // []string |  (optional)
+	endOfSale := []string{time.Now()} // []string |  (optional)
+	endOfSaleEmpty := true // bool |  (optional)
+	endOfSaleGt := []string{time.Now()} // []string |  (optional)
+	endOfSaleGte := []string{time.Now()} // []string |  (optional)
+	endOfSaleLt := []string{time.Now()} // []string |  (optional)
+	endOfSaleLte := []string{time.Now()} // []string |  (optional)
+	endOfSaleN := []string{time.Now()} // []string |  (optional)
+	endOfSecurity := []string{time.Now()} // []string |  (optional)
+	endOfSecurityEmpty := true // bool |  (optional)
+	endOfSecurityGt := []string{time.Now()} // []string |  (optional)
+	endOfSecurityGte := []string{time.Now()} // []string |  (optional)
+	endOfSecurityLt := []string{time.Now()} // []string |  (optional)
+	endOfSecurityLte := []string{time.Now()} // []string |  (optional)
+	endOfSecurityN := []string{time.Now()} // []string |  (optional)
+	endOfSupport := []string{time.Now()} // []string |  (optional)
+	endOfSupportEmpty := true // bool |  (optional)
+	endOfSupportGt := []string{time.Now()} // []string |  (optional)
+	endOfSupportGte := []string{time.Now()} // []string |  (optional)
+	endOfSupportLt := []string{time.Now()} // []string |  (optional)
+	endOfSupportLte := []string{time.Now()} // []string |  (optional)
+	endOfSupportN := []string{time.Now()} // []string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	moduleType := []string{"Inner_example"} // []string | Module Type (Model) (optional)
+	moduleTypeId := []int32{int32(123)} // []int32 | Module Type (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleList(context.Background()).AssignedObjectId(assignedObjectId).AssignedObjectIdEmpty(assignedObjectIdEmpty).AssignedObjectIdGt(assignedObjectIdGt).AssignedObjectIdGte(assignedObjectIdGte).AssignedObjectIdLt(assignedObjectIdLt).AssignedObjectIdLte(assignedObjectIdLte).AssignedObjectIdN(assignedObjectIdN).AssignedObjectTypeId(assignedObjectTypeId).AssignedObjectTypeIdN(assignedObjectTypeIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).DeviceType(deviceType).DeviceTypeId(deviceTypeId).EndOfMaintenance(endOfMaintenance).EndOfMaintenanceEmpty(endOfMaintenanceEmpty).EndOfMaintenanceGt(endOfMaintenanceGt).EndOfMaintenanceGte(endOfMaintenanceGte).EndOfMaintenanceLt(endOfMaintenanceLt).EndOfMaintenanceLte(endOfMaintenanceLte).EndOfMaintenanceN(endOfMaintenanceN).EndOfSale(endOfSale).EndOfSaleEmpty(endOfSaleEmpty).EndOfSaleGt(endOfSaleGt).EndOfSaleGte(endOfSaleGte).EndOfSaleLt(endOfSaleLt).EndOfSaleLte(endOfSaleLte).EndOfSaleN(endOfSaleN).EndOfSecurity(endOfSecurity).EndOfSecurityEmpty(endOfSecurityEmpty).EndOfSecurityGt(endOfSecurityGt).EndOfSecurityGte(endOfSecurityGte).EndOfSecurityLt(endOfSecurityLt).EndOfSecurityLte(endOfSecurityLte).EndOfSecurityN(endOfSecurityN).EndOfSupport(endOfSupport).EndOfSupportEmpty(endOfSupportEmpty).EndOfSupportGt(endOfSupportGt).EndOfSupportGte(endOfSupportGte).EndOfSupportLt(endOfSupportLt).EndOfSupportLte(endOfSupportLte).EndOfSupportN(endOfSupportN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).ModuleType(moduleType).ModuleTypeId(moduleTypeId).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleList`: PaginatedHardwareLifecycleList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **assignedObjectId** | **[]int32** |  | 
+ **assignedObjectIdEmpty** | **bool** |  | 
+ **assignedObjectIdGt** | **[]int32** |  | 
+ **assignedObjectIdGte** | **[]int32** |  | 
+ **assignedObjectIdLt** | **[]int32** |  | 
+ **assignedObjectIdLte** | **[]int32** |  | 
+ **assignedObjectIdN** | **[]int32** |  | 
+ **assignedObjectTypeId** | **[]int32** |  | 
+ **assignedObjectTypeIdN** | **[]int32** |  | 
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **deviceType** | **[]string** | Device Type (Model) | 
+ **deviceTypeId** | **[]int32** | Device Type | 
+ **endOfMaintenance** | **[]string** |  | 
+ **endOfMaintenanceEmpty** | **bool** |  | 
+ **endOfMaintenanceGt** | **[]string** |  | 
+ **endOfMaintenanceGte** | **[]string** |  | 
+ **endOfMaintenanceLt** | **[]string** |  | 
+ **endOfMaintenanceLte** | **[]string** |  | 
+ **endOfMaintenanceN** | **[]string** |  | 
+ **endOfSale** | **[]string** |  | 
+ **endOfSaleEmpty** | **bool** |  | 
+ **endOfSaleGt** | **[]string** |  | 
+ **endOfSaleGte** | **[]string** |  | 
+ **endOfSaleLt** | **[]string** |  | 
+ **endOfSaleLte** | **[]string** |  | 
+ **endOfSaleN** | **[]string** |  | 
+ **endOfSecurity** | **[]string** |  | 
+ **endOfSecurityEmpty** | **bool** |  | 
+ **endOfSecurityGt** | **[]string** |  | 
+ **endOfSecurityGte** | **[]string** |  | 
+ **endOfSecurityLt** | **[]string** |  | 
+ **endOfSecurityLte** | **[]string** |  | 
+ **endOfSecurityN** | **[]string** |  | 
+ **endOfSupport** | **[]string** |  | 
+ **endOfSupportEmpty** | **bool** |  | 
+ **endOfSupportGt** | **[]string** |  | 
+ **endOfSupportGte** | **[]string** |  | 
+ **endOfSupportLt** | **[]string** |  | 
+ **endOfSupportLte** | **[]string** |  | 
+ **endOfSupportN** | **[]string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **moduleType** | **[]string** | Module Type (Model) | 
+ **moduleTypeId** | **[]int32** | Module Type | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedHardwareLifecycleList**](PaginatedHardwareLifecycleList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecyclePartialUpdate
+
+> HardwareLifecycle PluginsLifecycleHardwarelifecyclePartialUpdate(ctx, id).PatchedHardwareLifecycleRequest(patchedHardwareLifecycleRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this hardware lifecycle.
+	patchedHardwareLifecycleRequest := *openapiclient.NewPatchedHardwareLifecycleRequest() // PatchedHardwareLifecycleRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecyclePartialUpdate(context.Background(), id).PatchedHardwareLifecycleRequest(patchedHardwareLifecycleRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecyclePartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecyclePartialUpdate`: HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecyclePartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this hardware lifecycle. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecyclePartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedHardwareLifecycleRequest** | [**PatchedHardwareLifecycleRequest**](PatchedHardwareLifecycleRequest.md) |  | 
+
+### Return type
+
+[**HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleRetrieve
+
+> HardwareLifecycle PluginsLifecycleHardwarelifecycleRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this hardware lifecycle.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleRetrieve`: HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this hardware lifecycle. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleHardwarelifecycleUpdate
+
+> HardwareLifecycle PluginsLifecycleHardwarelifecycleUpdate(ctx, id).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this hardware lifecycle.
+	hardwareLifecycleRequest := *openapiclient.NewHardwareLifecycleRequest("AssignedObjectType_example", time.Now(), time.Now()) // HardwareLifecycleRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleHardwarelifecycleUpdate(context.Background(), id).HardwareLifecycleRequest(hardwareLifecycleRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleHardwarelifecycleUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleHardwarelifecycleUpdate`: HardwareLifecycle
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleHardwarelifecycleUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this hardware lifecycle. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleHardwarelifecycleUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **hardwareLifecycleRequest** | [**HardwareLifecycleRequest**](HardwareLifecycleRequest.md) |  | 
+
+### Return type
+
+[**HardwareLifecycle**](HardwareLifecycle.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseBulkDestroy
+
+> PluginsLifecycleLicenseBulkDestroy(ctx).LicenseRequest(licenseRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseRequest := []openapiclient.LicenseRequest{*openapiclient.NewLicenseRequest("Name_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")})} // []LicenseRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseBulkDestroy(context.Background()).LicenseRequest(licenseRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseRequest** | [**[]LicenseRequest**](LicenseRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseBulkPartialUpdate
+
+> []License PluginsLifecycleLicenseBulkPartialUpdate(ctx).LicenseRequest(licenseRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseRequest := []openapiclient.LicenseRequest{*openapiclient.NewLicenseRequest("Name_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")})} // []LicenseRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseBulkPartialUpdate(context.Background()).LicenseRequest(licenseRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseBulkPartialUpdate`: []License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseRequest** | [**[]LicenseRequest**](LicenseRequest.md) |  | 
+
+### Return type
+
+[**[]License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseBulkUpdate
+
+> []License PluginsLifecycleLicenseBulkUpdate(ctx).LicenseRequest(licenseRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseRequest := []openapiclient.LicenseRequest{*openapiclient.NewLicenseRequest("Name_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")})} // []LicenseRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseBulkUpdate(context.Background()).LicenseRequest(licenseRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseBulkUpdate`: []License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseRequest** | [**[]LicenseRequest**](LicenseRequest.md) |  | 
+
+### Return type
+
+[**[]License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseCreate
+
+> License PluginsLifecycleLicenseCreate(ctx).PluginsLifecycleLicenseCreateRequest(pluginsLifecycleLicenseCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleLicenseCreateRequest := openapiclient.plugins_lifecycle_license_create_request{LicenseRequest: openapiclient.NewLicenseRequest("Name_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")})} // PluginsLifecycleLicenseCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseCreate(context.Background()).PluginsLifecycleLicenseCreateRequest(pluginsLifecycleLicenseCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseCreate`: License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleLicenseCreateRequest** | [**PluginsLifecycleLicenseCreateRequest**](PluginsLifecycleLicenseCreateRequest.md) |  | 
+
+### Return type
+
+[**License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseDestroy
+
+> PluginsLifecycleLicenseDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseList
+
+> PaginatedLicenseList PluginsLifecycleLicenseList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	manufacturer := []string{"Inner_example"} // []string | Manufacturer (Slug) (optional)
+	manufacturerN := []string{"Inner_example"} // []string | Manufacturer (Slug) (optional)
+	manufacturerId := []int32{int32(123)} // []int32 | Manufacturer (optional)
+	manufacturerIdN := []int32{int32(123)} // []int32 | Manufacturer (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	name := []string{"Inner_example"} // []string |  (optional)
+	nameEmpty := true // bool |  (optional)
+	nameIc := []string{"Inner_example"} // []string |  (optional)
+	nameIe := []string{"Inner_example"} // []string |  (optional)
+	nameIew := []string{"Inner_example"} // []string |  (optional)
+	nameIregex := []string{"Inner_example"} // []string |  (optional)
+	nameIsw := []string{"Inner_example"} // []string |  (optional)
+	nameN := []string{"Inner_example"} // []string |  (optional)
+	nameNic := []string{"Inner_example"} // []string |  (optional)
+	nameNie := []string{"Inner_example"} // []string |  (optional)
+	nameNiew := []string{"Inner_example"} // []string |  (optional)
+	nameNisw := []string{"Inner_example"} // []string |  (optional)
+	nameRegex := []string{"Inner_example"} // []string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseList`: PaginatedLicenseList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **manufacturer** | **[]string** | Manufacturer (Slug) | 
+ **manufacturerN** | **[]string** | Manufacturer (Slug) | 
+ **manufacturerId** | **[]int32** | Manufacturer | 
+ **manufacturerIdN** | **[]int32** | Manufacturer | 
+ **modifiedByRequest** | **string** |  | 
+ **name** | **[]string** |  | 
+ **nameEmpty** | **bool** |  | 
+ **nameIc** | **[]string** |  | 
+ **nameIe** | **[]string** |  | 
+ **nameIew** | **[]string** |  | 
+ **nameIregex** | **[]string** |  | 
+ **nameIsw** | **[]string** |  | 
+ **nameN** | **[]string** |  | 
+ **nameNic** | **[]string** |  | 
+ **nameNie** | **[]string** |  | 
+ **nameNiew** | **[]string** |  | 
+ **nameNisw** | **[]string** |  | 
+ **nameRegex** | **[]string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedLicenseList**](PaginatedLicenseList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicensePartialUpdate
+
+> License PluginsLifecycleLicensePartialUpdate(ctx, id).PatchedLicenseRequest(patchedLicenseRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license.
+	patchedLicenseRequest := *openapiclient.NewPatchedLicenseRequest() // PatchedLicenseRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicensePartialUpdate(context.Background(), id).PatchedLicenseRequest(patchedLicenseRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicensePartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicensePartialUpdate`: License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicensePartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicensePartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedLicenseRequest** | [**PatchedLicenseRequest**](PatchedLicenseRequest.md) |  | 
+
+### Return type
+
+[**License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseRetrieve
+
+> License PluginsLifecycleLicenseRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseRetrieve`: License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseUpdate
+
+> License PluginsLifecycleLicenseUpdate(ctx, id).LicenseRequest(licenseRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license.
+	licenseRequest := *openapiclient.NewLicenseRequest("Name_example", openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}) // LicenseRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseUpdate(context.Background(), id).LicenseRequest(licenseRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseUpdate`: License
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **licenseRequest** | [**LicenseRequest**](LicenseRequest.md) |  | 
+
+### Return type
+
+[**License**](License.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentBulkDestroy
+
+> PluginsLifecycleLicenseassignmentBulkDestroy(ctx).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseAssignmentRequest := []openapiclient.LicenseAssignmentRequest{*openapiclient.NewLicenseAssignmentRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, openapiclient.BriefLicenseAssignmentRequest_license{BriefLicenseRequest: openapiclient.NewBriefLicenseRequest("Name_example")})} // []LicenseAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentBulkDestroy(context.Background()).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseAssignmentRequest** | [**[]LicenseAssignmentRequest**](LicenseAssignmentRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentBulkPartialUpdate
+
+> []LicenseAssignment PluginsLifecycleLicenseassignmentBulkPartialUpdate(ctx).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseAssignmentRequest := []openapiclient.LicenseAssignmentRequest{*openapiclient.NewLicenseAssignmentRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, openapiclient.BriefLicenseAssignmentRequest_license{BriefLicenseRequest: openapiclient.NewBriefLicenseRequest("Name_example")})} // []LicenseAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentBulkPartialUpdate(context.Background()).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentBulkPartialUpdate`: []LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseAssignmentRequest** | [**[]LicenseAssignmentRequest**](LicenseAssignmentRequest.md) |  | 
+
+### Return type
+
+[**[]LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentBulkUpdate
+
+> []LicenseAssignment PluginsLifecycleLicenseassignmentBulkUpdate(ctx).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	licenseAssignmentRequest := []openapiclient.LicenseAssignmentRequest{*openapiclient.NewLicenseAssignmentRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, openapiclient.BriefLicenseAssignmentRequest_license{BriefLicenseRequest: openapiclient.NewBriefLicenseRequest("Name_example")})} // []LicenseAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentBulkUpdate(context.Background()).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentBulkUpdate`: []LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **licenseAssignmentRequest** | [**[]LicenseAssignmentRequest**](LicenseAssignmentRequest.md) |  | 
+
+### Return type
+
+[**[]LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentCreate
+
+> LicenseAssignment PluginsLifecycleLicenseassignmentCreate(ctx).PluginsLifecycleLicenseassignmentCreateRequest(pluginsLifecycleLicenseassignmentCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleLicenseassignmentCreateRequest := openapiclient.plugins_lifecycle_licenseassignment_create_request{LicenseAssignmentRequest: openapiclient.NewLicenseAssignmentRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, openapiclient.BriefLicenseAssignmentRequest_license{BriefLicenseRequest: openapiclient.NewBriefLicenseRequest("Name_example")})} // PluginsLifecycleLicenseassignmentCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentCreate(context.Background()).PluginsLifecycleLicenseassignmentCreateRequest(pluginsLifecycleLicenseassignmentCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentCreate`: LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleLicenseassignmentCreateRequest** | [**PluginsLifecycleLicenseassignmentCreateRequest**](PluginsLifecycleLicenseassignmentCreateRequest.md) |  | 
+
+### Return type
+
+[**LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentDestroy
+
+> PluginsLifecycleLicenseassignmentDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license assignment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentList
+
+> PaginatedLicenseAssignmentList PluginsLifecycleLicenseassignmentList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).License(license).LicenseN(licenseN).LicenseId(licenseId).LicenseIdN(licenseIdN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Vendor(vendor).VendorN(vendorN).VendorId(vendorId).VendorIdN(vendorIdN).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	device := []string{"Inner_example"} // []string | Device (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (optional)
+	deviceId := []int32{int32(123)} // []int32 | Device (optional)
+	deviceIdN := []int32{int32(123)} // []int32 | Device (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	license := []string{"Inner_example"} // []string | License (optional)
+	licenseN := []string{"Inner_example"} // []string | License (optional)
+	licenseId := []int32{int32(123)} // []int32 | License (optional)
+	licenseIdN := []int32{int32(123)} // []int32 | License (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	vendor := []string{"Inner_example"} // []string | Vendor (optional)
+	vendorN := []string{"Inner_example"} // []string | Vendor (optional)
+	vendorId := []int32{int32(123)} // []int32 | Vendor (optional)
+	vendorIdN := []int32{int32(123)} // []int32 | Vendor (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).License(license).LicenseN(licenseN).LicenseId(licenseId).LicenseIdN(licenseIdN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Vendor(vendor).VendorN(vendorN).VendorId(vendorId).VendorIdN(vendorIdN).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentList`: PaginatedLicenseAssignmentList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **device** | **[]string** | Device | 
+ **deviceN** | **[]string** | Device | 
+ **deviceId** | **[]int32** | Device | 
+ **deviceIdN** | **[]int32** | Device | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **license** | **[]string** | License | 
+ **licenseN** | **[]string** | License | 
+ **licenseId** | **[]int32** | License | 
+ **licenseIdN** | **[]int32** | License | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+ **vendor** | **[]string** | Vendor | 
+ **vendorN** | **[]string** | Vendor | 
+ **vendorId** | **[]int32** | Vendor | 
+ **vendorIdN** | **[]int32** | Vendor | 
+
+### Return type
+
+[**PaginatedLicenseAssignmentList**](PaginatedLicenseAssignmentList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentPartialUpdate
+
+> LicenseAssignment PluginsLifecycleLicenseassignmentPartialUpdate(ctx, id).PatchedLicenseAssignmentRequest(patchedLicenseAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license assignment.
+	patchedLicenseAssignmentRequest := *openapiclient.NewPatchedLicenseAssignmentRequest() // PatchedLicenseAssignmentRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentPartialUpdate(context.Background(), id).PatchedLicenseAssignmentRequest(patchedLicenseAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentPartialUpdate`: LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedLicenseAssignmentRequest** | [**PatchedLicenseAssignmentRequest**](PatchedLicenseAssignmentRequest.md) |  | 
+
+### Return type
+
+[**LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentRetrieve
+
+> LicenseAssignment PluginsLifecycleLicenseassignmentRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license assignment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentRetrieve`: LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleLicenseassignmentUpdate
+
+> LicenseAssignment PluginsLifecycleLicenseassignmentUpdate(ctx, id).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this license assignment.
+	licenseAssignmentRequest := *openapiclient.NewLicenseAssignmentRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, openapiclient.BriefLicenseAssignmentRequest_license{BriefLicenseRequest: openapiclient.NewBriefLicenseRequest("Name_example")}) // LicenseAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleLicenseassignmentUpdate(context.Background(), id).LicenseAssignmentRequest(licenseAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleLicenseassignmentUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleLicenseassignmentUpdate`: LicenseAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleLicenseassignmentUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this license assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleLicenseassignmentUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **licenseAssignmentRequest** | [**LicenseAssignmentRequest**](LicenseAssignmentRequest.md) |  | 
+
+### Return type
+
+[**LicenseAssignment**](LicenseAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuBulkDestroy
+
+> PluginsLifecycleSkuBulkDestroy(ctx).SupportSKURequest(supportSKURequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportSKURequest := []openapiclient.SupportSKURequest{*openapiclient.NewSupportSKURequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Sku_example")} // []SupportSKURequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSkuBulkDestroy(context.Background()).SupportSKURequest(supportSKURequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportSKURequest** | [**[]SupportSKURequest**](SupportSKURequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuBulkPartialUpdate
+
+> []SupportSKU PluginsLifecycleSkuBulkPartialUpdate(ctx).SupportSKURequest(supportSKURequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportSKURequest := []openapiclient.SupportSKURequest{*openapiclient.NewSupportSKURequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Sku_example")} // []SupportSKURequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuBulkPartialUpdate(context.Background()).SupportSKURequest(supportSKURequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuBulkPartialUpdate`: []SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportSKURequest** | [**[]SupportSKURequest**](SupportSKURequest.md) |  | 
+
+### Return type
+
+[**[]SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuBulkUpdate
+
+> []SupportSKU PluginsLifecycleSkuBulkUpdate(ctx).SupportSKURequest(supportSKURequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportSKURequest := []openapiclient.SupportSKURequest{*openapiclient.NewSupportSKURequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Sku_example")} // []SupportSKURequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuBulkUpdate(context.Background()).SupportSKURequest(supportSKURequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuBulkUpdate`: []SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportSKURequest** | [**[]SupportSKURequest**](SupportSKURequest.md) |  | 
+
+### Return type
+
+[**[]SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuCreate
+
+> SupportSKU PluginsLifecycleSkuCreate(ctx).PluginsLifecycleSkuCreateRequest(pluginsLifecycleSkuCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleSkuCreateRequest := openapiclient.plugins_lifecycle_sku_create_request{SupportSKURequest: openapiclient.NewSupportSKURequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Sku_example")} // PluginsLifecycleSkuCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuCreate(context.Background()).PluginsLifecycleSkuCreateRequest(pluginsLifecycleSkuCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuCreate`: SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleSkuCreateRequest** | [**PluginsLifecycleSkuCreateRequest**](PluginsLifecycleSkuCreateRequest.md) |  | 
+
+### Return type
+
+[**SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuDestroy
+
+> PluginsLifecycleSkuDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support sku.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSkuDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support sku. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuList
+
+> PaginatedSupportSKUList PluginsLifecycleSkuList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Sku(sku).SkuEmpty(skuEmpty).SkuIc(skuIc).SkuIe(skuIe).SkuIew(skuIew).SkuIregex(skuIregex).SkuIsw(skuIsw).SkuN(skuN).SkuNic(skuNic).SkuNie(skuNie).SkuNiew(skuNiew).SkuNisw(skuNisw).SkuRegex(skuRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	manufacturer := []string{"Inner_example"} // []string | Manufacturer (slug) (optional)
+	manufacturerN := []string{"Inner_example"} // []string | Manufacturer (slug) (optional)
+	manufacturerId := []int32{int32(123)} // []int32 | Manufacturer (optional)
+	manufacturerIdN := []int32{int32(123)} // []int32 | Manufacturer (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	sku := []string{"Inner_example"} // []string |  (optional)
+	skuEmpty := true // bool |  (optional)
+	skuIc := []string{"Inner_example"} // []string |  (optional)
+	skuIe := []string{"Inner_example"} // []string |  (optional)
+	skuIew := []string{"Inner_example"} // []string |  (optional)
+	skuIregex := []string{"Inner_example"} // []string |  (optional)
+	skuIsw := []string{"Inner_example"} // []string |  (optional)
+	skuN := []string{"Inner_example"} // []string |  (optional)
+	skuNic := []string{"Inner_example"} // []string |  (optional)
+	skuNie := []string{"Inner_example"} // []string |  (optional)
+	skuNiew := []string{"Inner_example"} // []string |  (optional)
+	skuNisw := []string{"Inner_example"} // []string |  (optional)
+	skuRegex := []string{"Inner_example"} // []string |  (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).Manufacturer(manufacturer).ManufacturerN(manufacturerN).ManufacturerId(manufacturerId).ManufacturerIdN(manufacturerIdN).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Sku(sku).SkuEmpty(skuEmpty).SkuIc(skuIc).SkuIe(skuIe).SkuIew(skuIew).SkuIregex(skuIregex).SkuIsw(skuIsw).SkuN(skuN).SkuNic(skuNic).SkuNie(skuNie).SkuNiew(skuNiew).SkuNisw(skuNisw).SkuRegex(skuRegex).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuList`: PaginatedSupportSKUList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **manufacturer** | **[]string** | Manufacturer (slug) | 
+ **manufacturerN** | **[]string** | Manufacturer (slug) | 
+ **manufacturerId** | **[]int32** | Manufacturer | 
+ **manufacturerIdN** | **[]int32** | Manufacturer | 
+ **modifiedByRequest** | **string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **sku** | **[]string** |  | 
+ **skuEmpty** | **bool** |  | 
+ **skuIc** | **[]string** |  | 
+ **skuIe** | **[]string** |  | 
+ **skuIew** | **[]string** |  | 
+ **skuIregex** | **[]string** |  | 
+ **skuIsw** | **[]string** |  | 
+ **skuN** | **[]string** |  | 
+ **skuNic** | **[]string** |  | 
+ **skuNie** | **[]string** |  | 
+ **skuNiew** | **[]string** |  | 
+ **skuNisw** | **[]string** |  | 
+ **skuRegex** | **[]string** |  | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedSupportSKUList**](PaginatedSupportSKUList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuPartialUpdate
+
+> SupportSKU PluginsLifecycleSkuPartialUpdate(ctx, id).PatchedSupportSKURequest(patchedSupportSKURequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support sku.
+	patchedSupportSKURequest := *openapiclient.NewPatchedSupportSKURequest() // PatchedSupportSKURequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuPartialUpdate(context.Background(), id).PatchedSupportSKURequest(patchedSupportSKURequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuPartialUpdate`: SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support sku. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedSupportSKURequest** | [**PatchedSupportSKURequest**](PatchedSupportSKURequest.md) |  | 
+
+### Return type
+
+[**SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuRetrieve
+
+> SupportSKU PluginsLifecycleSkuRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support sku.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuRetrieve`: SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support sku. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSkuUpdate
+
+> SupportSKU PluginsLifecycleSkuUpdate(ctx, id).SupportSKURequest(supportSKURequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support sku.
+	supportSKURequest := *openapiclient.NewSupportSKURequest(openapiclient.BriefDeviceTypeRequest_manufacturer{BriefManufacturerRequest: openapiclient.NewBriefManufacturerRequest("Name_example", "Slug_example")}, "Sku_example") // SupportSKURequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSkuUpdate(context.Background(), id).SupportSKURequest(supportSKURequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSkuUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSkuUpdate`: SupportSKU
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSkuUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support sku. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSkuUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **supportSKURequest** | [**SupportSKURequest**](SupportSKURequest.md) |  | 
+
+### Return type
+
+[**SupportSKU**](SupportSKU.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractBulkDestroy
+
+> PluginsLifecycleSupportcontractBulkDestroy(ctx).SupportContractRequest(supportContractRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractRequest := []openapiclient.SupportContractRequest{*openapiclient.NewSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")} // []SupportContractRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractBulkDestroy(context.Background()).SupportContractRequest(supportContractRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractRequest** | [**[]SupportContractRequest**](SupportContractRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractBulkPartialUpdate
+
+> []SupportContract PluginsLifecycleSupportcontractBulkPartialUpdate(ctx).SupportContractRequest(supportContractRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractRequest := []openapiclient.SupportContractRequest{*openapiclient.NewSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")} // []SupportContractRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractBulkPartialUpdate(context.Background()).SupportContractRequest(supportContractRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractBulkPartialUpdate`: []SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractRequest** | [**[]SupportContractRequest**](SupportContractRequest.md) |  | 
+
+### Return type
+
+[**[]SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractBulkUpdate
+
+> []SupportContract PluginsLifecycleSupportcontractBulkUpdate(ctx).SupportContractRequest(supportContractRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractRequest := []openapiclient.SupportContractRequest{*openapiclient.NewSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")} // []SupportContractRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractBulkUpdate(context.Background()).SupportContractRequest(supportContractRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractBulkUpdate`: []SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractRequest** | [**[]SupportContractRequest**](SupportContractRequest.md) |  | 
+
+### Return type
+
+[**[]SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractCreate
+
+> SupportContract PluginsLifecycleSupportcontractCreate(ctx).PluginsLifecycleSupportcontractCreateRequest(pluginsLifecycleSupportcontractCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleSupportcontractCreateRequest := openapiclient.plugins_lifecycle_supportcontract_create_request{SupportContractRequest: openapiclient.NewSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")} // PluginsLifecycleSupportcontractCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractCreate(context.Background()).PluginsLifecycleSupportcontractCreateRequest(pluginsLifecycleSupportcontractCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractCreate`: SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleSupportcontractCreateRequest** | [**PluginsLifecycleSupportcontractCreateRequest**](PluginsLifecycleSupportcontractCreateRequest.md) |  | 
+
+### Return type
+
+[**SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractDestroy
+
+> PluginsLifecycleSupportcontractDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractList
+
+> PaginatedSupportContractList PluginsLifecycleSupportcontractList(ctx).ContractId(contractId).ContractIdEmpty(contractIdEmpty).ContractIdIc(contractIdIc).ContractIdIe(contractIdIe).ContractIdIew(contractIdIew).ContractIdIregex(contractIdIregex).ContractIdIsw(contractIdIsw).ContractIdN(contractIdN).ContractIdNic(contractIdNic).ContractIdNie(contractIdNie).ContractIdNiew(contractIdNiew).ContractIdNisw(contractIdNisw).ContractIdRegex(contractIdRegex).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Vendor(vendor).VendorN(vendorN).VendorId(vendorId).VendorIdN(vendorIdN).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	contractId := []string{"Inner_example"} // []string |  (optional)
+	contractIdEmpty := true // bool |  (optional)
+	contractIdIc := []string{"Inner_example"} // []string |  (optional)
+	contractIdIe := []string{"Inner_example"} // []string |  (optional)
+	contractIdIew := []string{"Inner_example"} // []string |  (optional)
+	contractIdIregex := []string{"Inner_example"} // []string |  (optional)
+	contractIdIsw := []string{"Inner_example"} // []string |  (optional)
+	contractIdN := []string{"Inner_example"} // []string |  (optional)
+	contractIdNic := []string{"Inner_example"} // []string |  (optional)
+	contractIdNie := []string{"Inner_example"} // []string |  (optional)
+	contractIdNiew := []string{"Inner_example"} // []string |  (optional)
+	contractIdNisw := []string{"Inner_example"} // []string |  (optional)
+	contractIdRegex := []string{"Inner_example"} // []string |  (optional)
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	vendor := []string{"Inner_example"} // []string | Vendor (Name) (optional)
+	vendorN := []string{"Inner_example"} // []string | Vendor (Name) (optional)
+	vendorId := []int32{int32(123)} // []int32 | Vendor (optional)
+	vendorIdN := []int32{int32(123)} // []int32 | Vendor (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractList(context.Background()).ContractId(contractId).ContractIdEmpty(contractIdEmpty).ContractIdIc(contractIdIc).ContractIdIe(contractIdIe).ContractIdIew(contractIdIew).ContractIdIregex(contractIdIregex).ContractIdIsw(contractIdIsw).ContractIdN(contractIdN).ContractIdNic(contractIdNic).ContractIdNie(contractIdNie).ContractIdNiew(contractIdNiew).ContractIdNisw(contractIdNisw).ContractIdRegex(contractIdRegex).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Vendor(vendor).VendorN(vendorN).VendorId(vendorId).VendorIdN(vendorIdN).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractList`: PaginatedSupportContractList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **contractId** | **[]string** |  | 
+ **contractIdEmpty** | **bool** |  | 
+ **contractIdIc** | **[]string** |  | 
+ **contractIdIe** | **[]string** |  | 
+ **contractIdIew** | **[]string** |  | 
+ **contractIdIregex** | **[]string** |  | 
+ **contractIdIsw** | **[]string** |  | 
+ **contractIdN** | **[]string** |  | 
+ **contractIdNic** | **[]string** |  | 
+ **contractIdNie** | **[]string** |  | 
+ **contractIdNiew** | **[]string** |  | 
+ **contractIdNisw** | **[]string** |  | 
+ **contractIdRegex** | **[]string** |  | 
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+ **vendor** | **[]string** | Vendor (Name) | 
+ **vendorN** | **[]string** | Vendor (Name) | 
+ **vendorId** | **[]int32** | Vendor | 
+ **vendorIdN** | **[]int32** | Vendor | 
+
+### Return type
+
+[**PaginatedSupportContractList**](PaginatedSupportContractList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractPartialUpdate
+
+> SupportContract PluginsLifecycleSupportcontractPartialUpdate(ctx, id).PatchedSupportContractRequest(patchedSupportContractRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract.
+	patchedSupportContractRequest := *openapiclient.NewPatchedSupportContractRequest() // PatchedSupportContractRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractPartialUpdate(context.Background(), id).PatchedSupportContractRequest(patchedSupportContractRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractPartialUpdate`: SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedSupportContractRequest** | [**PatchedSupportContractRequest**](PatchedSupportContractRequest.md) |  | 
+
+### Return type
+
+[**SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractRetrieve
+
+> SupportContract PluginsLifecycleSupportcontractRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractRetrieve`: SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractUpdate
+
+> SupportContract PluginsLifecycleSupportcontractUpdate(ctx, id).SupportContractRequest(supportContractRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract.
+	supportContractRequest := *openapiclient.NewSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example") // SupportContractRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractUpdate(context.Background(), id).SupportContractRequest(supportContractRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractUpdate`: SupportContract
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **supportContractRequest** | [**SupportContractRequest**](SupportContractRequest.md) |  | 
+
+### Return type
+
+[**SupportContract**](SupportContract.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentBulkDestroy
+
+> PluginsLifecycleSupportcontractassignmentBulkDestroy(ctx).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractAssignmentRequest := []openapiclient.SupportContractAssignmentRequest{*openapiclient.NewSupportContractAssignmentRequest(openapiclient.PatchedSupportContractAssignmentRequest_contract{BriefSupportContractRequest: openapiclient.NewBriefSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")})} // []SupportContractAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkDestroy(context.Background()).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractAssignmentRequest** | [**[]SupportContractAssignmentRequest**](SupportContractAssignmentRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentBulkPartialUpdate
+
+> []SupportContractAssignment PluginsLifecycleSupportcontractassignmentBulkPartialUpdate(ctx).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractAssignmentRequest := []openapiclient.SupportContractAssignmentRequest{*openapiclient.NewSupportContractAssignmentRequest(openapiclient.PatchedSupportContractAssignmentRequest_contract{BriefSupportContractRequest: openapiclient.NewBriefSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")})} // []SupportContractAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkPartialUpdate(context.Background()).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentBulkPartialUpdate`: []SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractAssignmentRequest** | [**[]SupportContractAssignmentRequest**](SupportContractAssignmentRequest.md) |  | 
+
+### Return type
+
+[**[]SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentBulkUpdate
+
+> []SupportContractAssignment PluginsLifecycleSupportcontractassignmentBulkUpdate(ctx).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	supportContractAssignmentRequest := []openapiclient.SupportContractAssignmentRequest{*openapiclient.NewSupportContractAssignmentRequest(openapiclient.PatchedSupportContractAssignmentRequest_contract{BriefSupportContractRequest: openapiclient.NewBriefSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")})} // []SupportContractAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkUpdate(context.Background()).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentBulkUpdate`: []SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **supportContractAssignmentRequest** | [**[]SupportContractAssignmentRequest**](SupportContractAssignmentRequest.md) |  | 
+
+### Return type
+
+[**[]SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentCreate
+
+> SupportContractAssignment PluginsLifecycleSupportcontractassignmentCreate(ctx).PluginsLifecycleSupportcontractassignmentCreateRequest(pluginsLifecycleSupportcontractassignmentCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleSupportcontractassignmentCreateRequest := openapiclient.plugins_lifecycle_supportcontractassignment_create_request{SupportContractAssignmentRequest: openapiclient.NewSupportContractAssignmentRequest(openapiclient.PatchedSupportContractAssignmentRequest_contract{BriefSupportContractRequest: openapiclient.NewBriefSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")})} // PluginsLifecycleSupportcontractassignmentCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentCreate(context.Background()).PluginsLifecycleSupportcontractassignmentCreateRequest(pluginsLifecycleSupportcontractassignmentCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentCreate`: SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleSupportcontractassignmentCreateRequest** | [**PluginsLifecycleSupportcontractassignmentCreateRequest**](PluginsLifecycleSupportcontractassignmentCreateRequest.md) |  | 
+
+### Return type
+
+[**SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentDestroy
+
+> PluginsLifecycleSupportcontractassignmentDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract assignment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentList
+
+> PaginatedSupportContractAssignmentList PluginsLifecycleSupportcontractassignmentList(ctx).Contract(contract).ContractN(contractN).ContractId(contractId).ContractIdN(contractIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceStatus(deviceStatus).DeviceStatusN(deviceStatusN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).License(license).LicenseN(licenseN).LicenseId(licenseId).LicenseIdN(licenseIdN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Sku(sku).SkuN(skuN).SkuId(skuId).SkuIdN(skuIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	contract := []string{"Inner_example"} // []string | Contract (optional)
+	contractN := []string{"Inner_example"} // []string | Contract (optional)
+	contractId := []int32{int32(123)} // []int32 | Contract (optional)
+	contractIdN := []int32{int32(123)} // []int32 | Contract (optional)
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	device := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (name) (optional)
+	deviceId := []int32{int32(123)} // []int32 | Device (ID) (optional)
+	deviceIdN := []int32{int32(123)} // []int32 | Device (ID) (optional)
+	deviceStatus := []string{"Inner_example"} // []string | Device Status (optional)
+	deviceStatusN := []string{"Inner_example"} // []string | Device Status (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	license := []string{"Inner_example"} // []string | License (SKU) (optional)
+	licenseN := []string{"Inner_example"} // []string | License (SKU) (optional)
+	licenseId := []int32{int32(123)} // []int32 | License (ID) (optional)
+	licenseIdN := []int32{int32(123)} // []int32 | License (ID) (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	sku := []string{"Inner_example"} // []string | SKU (optional)
+	skuN := []string{"Inner_example"} // []string | SKU (optional)
+	skuId := []int32{int32(123)} // []int32 | SKU (optional)
+	skuIdN := []int32{int32(123)} // []int32 | SKU (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentList(context.Background()).Contract(contract).ContractN(contractN).ContractId(contractId).ContractIdN(contractIdN).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Device(device).DeviceN(deviceN).DeviceId(deviceId).DeviceIdN(deviceIdN).DeviceStatus(deviceStatus).DeviceStatusN(deviceStatusN).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).License(license).LicenseN(licenseN).LicenseId(licenseId).LicenseIdN(licenseIdN).Limit(limit).ModifiedByRequest(modifiedByRequest).Offset(offset).Ordering(ordering).Q(q).Sku(sku).SkuN(skuN).SkuId(skuId).SkuIdN(skuIdN).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentList`: PaginatedSupportContractAssignmentList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **contract** | **[]string** | Contract | 
+ **contractN** | **[]string** | Contract | 
+ **contractId** | **[]int32** | Contract | 
+ **contractIdN** | **[]int32** | Contract | 
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **device** | **[]string** | Device (name) | 
+ **deviceN** | **[]string** | Device (name) | 
+ **deviceId** | **[]int32** | Device (ID) | 
+ **deviceIdN** | **[]int32** | Device (ID) | 
+ **deviceStatus** | **[]string** | Device Status | 
+ **deviceStatusN** | **[]string** | Device Status | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **license** | **[]string** | License (SKU) | 
+ **licenseN** | **[]string** | License (SKU) | 
+ **licenseId** | **[]int32** | License (ID) | 
+ **licenseIdN** | **[]int32** | License (ID) | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **sku** | **[]string** | SKU | 
+ **skuN** | **[]string** | SKU | 
+ **skuId** | **[]int32** | SKU | 
+ **skuIdN** | **[]int32** | SKU | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedSupportContractAssignmentList**](PaginatedSupportContractAssignmentList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentPartialUpdate
+
+> SupportContractAssignment PluginsLifecycleSupportcontractassignmentPartialUpdate(ctx, id).PatchedSupportContractAssignmentRequest(patchedSupportContractAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract assignment.
+	patchedSupportContractAssignmentRequest := *openapiclient.NewPatchedSupportContractAssignmentRequest() // PatchedSupportContractAssignmentRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentPartialUpdate(context.Background(), id).PatchedSupportContractAssignmentRequest(patchedSupportContractAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentPartialUpdate`: SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedSupportContractAssignmentRequest** | [**PatchedSupportContractAssignmentRequest**](PatchedSupportContractAssignmentRequest.md) |  | 
+
+### Return type
+
+[**SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentRetrieve
+
+> SupportContractAssignment PluginsLifecycleSupportcontractassignmentRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract assignment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentRetrieve`: SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleSupportcontractassignmentUpdate
+
+> SupportContractAssignment PluginsLifecycleSupportcontractassignmentUpdate(ctx, id).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this support contract assignment.
+	supportContractAssignmentRequest := *openapiclient.NewSupportContractAssignmentRequest(openapiclient.PatchedSupportContractAssignmentRequest_contract{BriefSupportContractRequest: openapiclient.NewBriefSupportContractRequest(openapiclient.BriefLicenseAssignmentRequest_vendor{BriefVendorRequest: openapiclient.NewBriefVendorRequest("Name_example")}, "ContractId_example")}) // SupportContractAssignmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleSupportcontractassignmentUpdate(context.Background(), id).SupportContractAssignmentRequest(supportContractAssignmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleSupportcontractassignmentUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleSupportcontractassignmentUpdate`: SupportContractAssignment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleSupportcontractassignmentUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this support contract assignment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleSupportcontractassignmentUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **supportContractAssignmentRequest** | [**SupportContractAssignmentRequest**](SupportContractAssignmentRequest.md) |  | 
+
+### Return type
+
+[**SupportContractAssignment**](SupportContractAssignment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorBulkDestroy
+
+> PluginsLifecycleVendorBulkDestroy(ctx).VendorRequest(vendorRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	vendorRequest := []openapiclient.VendorRequest{*openapiclient.NewVendorRequest("Name_example")} // []VendorRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleVendorBulkDestroy(context.Background()).VendorRequest(vendorRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **vendorRequest** | [**[]VendorRequest**](VendorRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorBulkPartialUpdate
+
+> []Vendor PluginsLifecycleVendorBulkPartialUpdate(ctx).VendorRequest(vendorRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	vendorRequest := []openapiclient.VendorRequest{*openapiclient.NewVendorRequest("Name_example")} // []VendorRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorBulkPartialUpdate(context.Background()).VendorRequest(vendorRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorBulkPartialUpdate`: []Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **vendorRequest** | [**[]VendorRequest**](VendorRequest.md) |  | 
+
+### Return type
+
+[**[]Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorBulkUpdate
+
+> []Vendor PluginsLifecycleVendorBulkUpdate(ctx).VendorRequest(vendorRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	vendorRequest := []openapiclient.VendorRequest{*openapiclient.NewVendorRequest("Name_example")} // []VendorRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorBulkUpdate(context.Background()).VendorRequest(vendorRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorBulkUpdate`: []Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **vendorRequest** | [**[]VendorRequest**](VendorRequest.md) |  | 
+
+### Return type
+
+[**[]Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorCreate
+
+> Vendor PluginsLifecycleVendorCreate(ctx).PluginsLifecycleVendorCreateRequest(pluginsLifecycleVendorCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsLifecycleVendorCreateRequest := openapiclient.plugins_lifecycle_vendor_create_request{VendorRequest: openapiclient.NewVendorRequest("Name_example")} // PluginsLifecycleVendorCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorCreate(context.Background()).PluginsLifecycleVendorCreateRequest(pluginsLifecycleVendorCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorCreate`: Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsLifecycleVendorCreateRequest** | [**PluginsLifecycleVendorCreateRequest**](PluginsLifecycleVendorCreateRequest.md) |  | 
+
+### Return type
+
+[**Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorDestroy
+
+> PluginsLifecycleVendorDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this vendor.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsLifecycleVendorDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this vendor. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorList
+
+> PaginatedVendorList PluginsLifecycleVendorList(ctx).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	created := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdN := []time.Time{time.Now()} // []time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	name := []string{"Inner_example"} // []string |  (optional)
+	nameEmpty := true // bool |  (optional)
+	nameIc := []string{"Inner_example"} // []string |  (optional)
+	nameIe := []string{"Inner_example"} // []string |  (optional)
+	nameIew := []string{"Inner_example"} // []string |  (optional)
+	nameIregex := []string{"Inner_example"} // []string |  (optional)
+	nameIsw := []string{"Inner_example"} // []string |  (optional)
+	nameN := []string{"Inner_example"} // []string |  (optional)
+	nameNic := []string{"Inner_example"} // []string |  (optional)
+	nameNie := []string{"Inner_example"} // []string |  (optional)
+	nameNiew := []string{"Inner_example"} // []string |  (optional)
+	nameNisw := []string{"Inner_example"} // []string |  (optional)
+	nameRegex := []string{"Inner_example"} // []string |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorList(context.Background()).Created(created).CreatedEmpty(createdEmpty).CreatedGt(createdGt).CreatedGte(createdGte).CreatedLt(createdLt).CreatedLte(createdLte).CreatedN(createdN).CreatedByRequest(createdByRequest).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).NameEmpty(nameEmpty).NameIc(nameIc).NameIe(nameIe).NameIew(nameIew).NameIregex(nameIregex).NameIsw(nameIsw).NameN(nameN).NameNic(nameNic).NameNie(nameNie).NameNiew(nameNiew).NameNisw(nameNisw).NameRegex(nameRegex).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorList`: PaginatedVendorList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **created** | [**[]time.Time**](time.Time.md) |  | 
+ **createdEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdGte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLt** | [**[]time.Time**](time.Time.md) |  | 
+ **createdLte** | [**[]time.Time**](time.Time.md) |  | 
+ **createdN** | [**[]time.Time**](time.Time.md) |  | 
+ **createdByRequest** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **name** | **[]string** |  | 
+ **nameEmpty** | **bool** |  | 
+ **nameIc** | **[]string** |  | 
+ **nameIe** | **[]string** |  | 
+ **nameIew** | **[]string** |  | 
+ **nameIregex** | **[]string** |  | 
+ **nameIsw** | **[]string** |  | 
+ **nameN** | **[]string** |  | 
+ **nameNic** | **[]string** |  | 
+ **nameNie** | **[]string** |  | 
+ **nameNiew** | **[]string** |  | 
+ **nameNisw** | **[]string** |  | 
+ **nameRegex** | **[]string** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedVendorList**](PaginatedVendorList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorPartialUpdate
+
+> Vendor PluginsLifecycleVendorPartialUpdate(ctx, id).PatchedVendorRequest(patchedVendorRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this vendor.
+	patchedVendorRequest := *openapiclient.NewPatchedVendorRequest() // PatchedVendorRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorPartialUpdate(context.Background(), id).PatchedVendorRequest(patchedVendorRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorPartialUpdate`: Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this vendor. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedVendorRequest** | [**PatchedVendorRequest**](PatchedVendorRequest.md) |  | 
+
+### Return type
+
+[**Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorRetrieve
+
+> Vendor PluginsLifecycleVendorRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this vendor.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorRetrieve`: Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this vendor. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsLifecycleVendorUpdate
+
+> Vendor PluginsLifecycleVendorUpdate(ctx, id).VendorRequest(vendorRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this vendor.
+	vendorRequest := *openapiclient.NewVendorRequest("Name_example") // VendorRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsLifecycleVendorUpdate(context.Background(), id).VendorRequest(vendorRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsLifecycleVendorUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsLifecycleVendorUpdate`: Vendor
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsLifecycleVendorUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this vendor. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsLifecycleVendorUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **vendorRequest** | [**VendorRequest**](VendorRequest.md) |  | 
+
+### Return type
+
+[**Vendor**](Vendor.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy
+
+> PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy(ctx).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	netBoxAttachmentRequest := []openapiclient.NetBoxAttachmentRequest{*openapiclient.NewNetBoxAttachmentRequest("ObjectType_example", int64(123), "TODO")} // []NetBoxAttachmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy(context.Background()).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsBulkDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **netBoxAttachmentRequest** | [**[]NetBoxAttachmentRequest**](NetBoxAttachmentRequest.md) |  | 
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate
+
+> []NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate(ctx).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	netBoxAttachmentRequest := []openapiclient.NetBoxAttachmentRequest{*openapiclient.NewNetBoxAttachmentRequest("ObjectType_example", int64(123), "TODO")} // []NetBoxAttachmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate(context.Background()).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate`: []NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsBulkPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **netBoxAttachmentRequest** | [**[]NetBoxAttachmentRequest**](NetBoxAttachmentRequest.md) |  | 
+
+### Return type
+
+[**[]NetBoxAttachment**](NetBoxAttachment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate
+
+> []NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate(ctx).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	netBoxAttachmentRequest := []openapiclient.NetBoxAttachmentRequest{*openapiclient.NewNetBoxAttachmentRequest("ObjectType_example", int64(123), "TODO")} // []NetBoxAttachmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate(context.Background()).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate`: []NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsBulkUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsBulkUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **netBoxAttachmentRequest** | [**[]NetBoxAttachmentRequest**](NetBoxAttachmentRequest.md) |  | 
+
+### Return type
+
+[**[]NetBoxAttachment**](NetBoxAttachment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsCreate
+
+> NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsCreate(ctx).PluginsNetboxAttachmentsNetboxAttachmentsCreateRequest(pluginsNetboxAttachmentsNetboxAttachmentsCreateRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	pluginsNetboxAttachmentsNetboxAttachmentsCreateRequest := openapiclient.plugins_netbox_attachments_netbox_attachments_create_request{NetBoxAttachmentRequest: openapiclient.NewNetBoxAttachmentRequest("ObjectType_example", int64(123), "TODO")} // PluginsNetboxAttachmentsNetboxAttachmentsCreateRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsCreate(context.Background()).PluginsNetboxAttachmentsNetboxAttachmentsCreateRequest(pluginsNetboxAttachmentsNetboxAttachmentsCreateRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsCreate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsCreate`: NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsCreate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsCreateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **pluginsNetboxAttachmentsNetboxAttachmentsCreateRequest** | [**PluginsNetboxAttachmentsNetboxAttachmentsCreateRequest**](PluginsNetboxAttachmentsNetboxAttachmentsCreateRequest.md) |  | 
+
+### Return type
+
+[**NetBoxAttachment**](NetBoxAttachment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsDestroy
+
+> PluginsNetboxAttachmentsNetboxAttachmentsDestroy(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this NetBox Attachment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsDestroy(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsDestroy``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this NetBox Attachment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsDestroyRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+ (empty response body)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: Not defined
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsList
+
+> PaginatedNetBoxAttachmentList PluginsNetboxAttachmentsNetboxAttachmentsList(ctx).Created(created).CreatedByRequest(createdByRequest).Description(description).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+    "time"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	created := time.Now() // time.Time |  (optional)
+	createdByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	description := "description_example" // string |  (optional)
+	id := []int32{int32(123)} // []int32 |  (optional)
+	idEmpty := true // bool |  (optional)
+	idGt := []int32{int32(123)} // []int32 |  (optional)
+	idGte := []int32{int32(123)} // []int32 |  (optional)
+	idLt := []int32{int32(123)} // []int32 |  (optional)
+	idLte := []int32{int32(123)} // []int32 |  (optional)
+	idN := []int32{int32(123)} // []int32 |  (optional)
+	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedEmpty := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedGte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLt := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedLte := []time.Time{time.Now()} // []time.Time |  (optional)
+	lastUpdatedN := []time.Time{time.Now()} // []time.Time |  (optional)
+	limit := int32(56) // int32 | Number of results to return per page. (optional)
+	modifiedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+	name := "name_example" // string |  (optional)
+	objectId := []int32{int32(123)} // []int32 |  (optional)
+	objectIdEmpty := true // bool |  (optional)
+	objectIdGt := []int32{int32(123)} // []int32 |  (optional)
+	objectIdGte := []int32{int32(123)} // []int32 |  (optional)
+	objectIdLt := []int32{int32(123)} // []int32 |  (optional)
+	objectIdLte := []int32{int32(123)} // []int32 |  (optional)
+	objectIdN := []int32{int32(123)} // []int32 |  (optional)
+	objectType := "objectType_example" // string |  (optional)
+	objectTypeN := "objectTypeN_example" // string |  (optional)
+	objectTypeId := int32(56) // int32 |  (optional)
+	objectTypeIdN := int32(56) // int32 |  (optional)
+	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
+	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
+	q := "q_example" // string | Search (optional)
+	tag := []string{"Inner_example"} // []string |  (optional)
+	tagN := []string{"Inner_example"} // []string |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
+	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsList(context.Background()).Created(created).CreatedByRequest(createdByRequest).Description(description).Id(id).IdEmpty(idEmpty).IdGt(idGt).IdGte(idGte).IdLt(idLt).IdLte(idLte).IdN(idN).LastUpdated(lastUpdated).LastUpdatedEmpty(lastUpdatedEmpty).LastUpdatedGt(lastUpdatedGt).LastUpdatedGte(lastUpdatedGte).LastUpdatedLt(lastUpdatedLt).LastUpdatedLte(lastUpdatedLte).LastUpdatedN(lastUpdatedN).Limit(limit).ModifiedByRequest(modifiedByRequest).Name(name).ObjectId(objectId).ObjectIdEmpty(objectIdEmpty).ObjectIdGt(objectIdGt).ObjectIdGte(objectIdGte).ObjectIdLt(objectIdLt).ObjectIdLte(objectIdLte).ObjectIdN(objectIdN).ObjectType(objectType).ObjectTypeN(objectTypeN).ObjectTypeId(objectTypeId).ObjectTypeIdN(objectTypeIdN).Offset(offset).Ordering(ordering).Q(q).Tag(tag).TagN(tagN).TagId(tagId).TagIdN(tagIdN).UpdatedByRequest(updatedByRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsList``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsList`: PaginatedNetBoxAttachmentList
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsList`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsListRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **created** | **time.Time** |  | 
+ **createdByRequest** | **string** |  | 
+ **description** | **string** |  | 
+ **id** | **[]int32** |  | 
+ **idEmpty** | **bool** |  | 
+ **idGt** | **[]int32** |  | 
+ **idGte** | **[]int32** |  | 
+ **idLt** | **[]int32** |  | 
+ **idLte** | **[]int32** |  | 
+ **idN** | **[]int32** |  | 
+ **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedEmpty** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedGte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLt** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedLte** | [**[]time.Time**](time.Time.md) |  | 
+ **lastUpdatedN** | [**[]time.Time**](time.Time.md) |  | 
+ **limit** | **int32** | Number of results to return per page. | 
+ **modifiedByRequest** | **string** |  | 
+ **name** | **string** |  | 
+ **objectId** | **[]int32** |  | 
+ **objectIdEmpty** | **bool** |  | 
+ **objectIdGt** | **[]int32** |  | 
+ **objectIdGte** | **[]int32** |  | 
+ **objectIdLt** | **[]int32** |  | 
+ **objectIdLte** | **[]int32** |  | 
+ **objectIdN** | **[]int32** |  | 
+ **objectType** | **string** |  | 
+ **objectTypeN** | **string** |  | 
+ **objectTypeId** | **int32** |  | 
+ **objectTypeIdN** | **int32** |  | 
+ **offset** | **int32** | The initial index from which to return the results. | 
+ **ordering** | **string** | Which field to use when ordering the results. | 
+ **q** | **string** | Search | 
+ **tag** | **[]string** |  | 
+ **tagN** | **[]string** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
+ **updatedByRequest** | **string** |  | 
+
+### Return type
+
+[**PaginatedNetBoxAttachmentList**](PaginatedNetBoxAttachmentList.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate
+
+> NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate(ctx, id).PatchedNetBoxAttachmentRequest(patchedNetBoxAttachmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this NetBox Attachment.
+	patchedNetBoxAttachmentRequest := *openapiclient.NewPatchedNetBoxAttachmentRequest() // PatchedNetBoxAttachmentRequest |  (optional)
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate(context.Background(), id).PatchedNetBoxAttachmentRequest(patchedNetBoxAttachmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate`: NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsPartialUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this NetBox Attachment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsPartialUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **patchedNetBoxAttachmentRequest** | [**PatchedNetBoxAttachmentRequest**](PatchedNetBoxAttachmentRequest.md) |  | 
+
+### Return type
+
+[**NetBoxAttachment**](NetBoxAttachment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, multipart/form-data
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsRetrieve
+
+> NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsRetrieve(ctx, id).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this NetBox Attachment.
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsRetrieve(context.Background(), id).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsRetrieve``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsRetrieve`: NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsRetrieve`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this NetBox Attachment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsRetrieveRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+
+### Return type
+
+[**NetBoxAttachment**](NetBoxAttachment.md)
+
+### Authorization
+
+[cookieAuth](../README.md#cookieAuth), [tokenAuth](../README.md#tokenAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
+[[Back to Model list]](../README.md#documentation-for-models)
+[[Back to README]](../README.md)
+
+
+## PluginsNetboxAttachmentsNetboxAttachmentsUpdate
+
+> NetBoxAttachment PluginsNetboxAttachmentsNetboxAttachmentsUpdate(ctx, id).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+
+
+
+
+
+### Example
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"os"
+	openapiclient "github.com/netbox-community/go-netbox/v4"
+)
+
+func main() {
+	id := int32(56) // int32 | A unique integer value identifying this NetBox Attachment.
+	netBoxAttachmentRequest := *openapiclient.NewNetBoxAttachmentRequest("ObjectType_example", int64(123), "TODO") // NetBoxAttachmentRequest | 
+
+	configuration := openapiclient.NewConfiguration()
+	apiClient := openapiclient.NewAPIClient(configuration)
+	resp, r, err := apiClient.PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsUpdate(context.Background(), id).NetBoxAttachmentRequest(netBoxAttachmentRequest).Execute()
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsUpdate``: %v\n", err)
+		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
+	}
+	// response from `PluginsNetboxAttachmentsNetboxAttachmentsUpdate`: NetBoxAttachment
+	fmt.Fprintf(os.Stdout, "Response from `PluginsAPI.PluginsNetboxAttachmentsNetboxAttachmentsUpdate`: %v\n", resp)
+}
+```
+
+### Path Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
+**id** | **int32** | A unique integer value identifying this NetBox Attachment. | 
+
+### Other Parameters
+
+Other parameters are passed through a pointer to a apiPluginsNetboxAttachmentsNetboxAttachmentsUpdateRequest struct via the builder pattern
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+
+ **netBoxAttachmentRequest** | [**NetBoxAttachmentRequest**](NetBoxAttachmentRequest.md) |  | 
+
+### Return type
+
+[**NetBoxAttachment**](NetBoxAttachment.md)
 
 ### Authorization
 
@@ -21483,7 +27236,7 @@ Name | Type | Description  | Notes
 
 ## PluginsSecretsSecretRolesCreate
 
-> SecretRole PluginsSecretsSecretRolesCreate(ctx).SecretRoleRequest(secretRoleRequest).Execute()
+> SecretRole PluginsSecretsSecretRolesCreate(ctx).PluginsSecretsSecretRolesCreateRequest(pluginsSecretsSecretRolesCreateRequest).Execute()
 
 
 
@@ -21502,11 +27255,11 @@ import (
 )
 
 func main() {
-	secretRoleRequest := *openapiclient.NewSecretRoleRequest("Name_example", "Slug_example") // SecretRoleRequest | 
+	pluginsSecretsSecretRolesCreateRequest := openapiclient.plugins_secrets_secret_roles_create_request{SecretRoleRequest: openapiclient.NewSecretRoleRequest("Name_example", "Slug_example")} // PluginsSecretsSecretRolesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsSecretsSecretRolesCreate(context.Background()).SecretRoleRequest(secretRoleRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsSecretsSecretRolesCreate(context.Background()).PluginsSecretsSecretRolesCreateRequest(pluginsSecretsSecretRolesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsSecretsSecretRolesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -21527,7 +27280,7 @@ Other parameters are passed through a pointer to a apiPluginsSecretsSecretRolesC
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **secretRoleRequest** | [**SecretRoleRequest**](SecretRoleRequest.md) |  | 
+ **pluginsSecretsSecretRolesCreateRequest** | [**PluginsSecretsSecretRolesCreateRequest**](PluginsSecretsSecretRolesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -21717,8 +27470,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -21824,8 +27577,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -22258,7 +28011,7 @@ Name | Type | Description  | Notes
 
 ## PluginsSecretsSecretsCreate
 
-> Secret PluginsSecretsSecretsCreate(ctx).SecretRequest(secretRequest).Execute()
+> Secret PluginsSecretsSecretsCreate(ctx).PluginsSecretsSecretsCreateRequest(pluginsSecretsSecretsCreateRequest).Execute()
 
 
 
@@ -22277,11 +28030,11 @@ import (
 )
 
 func main() {
-	secretRequest := *openapiclient.NewSecretRequest("AssignedObjectType_example", int32(123), openapiclient.PatchedSecretRequest_role{BriefSecretRoleRequest: openapiclient.NewBriefSecretRoleRequest("Name_example", "Slug_example")}, "Plaintext_example") // SecretRequest | 
+	pluginsSecretsSecretsCreateRequest := openapiclient.plugins_secrets_secrets_create_request{SecretRequest: openapiclient.NewSecretRequest("AssignedObjectType_example", int32(123), openapiclient.PatchedSecretRequest_role{BriefSecretRoleRequest: openapiclient.NewBriefSecretRoleRequest("Name_example", "Slug_example")}, "Plaintext_example")} // PluginsSecretsSecretsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.PluginsAPI.PluginsSecretsSecretsCreate(context.Background()).SecretRequest(secretRequest).Execute()
+	resp, r, err := apiClient.PluginsAPI.PluginsSecretsSecretsCreate(context.Background()).PluginsSecretsSecretsCreateRequest(pluginsSecretsSecretsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `PluginsAPI.PluginsSecretsSecretsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -22302,7 +28055,7 @@ Other parameters are passed through a pointer to a apiPluginsSecretsSecretsCreat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **secretRequest** | [**SecretRequest**](SecretRequest.md) |  | 
+ **pluginsSecretsSecretsCreateRequest** | [**PluginsSecretsSecretsCreateRequest**](PluginsSecretsSecretsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -22509,8 +28262,8 @@ func main() {
 	roleIdN := []int32{int32(123)} // []int32 | Role (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -22633,8 +28386,8 @@ Name | Type | Description  | Notes
  **roleIdN** | **[]int32** | Role (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -23253,8 +29006,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	user := []string{"Inner_example"} // []string | User (name) (optional)
 	userN := []string{"Inner_example"} // []string | User (name) (optional)
@@ -23313,8 +29066,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **user** | **[]string** | User (name) | 
  **userN** | **[]string** | User (name) | 

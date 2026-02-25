@@ -7,6 +7,8 @@
 
 * `FAILED` (value: `"failed"`)
 
+* `NULL` (value: `"null"`)
+
 * `OFFLINE` (value: `"offline"`)
 
 * `PLANNED` (value: `"planned"`)

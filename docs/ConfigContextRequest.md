@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | **string** |  | 
 **Weight** | Pointer to **int32** |  | [optional] 
+**Profile** | Pointer to [**NullableConfigContextRequestProfile**](ConfigContextRequestProfile.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **IsActive** | Pointer to **bool** |  | [optional] 
 **Regions** | Pointer to **[]int32** |  | [optional] 
@@ -21,7 +22,7 @@ Name | Type | Description | Notes
 **TenantGroups** | Pointer to **[]int32** |  | [optional] 
 **Tenants** | Pointer to **[]int32** |  | [optional] 
 **Tags** | Pointer to **[]string** |  | [optional] 
-**DataSource** | Pointer to [**ConfigContextRequestDataSource**](ConfigContextRequestDataSource.md) |  | [optional] 
+**DataSource** | Pointer to [**ConfigContextProfileRequestDataSource**](ConfigContextProfileRequestDataSource.md) |  | [optional] 
 **Data** | **interface{}** |  | 
 
 ## Methods
@@ -88,6 +89,41 @@ SetWeight sets Weight field to given value.
 
 HasWeight returns a boolean if a field has been set.
 
+### GetProfile
+
+`func (o *ConfigContextRequest) GetProfile() ConfigContextRequestProfile`
+
+GetProfile returns the Profile field if non-nil, zero value otherwise.
+
+### GetProfileOk
+
+`func (o *ConfigContextRequest) GetProfileOk() (*ConfigContextRequestProfile, bool)`
+
+GetProfileOk returns a tuple with the Profile field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetProfile
+
+`func (o *ConfigContextRequest) SetProfile(v ConfigContextRequestProfile)`
+
+SetProfile sets Profile field to given value.
+
+### HasProfile
+
+`func (o *ConfigContextRequest) HasProfile() bool`
+
+HasProfile returns a boolean if a field has been set.
+
+### SetProfileNil
+
+`func (o *ConfigContextRequest) SetProfileNil(b bool)`
+
+ SetProfileNil sets the value for Profile to be an explicit nil
+
+### UnsetProfile
+`func (o *ConfigContextRequest) UnsetProfile()`
+
+UnsetProfile ensures that no value is present for Profile, not even an explicit nil
 ### GetDescription
 
 `func (o *ConfigContextRequest) GetDescription() string`
@@ -465,20 +501,20 @@ HasTags returns a boolean if a field has been set.
 
 ### GetDataSource
 
-`func (o *ConfigContextRequest) GetDataSource() ConfigContextRequestDataSource`
+`func (o *ConfigContextRequest) GetDataSource() ConfigContextProfileRequestDataSource`
 
 GetDataSource returns the DataSource field if non-nil, zero value otherwise.
 
 ### GetDataSourceOk
 
-`func (o *ConfigContextRequest) GetDataSourceOk() (*ConfigContextRequestDataSource, bool)`
+`func (o *ConfigContextRequest) GetDataSourceOk() (*ConfigContextProfileRequestDataSource, bool)`
 
 GetDataSourceOk returns a tuple with the DataSource field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDataSource
 
-`func (o *ConfigContextRequest) SetDataSource(v ConfigContextRequestDataSource)`
+`func (o *ConfigContextRequest) SetDataSource(v ConfigContextProfileRequestDataSource)`
 
 SetDataSource sets DataSource field to given value.
 

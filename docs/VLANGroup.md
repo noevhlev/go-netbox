@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 **ScopeType** | Pointer to **NullableString** |  | [optional] 
 **ScopeId** | Pointer to **NullableInt32** |  | [optional] 
 **Scope** | Pointer to **interface{}** |  | [optional] [readonly] 
-**VidRanges** | Pointer to [**[][][]int32**]([][]int32.md) |  | [optional] 
+**VidRanges** | Pointer to **[][]int32** |  | [optional] 
 **Tenant** | Pointer to [**NullableBriefTenant**](BriefTenant.md) |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **Tags** | Pointer to [**[]NestedTag**](NestedTag.md) |  | [optional] 
@@ -274,20 +274,20 @@ HasScope returns a boolean if a field has been set.
 UnsetScope ensures that no value is present for Scope, not even an explicit nil
 ### GetVidRanges
 
-`func (o *VLANGroup) GetVidRanges() [][][]int32`
+`func (o *VLANGroup) GetVidRanges() [][]int32`
 
 GetVidRanges returns the VidRanges field if non-nil, zero value otherwise.
 
 ### GetVidRangesOk
 
-`func (o *VLANGroup) GetVidRangesOk() (*[][][]int32, bool)`
+`func (o *VLANGroup) GetVidRangesOk() (*[][]int32, bool)`
 
 GetVidRangesOk returns a tuple with the VidRanges field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetVidRanges
 
-`func (o *VLANGroup) SetVidRanges(v [][][]int32)`
+`func (o *VLANGroup) SetVidRanges(v [][]int32)`
 
 SetVidRanges sets VidRanges field to given value.
 

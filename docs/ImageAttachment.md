@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **Parent** | Pointer to **interface{}** |  | [optional] [readonly] 
 **Name** | Pointer to **string** |  | [optional] 
 **Image** | **string** |  | 
+**Description** | Pointer to **string** |  | [optional] 
 **ImageHeight** | **int32** |  | [readonly] 
 **ImageWidth** | **int32** |  | [readonly] 
 **Created** | Pointer to **NullableTime** |  | [optional] [readonly] 
@@ -215,6 +216,31 @@ and a boolean to check if the value has been set.
 
 SetImage sets Image field to given value.
 
+
+### GetDescription
+
+`func (o *ImageAttachment) GetDescription() string`
+
+GetDescription returns the Description field if non-nil, zero value otherwise.
+
+### GetDescriptionOk
+
+`func (o *ImageAttachment) GetDescriptionOk() (*string, bool)`
+
+GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDescription
+
+`func (o *ImageAttachment) SetDescription(v string)`
+
+SetDescription sets Description field to given value.
+
+### HasDescription
+
+`func (o *ImageAttachment) HasDescription() bool`
+
+HasDescription returns a boolean if a field has been set.
 
 ### GetImageHeight
 

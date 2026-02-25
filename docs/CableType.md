@@ -19,13 +19,31 @@
 
 * `CAT8` (value: `"cat8"`)
 
+* `MRJ21_TRUNK` (value: `"mrj21-trunk"`)
+
 * `DAC_ACTIVE` (value: `"dac-active"`)
 
 * `DAC_PASSIVE` (value: `"dac-passive"`)
 
-* `MRJ21_TRUNK` (value: `"mrj21-trunk"`)
-
 * `COAXIAL` (value: `"coaxial"`)
+
+* `RG_6` (value: `"rg-6"`)
+
+* `RG_8` (value: `"rg-8"`)
+
+* `RG_11` (value: `"rg-11"`)
+
+* `RG_59` (value: `"rg-59"`)
+
+* `RG_62` (value: `"rg-62"`)
+
+* `RG_213` (value: `"rg-213"`)
+
+* `LMR_100` (value: `"lmr-100"`)
+
+* `LMR_200` (value: `"lmr-200"`)
+
+* `LMR_400` (value: `"lmr-400"`)
 
 * `MMF` (value: `"mmf"`)
 
@@ -47,9 +65,9 @@
 
 * `AOC` (value: `"aoc"`)
 
-* `USB` (value: `"usb"`)
-
 * `POWER` (value: `"power"`)
+
+* `USB` (value: `"usb"`)
 
 * `EMPTY` (value: `""`)
 

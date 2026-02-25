@@ -306,7 +306,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsCircuitGroupAssignmentsCreate
 
-> CircuitGroupAssignment CircuitsCircuitGroupAssignmentsCreate(ctx).WritableCircuitGroupAssignmentRequest(writableCircuitGroupAssignmentRequest).Execute()
+> CircuitGroupAssignment CircuitsCircuitGroupAssignmentsCreate(ctx).CircuitsCircuitGroupAssignmentsCreateRequest(circuitsCircuitGroupAssignmentsCreateRequest).Execute()
 
 
 
@@ -325,11 +325,11 @@ import (
 )
 
 func main() {
-	writableCircuitGroupAssignmentRequest := *openapiclient.NewWritableCircuitGroupAssignmentRequest(openapiclient.BriefCircuitGroupAssignmentSerializer_Request_group{BriefCircuitGroupRequest: openapiclient.NewBriefCircuitGroupRequest("Name_example")}, "MemberType_example", int64(123)) // WritableCircuitGroupAssignmentRequest | 
+	circuitsCircuitGroupAssignmentsCreateRequest := openapiclient.circuits_circuit_group_assignments_create_request{WritableCircuitGroupAssignmentRequest: openapiclient.NewWritableCircuitGroupAssignmentRequest(openapiclient.BriefCircuitGroupAssignmentSerializer_Request_group{BriefCircuitGroupRequest: openapiclient.NewBriefCircuitGroupRequest("Name_example")}, "MemberType_example", int64(123))} // CircuitsCircuitGroupAssignmentsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitGroupAssignmentsCreate(context.Background()).WritableCircuitGroupAssignmentRequest(writableCircuitGroupAssignmentRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitGroupAssignmentsCreate(context.Background()).CircuitsCircuitGroupAssignmentsCreateRequest(circuitsCircuitGroupAssignmentsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsCircuitGroupAssignmentsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -350,7 +350,7 @@ Other parameters are passed through a pointer to a apiCircuitsCircuitGroupAssign
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableCircuitGroupAssignmentRequest** | [**WritableCircuitGroupAssignmentRequest**](WritableCircuitGroupAssignmentRequest.md) |  | 
+ **circuitsCircuitGroupAssignmentsCreateRequest** | [**CircuitsCircuitGroupAssignmentsCreateRequest**](CircuitsCircuitGroupAssignmentsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -507,8 +507,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualCircuit := []string{"Inner_example"} // []string |  (optional)
 	virtualCircuitId := []int32{int32(123)} // []int32 |  (optional)
@@ -583,8 +583,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **virtualCircuit** | **[]string** |  | 
  **virtualCircuitId** | **[]int32** |  | 
@@ -1019,7 +1019,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsCircuitGroupsCreate
 
-> CircuitGroup CircuitsCircuitGroupsCreate(ctx).CircuitGroupRequest(circuitGroupRequest).Execute()
+> CircuitGroup CircuitsCircuitGroupsCreate(ctx).CircuitsCircuitGroupsCreateRequest(circuitsCircuitGroupsCreateRequest).Execute()
 
 
 
@@ -1038,11 +1038,11 @@ import (
 )
 
 func main() {
-	circuitGroupRequest := *openapiclient.NewCircuitGroupRequest("Name_example", "Slug_example") // CircuitGroupRequest | 
+	circuitsCircuitGroupsCreateRequest := openapiclient.circuits_circuit_groups_create_request{CircuitGroupRequest: openapiclient.NewCircuitGroupRequest("Name_example", "Slug_example")} // CircuitsCircuitGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitGroupsCreate(context.Background()).CircuitGroupRequest(circuitGroupRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitGroupsCreate(context.Background()).CircuitsCircuitGroupsCreateRequest(circuitsCircuitGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsCircuitGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1063,7 +1063,7 @@ Other parameters are passed through a pointer to a apiCircuitsCircuitGroupsCreat
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **circuitGroupRequest** | [**CircuitGroupRequest**](CircuitGroupRequest.md) |  | 
+ **circuitsCircuitGroupsCreateRequest** | [**CircuitsCircuitGroupsCreateRequest**](CircuitsCircuitGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1241,8 +1241,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -1344,8 +1344,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -1786,7 +1786,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsCircuitTerminationsCreate
 
-> CircuitTermination CircuitsCircuitTerminationsCreate(ctx).CircuitTerminationRequest(circuitTerminationRequest).Execute()
+> CircuitTermination CircuitsCircuitTerminationsCreate(ctx).CircuitsCircuitTerminationsCreateRequest(circuitsCircuitTerminationsCreateRequest).Execute()
 
 
 
@@ -1805,11 +1805,11 @@ import (
 )
 
 func main() {
-	circuitTerminationRequest := *openapiclient.NewCircuitTerminationRequest(openapiclient.CircuitTerminationRequest_circuit{BriefCircuitRequest: openapiclient.NewBriefCircuitRequest("Cid_example", openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")})}, openapiclient.Termination_side_1("A")) // CircuitTerminationRequest | 
+	circuitsCircuitTerminationsCreateRequest := openapiclient.circuits_circuit_terminations_create_request{CircuitTerminationRequest: openapiclient.NewCircuitTerminationRequest(openapiclient.CircuitTerminationRequest_circuit{BriefCircuitRequest: openapiclient.NewBriefCircuitRequest("Cid_example", openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")})}, openapiclient.Termination_side_1("A"))} // CircuitsCircuitTerminationsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitTerminationsCreate(context.Background()).CircuitTerminationRequest(circuitTerminationRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitTerminationsCreate(context.Background()).CircuitsCircuitTerminationsCreateRequest(circuitsCircuitTerminationsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsCircuitTerminationsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1830,7 +1830,7 @@ Other parameters are passed through a pointer to a apiCircuitsCircuitTermination
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **circuitTerminationRequest** | [**CircuitTerminationRequest**](CircuitTerminationRequest.md) |  | 
+ **circuitsCircuitTerminationsCreateRequest** | [**CircuitsCircuitTerminationsCreateRequest**](CircuitsCircuitTerminationsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2032,8 +2032,8 @@ func main() {
 	siteIdN := []int32{int32(123)} // []int32 | Site (ID) (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	termSide := openapiclient.Termination_side("A") // TerminationSide | * `A` - A * `Z` - Z (optional)
 	terminationId := []int32{int32(123)} // []int32 |  (optional)
 	terminationIdEmpty := true // bool |  (optional)
@@ -2181,8 +2181,8 @@ Name | Type | Description  | Notes
  **siteIdN** | **[]int32** | Site (ID) | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **termSide** | [**TerminationSide**](TerminationSide.md) | * &#x60;A&#x60; - A * &#x60;Z&#x60; - Z | 
  **terminationId** | **[]int32** |  | 
  **terminationIdEmpty** | **bool** |  | 
@@ -2715,7 +2715,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsCircuitTypesCreate
 
-> CircuitType CircuitsCircuitTypesCreate(ctx).CircuitTypeRequest(circuitTypeRequest).Execute()
+> CircuitType CircuitsCircuitTypesCreate(ctx).CircuitsCircuitTypesCreateRequest(circuitsCircuitTypesCreateRequest).Execute()
 
 
 
@@ -2734,11 +2734,11 @@ import (
 )
 
 func main() {
-	circuitTypeRequest := *openapiclient.NewCircuitTypeRequest("Name_example", "Slug_example") // CircuitTypeRequest | 
+	circuitsCircuitTypesCreateRequest := openapiclient.circuits_circuit_types_create_request{CircuitTypeRequest: openapiclient.NewCircuitTypeRequest("Name_example", "Slug_example")} // CircuitsCircuitTypesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitTypesCreate(context.Background()).CircuitTypeRequest(circuitTypeRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitTypesCreate(context.Background()).CircuitsCircuitTypesCreateRequest(circuitsCircuitTypesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsCircuitTypesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2759,7 +2759,7 @@ Other parameters are passed through a pointer to a apiCircuitsCircuitTypesCreate
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **circuitTypeRequest** | [**CircuitTypeRequest**](CircuitTypeRequest.md) |  | 
+ **circuitsCircuitTypesCreateRequest** | [**CircuitsCircuitTypesCreateRequest**](CircuitsCircuitTypesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2950,8 +2950,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -3058,8 +3058,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -3492,7 +3492,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsCircuitsCreate
 
-> Circuit CircuitsCircuitsCreate(ctx).WritableCircuitRequest(writableCircuitRequest).Execute()
+> Circuit CircuitsCircuitsCreate(ctx).CircuitsCircuitsCreateRequest(circuitsCircuitsCreateRequest).Execute()
 
 
 
@@ -3511,11 +3511,11 @@ import (
 )
 
 func main() {
-	writableCircuitRequest := *openapiclient.NewWritableCircuitRequest("Cid_example", openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, openapiclient.CircuitRequest_type{BriefCircuitTypeRequest: openapiclient.NewBriefCircuitTypeRequest("Name_example", "Slug_example")}) // WritableCircuitRequest | 
+	circuitsCircuitsCreateRequest := openapiclient.circuits_circuits_create_request{WritableCircuitRequest: openapiclient.NewWritableCircuitRequest("Cid_example", openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, openapiclient.CircuitRequest_type{BriefCircuitTypeRequest: openapiclient.NewBriefCircuitTypeRequest("Name_example", "Slug_example")})} // CircuitsCircuitsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitsCreate(context.Background()).WritableCircuitRequest(writableCircuitRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsCircuitsCreate(context.Background()).CircuitsCircuitsCreateRequest(circuitsCircuitsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsCircuitsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3536,7 +3536,7 @@ Other parameters are passed through a pointer to a apiCircuitsCircuitsCreateRequ
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableCircuitRequest** | [**WritableCircuitRequest**](WritableCircuitRequest.md) |  | 
+ **circuitsCircuitsCreateRequest** | [**CircuitsCircuitsCreateRequest**](CircuitsCircuitsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3766,8 +3766,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -3936,8 +3936,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -4393,7 +4393,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsProviderAccountsCreate
 
-> ProviderAccount CircuitsProviderAccountsCreate(ctx).ProviderAccountRequest(providerAccountRequest).Execute()
+> ProviderAccount CircuitsProviderAccountsCreate(ctx).CircuitsProviderAccountsCreateRequest(circuitsProviderAccountsCreateRequest).Execute()
 
 
 
@@ -4412,11 +4412,11 @@ import (
 )
 
 func main() {
-	providerAccountRequest := *openapiclient.NewProviderAccountRequest(openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, "Account_example") // ProviderAccountRequest | 
+	circuitsProviderAccountsCreateRequest := openapiclient.circuits_provider_accounts_create_request{ProviderAccountRequest: openapiclient.NewProviderAccountRequest(openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, "Account_example")} // CircuitsProviderAccountsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsProviderAccountsCreate(context.Background()).ProviderAccountRequest(providerAccountRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsProviderAccountsCreate(context.Background()).CircuitsProviderAccountsCreateRequest(circuitsProviderAccountsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsProviderAccountsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4437,7 +4437,7 @@ Other parameters are passed through a pointer to a apiCircuitsProviderAccountsCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **providerAccountRequest** | [**ProviderAccountRequest**](ProviderAccountRequest.md) |  | 
+ **circuitsProviderAccountsCreateRequest** | [**CircuitsProviderAccountsCreateRequest**](CircuitsProviderAccountsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4625,8 +4625,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -4730,8 +4730,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -5164,7 +5164,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsProviderNetworksCreate
 
-> ProviderNetwork CircuitsProviderNetworksCreate(ctx).ProviderNetworkRequest(providerNetworkRequest).Execute()
+> ProviderNetwork CircuitsProviderNetworksCreate(ctx).CircuitsProviderNetworksCreateRequest(circuitsProviderNetworksCreateRequest).Execute()
 
 
 
@@ -5183,11 +5183,11 @@ import (
 )
 
 func main() {
-	providerNetworkRequest := *openapiclient.NewProviderNetworkRequest(openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, "Name_example") // ProviderNetworkRequest | 
+	circuitsProviderNetworksCreateRequest := openapiclient.circuits_provider_networks_create_request{ProviderNetworkRequest: openapiclient.NewProviderNetworkRequest(openapiclient.BriefCircuitRequest_provider{BriefProviderRequest: openapiclient.NewBriefProviderRequest("Name_example", "Slug_example")}, "Name_example")} // CircuitsProviderNetworksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsProviderNetworksCreate(context.Background()).ProviderNetworkRequest(providerNetworkRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsProviderNetworksCreate(context.Background()).CircuitsProviderNetworksCreateRequest(circuitsProviderNetworksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsProviderNetworksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -5208,7 +5208,7 @@ Other parameters are passed through a pointer to a apiCircuitsProviderNetworksCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **providerNetworkRequest** | [**ProviderNetworkRequest**](ProviderNetworkRequest.md) |  | 
+ **circuitsProviderNetworksCreateRequest** | [**CircuitsProviderNetworksCreateRequest**](CircuitsProviderNetworksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -5390,8 +5390,8 @@ func main() {
 	serviceIdRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -5489,8 +5489,8 @@ Name | Type | Description  | Notes
  **serviceIdRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -5923,7 +5923,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsProvidersCreate
 
-> Provider CircuitsProvidersCreate(ctx).ProviderRequest(providerRequest).Execute()
+> Provider CircuitsProvidersCreate(ctx).CircuitsProvidersCreateRequest(circuitsProvidersCreateRequest).Execute()
 
 
 
@@ -5942,11 +5942,11 @@ import (
 )
 
 func main() {
-	providerRequest := *openapiclient.NewProviderRequest("Name_example", "Slug_example") // ProviderRequest | 
+	circuitsProvidersCreateRequest := openapiclient.circuits_providers_create_request{ProviderRequest: openapiclient.NewProviderRequest("Name_example", "Slug_example")} // CircuitsProvidersCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsProvidersCreate(context.Background()).ProviderRequest(providerRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsProvidersCreate(context.Background()).CircuitsProvidersCreateRequest(circuitsProvidersCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsProvidersCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -5967,7 +5967,7 @@ Other parameters are passed through a pointer to a apiCircuitsProvidersCreateReq
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **providerRequest** | [**ProviderRequest**](ProviderRequest.md) |  | 
+ **circuitsProvidersCreateRequest** | [**CircuitsProvidersCreateRequest**](CircuitsProvidersCreateRequest.md) |  | 
 
 ### Return type
 
@@ -6077,8 +6077,8 @@ import (
 )
 
 func main() {
-	asn := []int64{int64(123)} // []int64 | ASN (optional)
-	asnN := []int64{int64(123)} // []int64 | ASN (optional)
+	asn := []string{"Inner_example"} // []string | ASN (optional)
+	asnN := []string{"Inner_example"} // []string | ASN (optional)
 	asnId := []int32{int32(123)} // []int32 | ASN (ID) (optional)
 	asnIdN := []int32{int32(123)} // []int32 | ASN (ID) (optional)
 	contact := []int32{int32(123)} // []int32 | Contact (optional)
@@ -6167,8 +6167,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -6194,8 +6194,8 @@ Other parameters are passed through a pointer to a apiCircuitsProvidersListReque
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **asn** | **[]int64** | ASN | 
- **asnN** | **[]int64** | ASN | 
+ **asn** | **[]string** | ASN | 
+ **asnN** | **[]string** | ASN | 
  **asnId** | **[]int32** | ASN (ID) | 
  **asnIdN** | **[]int32** | ASN (ID) | 
  **contact** | **[]int32** | Contact | 
@@ -6284,8 +6284,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -6718,7 +6718,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsVirtualCircuitTerminationsCreate
 
-> VirtualCircuitTermination CircuitsVirtualCircuitTerminationsCreate(ctx).WritableVirtualCircuitTerminationRequest(writableVirtualCircuitTerminationRequest).Execute()
+> VirtualCircuitTermination CircuitsVirtualCircuitTerminationsCreate(ctx).CircuitsVirtualCircuitTerminationsCreateRequest(circuitsVirtualCircuitTerminationsCreateRequest).Execute()
 
 
 
@@ -6737,11 +6737,11 @@ import (
 )
 
 func main() {
-	writableVirtualCircuitTerminationRequest := *openapiclient.NewWritableVirtualCircuitTerminationRequest(openapiclient.PatchedWritableVirtualCircuitTerminationRequest_virtual_circuit{BriefVirtualCircuitRequest: openapiclient.NewBriefVirtualCircuitRequest("Cid_example", openapiclient.BriefVirtualCircuitRequest_provider_network{BriefProviderNetworkRequest: openapiclient.NewBriefProviderNetworkRequest("Name_example")})}, openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")}) // WritableVirtualCircuitTerminationRequest | 
+	circuitsVirtualCircuitTerminationsCreateRequest := openapiclient.circuits_virtual_circuit_terminations_create_request{WritableVirtualCircuitTerminationRequest: openapiclient.NewWritableVirtualCircuitTerminationRequest(openapiclient.PatchedWritableVirtualCircuitTerminationRequest_virtual_circuit{BriefVirtualCircuitRequest: openapiclient.NewBriefVirtualCircuitRequest("Cid_example", openapiclient.BriefVirtualCircuitRequest_provider_network{BriefProviderNetworkRequest: openapiclient.NewBriefProviderNetworkRequest("Name_example")})}, openapiclient.PatchedWritableVirtualCircuitTerminationRequest_interface{BriefInterfaceRequest: openapiclient.NewBriefInterfaceRequest(openapiclient.BriefInterfaceRequest_device{BriefDeviceRequest: openapiclient.NewBriefDeviceRequest()}, "Name_example")})} // CircuitsVirtualCircuitTerminationsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitTerminationsCreate(context.Background()).WritableVirtualCircuitTerminationRequest(writableVirtualCircuitTerminationRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitTerminationsCreate(context.Background()).CircuitsVirtualCircuitTerminationsCreateRequest(circuitsVirtualCircuitTerminationsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsVirtualCircuitTerminationsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -6762,7 +6762,7 @@ Other parameters are passed through a pointer to a apiCircuitsVirtualCircuitTerm
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableVirtualCircuitTerminationRequest** | [**WritableVirtualCircuitTerminationRequest**](WritableVirtualCircuitTerminationRequest.md) |  | 
+ **circuitsVirtualCircuitTerminationsCreateRequest** | [**CircuitsVirtualCircuitTerminationsCreateRequest**](CircuitsVirtualCircuitTerminationsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -6939,8 +6939,8 @@ func main() {
 	roleRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualCircuitId := []int32{int32(123)} // []int32 | Virtual circuit (optional)
 	virtualCircuitIdN := []int32{int32(123)} // []int32 | Virtual circuit (optional)
@@ -7035,8 +7035,8 @@ Name | Type | Description  | Notes
  **roleRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **virtualCircuitId** | **[]int32** | Virtual circuit | 
  **virtualCircuitIdN** | **[]int32** | Virtual circuit | 
@@ -7541,7 +7541,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsVirtualCircuitTypesCreate
 
-> VirtualCircuitType CircuitsVirtualCircuitTypesCreate(ctx).VirtualCircuitTypeRequest(virtualCircuitTypeRequest).Execute()
+> VirtualCircuitType CircuitsVirtualCircuitTypesCreate(ctx).CircuitsVirtualCircuitTypesCreateRequest(circuitsVirtualCircuitTypesCreateRequest).Execute()
 
 
 
@@ -7560,11 +7560,11 @@ import (
 )
 
 func main() {
-	virtualCircuitTypeRequest := *openapiclient.NewVirtualCircuitTypeRequest("Name_example", "Slug_example") // VirtualCircuitTypeRequest | 
+	circuitsVirtualCircuitTypesCreateRequest := openapiclient.circuits_virtual_circuit_types_create_request{VirtualCircuitTypeRequest: openapiclient.NewVirtualCircuitTypeRequest("Name_example", "Slug_example")} // CircuitsVirtualCircuitTypesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitTypesCreate(context.Background()).VirtualCircuitTypeRequest(virtualCircuitTypeRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitTypesCreate(context.Background()).CircuitsVirtualCircuitTypesCreateRequest(circuitsVirtualCircuitTypesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsVirtualCircuitTypesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -7585,7 +7585,7 @@ Other parameters are passed through a pointer to a apiCircuitsVirtualCircuitType
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **virtualCircuitTypeRequest** | [**VirtualCircuitTypeRequest**](VirtualCircuitTypeRequest.md) |  | 
+ **circuitsVirtualCircuitTypesCreateRequest** | [**CircuitsVirtualCircuitTypesCreateRequest**](CircuitsVirtualCircuitTypesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -7776,8 +7776,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -7884,8 +7884,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -8318,7 +8318,7 @@ Name | Type | Description  | Notes
 
 ## CircuitsVirtualCircuitsCreate
 
-> VirtualCircuit CircuitsVirtualCircuitsCreate(ctx).WritableVirtualCircuitRequest(writableVirtualCircuitRequest).Execute()
+> VirtualCircuit CircuitsVirtualCircuitsCreate(ctx).CircuitsVirtualCircuitsCreateRequest(circuitsVirtualCircuitsCreateRequest).Execute()
 
 
 
@@ -8337,11 +8337,11 @@ import (
 )
 
 func main() {
-	writableVirtualCircuitRequest := *openapiclient.NewWritableVirtualCircuitRequest("Cid_example", openapiclient.BriefVirtualCircuitRequest_provider_network{BriefProviderNetworkRequest: openapiclient.NewBriefProviderNetworkRequest("Name_example")}, openapiclient.PatchedWritableVirtualCircuitRequest_type{BriefVirtualCircuitTypeRequest: openapiclient.NewBriefVirtualCircuitTypeRequest("Name_example", "Slug_example")}) // WritableVirtualCircuitRequest | 
+	circuitsVirtualCircuitsCreateRequest := openapiclient.circuits_virtual_circuits_create_request{WritableVirtualCircuitRequest: openapiclient.NewWritableVirtualCircuitRequest("Cid_example", openapiclient.BriefVirtualCircuitRequest_provider_network{BriefProviderNetworkRequest: openapiclient.NewBriefProviderNetworkRequest("Name_example")}, openapiclient.PatchedWritableVirtualCircuitRequest_type{BriefVirtualCircuitTypeRequest: openapiclient.NewBriefVirtualCircuitTypeRequest("Name_example", "Slug_example")})} // CircuitsVirtualCircuitsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitsCreate(context.Background()).WritableVirtualCircuitRequest(writableVirtualCircuitRequest).Execute()
+	resp, r, err := apiClient.CircuitsAPI.CircuitsVirtualCircuitsCreate(context.Background()).CircuitsVirtualCircuitsCreateRequest(circuitsVirtualCircuitsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `CircuitsAPI.CircuitsVirtualCircuitsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -8362,7 +8362,7 @@ Other parameters are passed through a pointer to a apiCircuitsVirtualCircuitsCre
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableVirtualCircuitRequest** | [**WritableVirtualCircuitRequest**](WritableVirtualCircuitRequest.md) |  | 
+ **circuitsVirtualCircuitsCreateRequest** | [**CircuitsVirtualCircuitsCreateRequest**](CircuitsVirtualCircuitsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -8550,8 +8550,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -8667,8 +8667,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 

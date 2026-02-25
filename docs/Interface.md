@@ -17,6 +17,7 @@ Name | Type | Description | Notes
 **Enabled** | Pointer to **bool** |  | [optional] 
 **Parent** | Pointer to [**NullableNestedInterface**](NestedInterface.md) |  | [optional] 
 **Bridge** | Pointer to [**NullableNestedInterface**](NestedInterface.md) |  | [optional] 
+**BridgeInterfaces** | [**[]NestedInterface**](NestedInterface.md) |  | [readonly] 
 **Lag** | Pointer to [**NullableNestedInterface**](NestedInterface.md) |  | [optional] 
 **Mtu** | Pointer to **NullableInt32** |  | [optional] 
 **MacAddress** | Pointer to **NullableString** |  | [optional] [readonly] 
@@ -63,7 +64,7 @@ Name | Type | Description | Notes
 
 ### NewInterface
 
-`func NewInterface(id int32, url string, display string, device BriefDevice, name string, type_ InterfaceType, linkPeers []interface{}, connectedEndpointsReachable bool, countIpaddresses int32, countFhrpGroups int32, occupied bool, ) *Interface`
+`func NewInterface(id int32, url string, display string, device BriefDevice, name string, type_ InterfaceType, bridgeInterfaces []NestedInterface, linkPeers []interface{}, connectedEndpointsReachable bool, countIpaddresses int32, countFhrpGroups int32, occupied bool, ) *Interface`
 
 NewInterface instantiates a new Interface object
 This constructor will assign default values to properties that have it defined,
@@ -403,6 +404,26 @@ HasBridge returns a boolean if a field has been set.
 `func (o *Interface) UnsetBridge()`
 
 UnsetBridge ensures that no value is present for Bridge, not even an explicit nil
+### GetBridgeInterfaces
+
+`func (o *Interface) GetBridgeInterfaces() []NestedInterface`
+
+GetBridgeInterfaces returns the BridgeInterfaces field if non-nil, zero value otherwise.
+
+### GetBridgeInterfacesOk
+
+`func (o *Interface) GetBridgeInterfacesOk() (*[]NestedInterface, bool)`
+
+GetBridgeInterfacesOk returns a tuple with the BridgeInterfaces field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetBridgeInterfaces
+
+`func (o *Interface) SetBridgeInterfaces(v []NestedInterface)`
+
+SetBridgeInterfaces sets BridgeInterfaces field to given value.
+
+
 ### GetLag
 
 `func (o *Interface) GetLag() NestedInterface`

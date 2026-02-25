@@ -260,7 +260,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationClusterGroupsCreate
 
-> ClusterGroup VirtualizationClusterGroupsCreate(ctx).ClusterGroupRequest(clusterGroupRequest).Execute()
+> ClusterGroup VirtualizationClusterGroupsCreate(ctx).VirtualizationClusterGroupsCreateRequest(virtualizationClusterGroupsCreateRequest).Execute()
 
 
 
@@ -279,11 +279,11 @@ import (
 )
 
 func main() {
-	clusterGroupRequest := *openapiclient.NewClusterGroupRequest("Name_example", "Slug_example") // ClusterGroupRequest | 
+	virtualizationClusterGroupsCreateRequest := openapiclient.virtualization_cluster_groups_create_request{ClusterGroupRequest: openapiclient.NewClusterGroupRequest("Name_example", "Slug_example")} // VirtualizationClusterGroupsCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClusterGroupsCreate(context.Background()).ClusterGroupRequest(clusterGroupRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClusterGroupsCreate(context.Background()).VirtualizationClusterGroupsCreateRequest(virtualizationClusterGroupsCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationClusterGroupsCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -304,7 +304,7 @@ Other parameters are passed through a pointer to a apiVirtualizationClusterGroup
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **clusterGroupRequest** | [**ClusterGroupRequest**](ClusterGroupRequest.md) |  | 
+ **virtualizationClusterGroupsCreateRequest** | [**VirtualizationClusterGroupsCreateRequest**](VirtualizationClusterGroupsCreateRequest.md) |  | 
 
 ### Return type
 
@@ -488,8 +488,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -589,8 +589,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -1023,7 +1023,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationClusterTypesCreate
 
-> ClusterType VirtualizationClusterTypesCreate(ctx).ClusterTypeRequest(clusterTypeRequest).Execute()
+> ClusterType VirtualizationClusterTypesCreate(ctx).VirtualizationClusterTypesCreateRequest(virtualizationClusterTypesCreateRequest).Execute()
 
 
 
@@ -1042,11 +1042,11 @@ import (
 )
 
 func main() {
-	clusterTypeRequest := *openapiclient.NewClusterTypeRequest("Name_example", "Slug_example") // ClusterTypeRequest | 
+	virtualizationClusterTypesCreateRequest := openapiclient.virtualization_cluster_types_create_request{ClusterTypeRequest: openapiclient.NewClusterTypeRequest("Name_example", "Slug_example")} // VirtualizationClusterTypesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClusterTypesCreate(context.Background()).ClusterTypeRequest(clusterTypeRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClusterTypesCreate(context.Background()).VirtualizationClusterTypesCreateRequest(virtualizationClusterTypesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationClusterTypesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1067,7 +1067,7 @@ Other parameters are passed through a pointer to a apiVirtualizationClusterTypes
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **clusterTypeRequest** | [**ClusterTypeRequest**](ClusterTypeRequest.md) |  | 
+ **virtualizationClusterTypesCreateRequest** | [**VirtualizationClusterTypesCreateRequest**](VirtualizationClusterTypesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -1245,8 +1245,8 @@ func main() {
 	slugRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -1340,8 +1340,8 @@ Name | Type | Description  | Notes
  **slugRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
 
 ### Return type
@@ -1774,7 +1774,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationClustersCreate
 
-> Cluster VirtualizationClustersCreate(ctx).WritableClusterRequest(writableClusterRequest).Execute()
+> Cluster VirtualizationClustersCreate(ctx).VirtualizationClustersCreateRequest(virtualizationClustersCreateRequest).Execute()
 
 
 
@@ -1793,11 +1793,11 @@ import (
 )
 
 func main() {
-	writableClusterRequest := *openapiclient.NewWritableClusterRequest("Name_example", openapiclient.ClusterRequest_type{BriefClusterTypeRequest: openapiclient.NewBriefClusterTypeRequest("Name_example", "Slug_example")}) // WritableClusterRequest | 
+	virtualizationClustersCreateRequest := openapiclient.virtualization_clusters_create_request{WritableClusterRequest: openapiclient.NewWritableClusterRequest("Name_example", openapiclient.ClusterRequest_type{BriefClusterTypeRequest: openapiclient.NewBriefClusterTypeRequest("Name_example", "Slug_example")})} // VirtualizationClustersCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClustersCreate(context.Background()).WritableClusterRequest(writableClusterRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationClustersCreate(context.Background()).VirtualizationClustersCreateRequest(virtualizationClustersCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationClustersCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -1818,7 +1818,7 @@ Other parameters are passed through a pointer to a apiVirtualizationClustersCrea
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableClusterRequest** | [**WritableClusterRequest**](WritableClusterRequest.md) |  | 
+ **virtualizationClustersCreateRequest** | [**VirtualizationClustersCreateRequest**](VirtualizationClustersCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2031,8 +2031,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -2173,8 +2173,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
@@ -2619,7 +2619,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationInterfacesCreate
 
-> VMInterface VirtualizationInterfacesCreate(ctx).WritableVMInterfaceRequest(writableVMInterfaceRequest).Execute()
+> VMInterface VirtualizationInterfacesCreate(ctx).VirtualizationInterfacesCreateRequest(virtualizationInterfacesCreateRequest).Execute()
 
 
 
@@ -2638,11 +2638,11 @@ import (
 )
 
 func main() {
-	writableVMInterfaceRequest := *openapiclient.NewWritableVMInterfaceRequest(openapiclient.PatchedVirtualDiskRequest_virtual_machine{BriefVirtualMachineRequest: openapiclient.NewBriefVirtualMachineRequest("Name_example")}, "Name_example") // WritableVMInterfaceRequest | 
+	virtualizationInterfacesCreateRequest := openapiclient.virtualization_interfaces_create_request{WritableVMInterfaceRequest: openapiclient.NewWritableVMInterfaceRequest(openapiclient.PatchedVirtualDiskRequest_virtual_machine{BriefVirtualMachineRequest: openapiclient.NewBriefVirtualMachineRequest("Name_example")}, "Name_example")} // VirtualizationInterfacesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationInterfacesCreate(context.Background()).WritableVMInterfaceRequest(writableVMInterfaceRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationInterfacesCreate(context.Background()).VirtualizationInterfacesCreateRequest(virtualizationInterfacesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationInterfacesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -2663,7 +2663,7 @@ Other parameters are passed through a pointer to a apiVirtualizationInterfacesCr
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableVMInterfaceRequest** | [**WritableVMInterfaceRequest**](WritableVMInterfaceRequest.md) |  | 
+ **virtualizationInterfacesCreateRequest** | [**VirtualizationInterfacesCreateRequest**](VirtualizationInterfacesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -2808,8 +2808,8 @@ func main() {
 	idLt := []int32{int32(123)} // []int32 |  (optional)
 	idLte := []int32{int32(123)} // []int32 |  (optional)
 	idN := []int32{int32(123)} // []int32 |  (optional)
-	l2vpn := []*int64{int64(123)} // []*int64 | L2VPN (optional)
-	l2vpnN := []*int64{int64(123)} // []*int64 | L2VPN (optional)
+	l2vpn := []string{"Inner_example"} // []string | L2VPN (optional)
+	l2vpnN := []string{"Inner_example"} // []string | L2VPN (optional)
 	l2vpnId := []int32{int32(123)} // []int32 | L2VPN (ID) (optional)
 	l2vpnIdN := []int32{int32(123)} // []int32 | L2VPN (ID) (optional)
 	lastUpdated := []time.Time{time.Now()} // []time.Time |  (optional)
@@ -2877,8 +2877,8 @@ func main() {
 	q := "q_example" // string | Search (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualMachine := []string{"Inner_example"} // []string | Virtual machine (optional)
 	virtualMachineN := []string{"Inner_example"} // []string | Virtual machine (optional)
@@ -2890,8 +2890,8 @@ func main() {
 	vlanTranslationPolicyN := []string{"Inner_example"} // []string | VLAN Translation Policy (optional)
 	vlanTranslationPolicyId := []int32{int32(123)} // []int32 | VLAN Translation Policy (ID) (optional)
 	vlanTranslationPolicyIdN := []int32{int32(123)} // []int32 | VLAN Translation Policy (ID) (optional)
-	vrf := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
-	vrfN := []*string{"Inner_example"} // []*string | VRF (RD) (optional)
+	vrf := []string{"Inner_example"} // []string | VRF (RD) (optional)
+	vrfN := []string{"Inner_example"} // []string | VRF (RD) (optional)
 	vrfId := []int32{int32(123)} // []int32 | VRF (optional)
 	vrfIdN := []int32{int32(123)} // []int32 | VRF (optional)
 
@@ -2953,8 +2953,8 @@ Name | Type | Description  | Notes
  **idLt** | **[]int32** |  | 
  **idLte** | **[]int32** |  | 
  **idN** | **[]int32** |  | 
- **l2vpn** | **[]int64** | L2VPN | 
- **l2vpnN** | **[]int64** | L2VPN | 
+ **l2vpn** | **[]string** | L2VPN | 
+ **l2vpnN** | **[]string** | L2VPN | 
  **l2vpnId** | **[]int32** | L2VPN (ID) | 
  **l2vpnIdN** | **[]int32** | L2VPN (ID) | 
  **lastUpdated** | [**[]time.Time**](time.Time.md) |  | 
@@ -3022,8 +3022,8 @@ Name | Type | Description  | Notes
  **q** | **string** | Search | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **virtualMachine** | **[]string** | Virtual machine | 
  **virtualMachineN** | **[]string** | Virtual machine | 
@@ -3470,7 +3470,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationVirtualDisksCreate
 
-> VirtualDisk VirtualizationVirtualDisksCreate(ctx).VirtualDiskRequest(virtualDiskRequest).Execute()
+> VirtualDisk VirtualizationVirtualDisksCreate(ctx).VirtualizationVirtualDisksCreateRequest(virtualizationVirtualDisksCreateRequest).Execute()
 
 
 
@@ -3489,11 +3489,11 @@ import (
 )
 
 func main() {
-	virtualDiskRequest := *openapiclient.NewVirtualDiskRequest(openapiclient.PatchedVirtualDiskRequest_virtual_machine{BriefVirtualMachineRequest: openapiclient.NewBriefVirtualMachineRequest("Name_example")}, "Name_example", int32(123)) // VirtualDiskRequest | 
+	virtualizationVirtualDisksCreateRequest := openapiclient.virtualization_virtual_disks_create_request{VirtualDiskRequest: openapiclient.NewVirtualDiskRequest(openapiclient.PatchedVirtualDiskRequest_virtual_machine{BriefVirtualMachineRequest: openapiclient.NewBriefVirtualMachineRequest("Name_example")}, "Name_example", int32(123))} // VirtualizationVirtualDisksCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationVirtualDisksCreate(context.Background()).VirtualDiskRequest(virtualDiskRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationVirtualDisksCreate(context.Background()).VirtualizationVirtualDisksCreateRequest(virtualizationVirtualDisksCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationVirtualDisksCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -3514,7 +3514,7 @@ Other parameters are passed through a pointer to a apiVirtualizationVirtualDisks
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **virtualDiskRequest** | [**VirtualDiskRequest**](VirtualDiskRequest.md) |  | 
+ **virtualizationVirtualDisksCreateRequest** | [**VirtualizationVirtualDisksCreateRequest**](VirtualizationVirtualDisksCreateRequest.md) |  | 
 
 ### Return type
 
@@ -3686,8 +3686,8 @@ func main() {
 	sizeN := []int32{int32(123)} // []int32 |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	updatedByRequest := "38400000-8cf0-11bd-b23e-10b96e4ef00d" // string |  (optional)
 	virtualMachine := []string{"Inner_example"} // []string | Virtual machine (optional)
 	virtualMachineN := []string{"Inner_example"} // []string | Virtual machine (optional)
@@ -3779,8 +3779,8 @@ Name | Type | Description  | Notes
  **sizeN** | **[]int32** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **updatedByRequest** | **string** |  | 
  **virtualMachine** | **[]string** | Virtual machine | 
  **virtualMachineN** | **[]string** | Virtual machine | 
@@ -4217,7 +4217,7 @@ Name | Type | Description  | Notes
 
 ## VirtualizationVirtualMachinesCreate
 
-> VirtualMachineWithConfigContext VirtualizationVirtualMachinesCreate(ctx).WritableVirtualMachineWithConfigContextRequest(writableVirtualMachineWithConfigContextRequest).Execute()
+> VirtualMachineWithConfigContext VirtualizationVirtualMachinesCreate(ctx).VirtualizationVirtualMachinesCreateRequest(virtualizationVirtualMachinesCreateRequest).Execute()
 
 
 
@@ -4236,11 +4236,11 @@ import (
 )
 
 func main() {
-	writableVirtualMachineWithConfigContextRequest := *openapiclient.NewWritableVirtualMachineWithConfigContextRequest("Name_example") // WritableVirtualMachineWithConfigContextRequest | 
+	virtualizationVirtualMachinesCreateRequest := openapiclient.virtualization_virtual_machines_create_request{WritableVirtualMachineWithConfigContextRequest: openapiclient.NewWritableVirtualMachineWithConfigContextRequest("Name_example")} // VirtualizationVirtualMachinesCreateRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
-	resp, r, err := apiClient.VirtualizationAPI.VirtualizationVirtualMachinesCreate(context.Background()).WritableVirtualMachineWithConfigContextRequest(writableVirtualMachineWithConfigContextRequest).Execute()
+	resp, r, err := apiClient.VirtualizationAPI.VirtualizationVirtualMachinesCreate(context.Background()).VirtualizationVirtualMachinesCreateRequest(virtualizationVirtualMachinesCreateRequest).Execute()
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error when calling `VirtualizationAPI.VirtualizationVirtualMachinesCreate``: %v\n", err)
 		fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
@@ -4261,7 +4261,7 @@ Other parameters are passed through a pointer to a apiVirtualizationVirtualMachi
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **writableVirtualMachineWithConfigContextRequest** | [**WritableVirtualMachineWithConfigContextRequest**](WritableVirtualMachineWithConfigContextRequest.md) |  | 
+ **virtualizationVirtualMachinesCreateRequest** | [**VirtualizationVirtualMachinesCreateRequest**](VirtualizationVirtualMachinesCreateRequest.md) |  | 
 
 ### Return type
 
@@ -4412,8 +4412,8 @@ func main() {
 	descriptionNiew := []string{"Inner_example"} // []string |  (optional)
 	descriptionNisw := []string{"Inner_example"} // []string |  (optional)
 	descriptionRegex := []string{"Inner_example"} // []string |  (optional)
-	device := []*string{"Inner_example"} // []*string | Device (optional)
-	deviceN := []*string{"Inner_example"} // []*string | Device (optional)
+	device := []string{"Inner_example"} // []string | Device (optional)
+	deviceN := []string{"Inner_example"} // []string | Device (optional)
 	deviceId := []*int32{int32(123)} // []*int32 | Device (ID) (optional)
 	deviceIdN := []*int32{int32(123)} // []*int32 | Device (ID) (optional)
 	disk := []int32{int32(123)} // []int32 |  (optional)
@@ -4482,10 +4482,10 @@ func main() {
 	nameRegex := []string{"Inner_example"} // []string |  (optional)
 	offset := int32(56) // int32 | The initial index from which to return the results. (optional)
 	ordering := "ordering_example" // string | Which field to use when ordering the results. (optional)
-	platform := []string{"Inner_example"} // []string | Platform (slug) (optional)
-	platformN := []string{"Inner_example"} // []string | Platform (slug) (optional)
-	platformId := []*int32{int32(123)} // []*int32 | Platform (ID) (optional)
-	platformIdN := []*int32{int32(123)} // []*int32 | Platform (ID) (optional)
+	platform := []string{"Inner_example"} // []string |  (optional)
+	platformN := []string{"Inner_example"} // []string |  (optional)
+	platformId := []string{"Inner_example"} // []string |  (optional)
+	platformIdN := []string{"Inner_example"} // []string |  (optional)
 	primaryIp4 := []string{"Inner_example"} // []string | Primary IPv4 (address) (optional)
 	primaryIp4N := []string{"Inner_example"} // []string | Primary IPv4 (address) (optional)
 	primaryIp4Id := []int32{int32(123)} // []int32 | Primary IPv4 (ID) (optional)
@@ -4539,8 +4539,8 @@ func main() {
 	statusRegex := []string{"Inner_example"} // []string |  (optional)
 	tag := []string{"Inner_example"} // []string |  (optional)
 	tagN := []string{"Inner_example"} // []string |  (optional)
-	tagId := []int32{int32(123)} // []int32 |  (optional)
-	tagIdN := []int32{int32(123)} // []int32 |  (optional)
+	tagId := []string{"Inner_example"} // []string |  (optional)
+	tagIdN := []string{"Inner_example"} // []string |  (optional)
 	tenant := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantN := []string{"Inner_example"} // []string | Tenant (slug) (optional)
 	tenantGroup := []string{"Inner_example"} // []string |  (optional)
@@ -4699,10 +4699,10 @@ Name | Type | Description  | Notes
  **nameRegex** | **[]string** |  | 
  **offset** | **int32** | The initial index from which to return the results. | 
  **ordering** | **string** | Which field to use when ordering the results. | 
- **platform** | **[]string** | Platform (slug) | 
- **platformN** | **[]string** | Platform (slug) | 
- **platformId** | **[]int32** | Platform (ID) | 
- **platformIdN** | **[]int32** | Platform (ID) | 
+ **platform** | **[]string** |  | 
+ **platformN** | **[]string** |  | 
+ **platformId** | **[]string** |  | 
+ **platformIdN** | **[]string** |  | 
  **primaryIp4** | **[]string** | Primary IPv4 (address) | 
  **primaryIp4N** | **[]string** | Primary IPv4 (address) | 
  **primaryIp4Id** | **[]int32** | Primary IPv4 (ID) | 
@@ -4756,8 +4756,8 @@ Name | Type | Description  | Notes
  **statusRegex** | **[]string** |  | 
  **tag** | **[]string** |  | 
  **tagN** | **[]string** |  | 
- **tagId** | **[]int32** |  | 
- **tagIdN** | **[]int32** |  | 
+ **tagId** | **[]string** |  | 
+ **tagIdN** | **[]string** |  | 
  **tenant** | **[]string** | Tenant (slug) | 
  **tenantN** | **[]string** | Tenant (slug) | 
  **tenantGroup** | **[]string** |  | 
